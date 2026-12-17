@@ -10,7 +10,7 @@
       "arquivos": [
         "manha-1.jpg"
       ],
-      "status": "pendente"
+      "status": "perdido"
     },
     {
       "id": "manha-2",
@@ -19,7 +19,7 @@
       "arquivos": [
         "manha-2.jpg"
       ],
-      "status": "pendente"
+      "status": "perdido"
     },
     {
       "id": "manha-3",
@@ -28,7 +28,7 @@
       "arquivos": [
         "manha-3.jpg"
       ],
-      "status": "pendente"
+      "status": "perdido"
     },
     {
       "id": "reel",
@@ -38,7 +38,7 @@
         "reel.mp4"
       ],
       "legenda": "Quantos pacientes chegaram por indicação este mês?\n\nIndicação é o canal mais confiável de uma clínica.\n\nSua clínica agradece quem indica?\n\nManda NERO no direct.\n\n#assessorianero #marketingparaclinicas #clinicas #brasilia #df",
-      "status": "pendente"
+      "status": "perdido"
     },
     {
       "id": "tarde-1",
@@ -47,7 +47,7 @@
       "arquivos": [
         "tarde-1.jpg"
       ],
-      "status": "pendente"
+      "status": "perdido"
     },
     {
       "id": "tarde-2",
@@ -56,7 +56,7 @@
       "arquivos": [
         "tarde-2.jpg"
       ],
-      "status": "pendente"
+      "status": "perdido"
     },
     {
       "id": "tarde-3",
@@ -65,7 +65,7 @@
       "arquivos": [
         "tarde-3.jpg"
       ],
-      "status": "pendente"
+      "status": "perdido"
     },
     {
       "id": "feed",
@@ -78,7 +78,7 @@
         "feed-4.jpg"
       ],
       "legenda": "Quantos pacientes chegaram por indicação este mês?\n\nQuem chega indicado já vem com confiança. A conversa é mais fácil e a chance de marcar é maior.\n\nPerguntar sempre como o paciente conheceu a clínica, agradecer quem indicou e tornar fácil compartilhar o contato.\n\nSua clínica agradece quem indica? Conta aqui nos comentários.\n\nQuer ajuda para colocar isso em prática? Chama a gente no direct.\n\n#assessorianero #marketingparaclinicas #clinicas #brasilia #df",
-      "status": "pendente"
+      "status": "perdido"
     },
     {
       "id": "noite-1",
@@ -87,7 +87,7 @@
       "arquivos": [
         "noite-1.jpg"
       ],
-      "status": "pendente"
+      "status": "perdido"
     },
     {
       "id": "noite-2",
@@ -96,7 +96,9 @@
       "arquivos": [
         "noite-2.jpg"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "tentativas": 1,
+      "ultimo_erro": "/media: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
     }
   ]
 }
