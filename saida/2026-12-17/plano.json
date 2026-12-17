@@ -85,7 +85,9 @@
       "arquivos": [
         "noite-1.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "ig_media_id": "18054189098823902",
+      "publicado_em": "2026-12-17T22:10:40.393Z"
     },
     {
       "id": "noite-2",
