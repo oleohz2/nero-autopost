@@ -10,7 +10,7 @@
       "arquivos": [
         "manha-1.jpg"
       ],
-      "status": "pendente"
+      "status": "perdido"
     },
     {
       "id": "manha-2",
@@ -19,7 +19,7 @@
       "arquivos": [
         "manha-2.jpg"
       ],
-      "status": "pendente"
+      "status": "perdido"
     },
     {
       "id": "manha-3",
@@ -28,7 +28,7 @@
       "arquivos": [
         "manha-3.jpg"
       ],
-      "status": "pendente"
+      "status": "perdido"
     },
     {
       "id": "tarde-1",
