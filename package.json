@@ -1,0 +1,14 @@
+{
+  "name": "nero-autopost",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gera e publica sozinho o conteúdo diário 3-3-3 da Assessoria Nero no Instagram, de graça.",
+  "scripts": {
+    "gerar": "node src/gerar.js",
+    "publicar": "node src/publicar.js",
+    "simular": "DRY_RUN=1 node src/publicar.js"
+  },
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}

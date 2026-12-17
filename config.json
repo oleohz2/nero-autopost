@@ -1,0 +1,28 @@
+{
+  "fuso": "America/Sao_Paulo",
+  "horarios": {
+    "manha-1": "06:30",
+    "manha-2": "07:00",
+    "manha-3": "07:20",
+    "reel": "12:00",
+    "tarde-1": "13:30",
+    "tarde-2": "14:30",
+    "tarde-3": "15:15",
+    "feed": "19:00",
+    "noite-1": "19:10",
+    "noite-2": "20:00"
+  },
+  "dias_reels": [1, 3, 5],
+  "hashtags": "#assessorianero #marketingparaclinicas #clinicas #brasilia #df",
+  "graph_version": "v26.0",
+  "janela_atraso_min": 180,
+  "rss": [
+    { "nome": "g1 Economia", "url": "https://g1.globo.com/rss/g1/economia/" },
+    { "nome": "Agência Brasil Economia", "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml" },
+    { "nome": "Agência Brasil Saúde", "url": "https://agenciabrasil.ebc.com.br/rss/saude/feed.xml" }
+  ],
+  "llm": {
+    "base_url_padrao": "https://api.groq.com/openai/v1",
+    "modelo_padrao": "llama-3.3-70b-versatile"
+  }
+}
