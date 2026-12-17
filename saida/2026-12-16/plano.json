@@ -96,9 +96,11 @@
       "arquivos": [
         "noite-2.jpg"
       ],
-      "status": "pendente",
+      "status": "publicado",
       "tentativas": 1,
-      "ultimo_erro": "/media: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      "ultimo_erro": "/media: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+      "ig_media_id": "18225303625345708",
+      "publicado_em": "2026-12-17T01:55:45.082Z"
     }
   ]
 }
