@@ -61,7 +61,13 @@ async function publicar(item, data) {
 async function main() {
   const { data, min } = agoraBrasilia();
   const arq = path.join(__dirname, '..', 'saida', data, 'plano.json');
-  if (!fs.existsSync(arq)) { console.error(`ERRO: não existe plano para ${data} (a geração da madrugada falhou?).`); process.exit(1); }
+    if (!fs.existsSync(arq)) {
+    // De madrugada o plano do dia ainda não foi gerado: isso é normal, não é erro.
+    const primeiro = Object.values(config.horarios).sort()[0];
+    if (min < emMin(primeiro)) { console.log(`Ainda sem plano para ${data}; nada para publicar antes das ${primeiro}.`); return; }
+    console.error(`ERRO: não existe plano para ${data} (a geração da madrugada falhou?).`);
+    process.exit(1);
+  }
   const plano = JSON.parse(fs.readFileSync(arq, 'utf8'));
   const falhas = [];
 
