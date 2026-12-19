@@ -1,0 +1,92 @@
+{
+  "data": "2026-12-19",
+  "tema": "Regras de publicidade",
+  "textos_manha": "reserva",
+  "itens": [
+    {
+      "id": "manha-1",
+      "tipo": "STORY",
+      "hora": "06:30",
+      "arquivos": [
+        "manha-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-2",
+      "tipo": "STORY",
+      "hora": "07:00",
+      "arquivos": [
+        "manha-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-3",
+      "tipo": "STORY",
+      "hora": "07:20",
+      "arquivos": [
+        "manha-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-1",
+      "tipo": "STORY",
+      "hora": "13:30",
+      "arquivos": [
+        "tarde-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-2",
+      "tipo": "STORY",
+      "hora": "14:30",
+      "arquivos": [
+        "tarde-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-3",
+      "tipo": "STORY",
+      "hora": "15:15",
+      "arquivos": [
+        "tarde-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "feed",
+      "tipo": "CAROUSEL",
+      "hora": "19:00",
+      "arquivos": [
+        "feed-1.jpg",
+        "feed-2.jpg",
+        "feed-3.jpg",
+        "feed-4.jpg"
+      ],
+      "legenda": "Seu marketing respeita as regras do seu conselho?\n\nConselhos como CFM, CFO e COFFITO têm normas próprias de publicidade. O que vale para uma loja nem sempre vale para uma clínica.\n\nConhecer as normas do seu conselho, evitar promessas de resultado e consultar o conselho quando tiver dúvida.\n\nVocê já leu as normas de publicidade do seu conselho? Conta aqui nos comentários.\n\nQuer ajuda para colocar isso em prática? Chama a gente no direct.\n\n#assessorianero #marketingparaclinicas #clinicas #brasilia #df",
+      "status": "pendente"
+    },
+    {
+      "id": "noite-1",
+      "tipo": "STORY",
+      "hora": "19:10",
+      "arquivos": [
+        "noite-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "noite-2",
+      "tipo": "STORY",
+      "hora": "20:00",
+      "arquivos": [
+        "noite-2.jpg"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
