@@ -1,0 +1,102 @@
+{
+  "data": "2026-12-21",
+  "tema": "Agendamento fácil",
+  "textos_manha": "reserva",
+  "itens": [
+    {
+      "id": "manha-1",
+      "tipo": "STORY",
+      "hora": "06:30",
+      "arquivos": [
+        "manha-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-2",
+      "tipo": "STORY",
+      "hora": "07:00",
+      "arquivos": [
+        "manha-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-3",
+      "tipo": "STORY",
+      "hora": "07:20",
+      "arquivos": [
+        "manha-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "reel",
+      "tipo": "REEL",
+      "hora": "12:00",
+      "arquivos": [
+        "reel.mp4"
+      ],
+      "legenda": "Quantos passos o seu paciente dá até marcar?\n\nQuanto mais simples marcar, mais gente marca.\n\nComo o paciente agenda na sua clínica hoje?\n\nManda NERO no direct.\n\n#assessorianero #marketingparaclinicas #clinicas #brasilia #df",
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-1",
+      "tipo": "STORY",
+      "hora": "13:30",
+      "arquivos": [
+        "tarde-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-2",
+      "tipo": "STORY",
+      "hora": "14:30",
+      "arquivos": [
+        "tarde-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-3",
+      "tipo": "STORY",
+      "hora": "15:15",
+      "arquivos": [
+        "tarde-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "feed",
+      "tipo": "CAROUSEL",
+      "hora": "19:00",
+      "arquivos": [
+        "feed-1.jpg",
+        "feed-2.jpg",
+        "feed-3.jpg",
+        "feed-4.jpg"
+      ],
+      "legenda": "Quantos passos o seu paciente dá até marcar?\n\nLink diferente em cada lugar, várias perguntas antes do horário e respostas demoradas. O paciente cansa no caminho.\n\nUm link único em todos os canais e, no WhatsApp, horários concretos já na primeira resposta.\n\nComo o paciente agenda na sua clínica hoje? Conta aqui nos comentários.\n\nQuer ajuda para colocar isso em prática? Chama a gente no direct.\n\n#assessorianero #marketingparaclinicas #clinicas #brasilia #df",
+      "status": "pendente"
+    },
+    {
+      "id": "noite-1",
+      "tipo": "STORY",
+      "hora": "19:10",
+      "arquivos": [
+        "noite-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "noite-2",
+      "tipo": "STORY",
+      "hora": "20:00",
+      "arquivos": [
+        "noite-2.jpg"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
