@@ -7,6 +7,7 @@ const temas = require('../conteudo/temas.json');
 const { stories, feed, S, F, abrir, salvarJpg, renderReel } = require('./render');
 const { bancoCentral, manchetes } = require('./dados');
 const { bomDia } = require('./textos');
+const { fazerReel } = require('./reel');
 
 const fuso = config.fuso;
 function hojeISO() {
@@ -79,15 +80,9 @@ async function main() {
 
     // REELS: seg, qua e sex — o carrossel do dia animado
     if (config.dias_reels.includes(semana)) {
-      const cenas = [
-        { rotulo: f.rotulo, titulo: f.titulo, destaque: f.destaque },
-        { rotulo: '01', titulo: f.slides[0].titulo, texto: f.slides[0].texto },
-        { rotulo: '02', titulo: f.slides[1].titulo, texto: f.slides[1].texto },
-        { rotulo: 'Assessoria Nero', titulo: 'Manda NERO no direct', destaque: 'NERO', texto: f.pergunta },
-      ];
-      await renderReel(browser, cenas, path.join(pasta, 'reel.mp4'), path.join(pasta, '_quadros'));
+      const r = await fazerReel(browser, f, pasta, Math.floor(dia.getTime() / 864e5));
       const legReel = `${f.gancho}\n\n${f.subtitulo}\n\n${f.pergunta}\n\nManda NERO no direct.\n\n${config.hashtags}`;
-      itens.push({ id: 'reel', tipo: 'REEL', hora: H.reel, arquivos: ['reel.mp4'], legenda: legReel, status: 'pendente' });
+      itens.push({ id: 'reel', tipo: 'REEL', hora: H.reel, arquivos: ['reel.mp4'], legenda: legReel, status: 'pendente', narracao: r.narracao, voz: r.voz, musica: r.musica });
     }
   } finally {
     await browser.close();

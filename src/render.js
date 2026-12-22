@@ -136,40 +136,53 @@ async function salvarJpg(browser, html, w, h, arquivo) {
   await page.close();
 }
 
-// ---------- REELS: as telas do carrossel animadas (20-30 s) ----------
-function reelHtml(cenas) {
+// ---------- REELS: cenas animadas, no ritmo da narração ----------
+function reelHtml(cenas, duracoes) {
   // cada cena: {rotulo, titulo, destaque, texto}
   const blocos = cenas.map((c, i) => `
-    <div class="cena" id="c${i}" style="position:absolute;left:80px;right:80px;top:430px;opacity:0">
+    <div class="cena" id="c${i}" style="position:absolute;left:80px;right:80px;top:430px;opacity:0;transform-origin:50% 30%">
       <div class="rotulo el">${esc(c.rotulo || '')}</div>
       <div class="titulo el" style="font-size:${(c.titulo || '').length > 50 ? 96 : 116}px;margin:26px 0 44px">${comDestaque(c.titulo || '', c.destaque)}</div>
       ${c.texto ? `<div class="card el"><div class="corpo" style="font-size:42px">${esc(c.texto)}</div></div>` : ''}
     </div>`).join('');
-  return doc(S.w, S.h, `${logo(150)}${blocos}
+  return doc(S.w, S.h, `<div id="luz" style="position:absolute;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(255,106,19,.22),rgba(255,106,19,0) 62%);left:-300px;top:-300px"></div>
+    ${logo(150)}${blocos}
+    <div id="flash" style="position:absolute;inset:0;background:#ff6a13;opacity:0"></div>
     <div class="handle" style="bottom:380px">@assessorianero</div>
     <div id="barra" style="position:absolute;left:0;bottom:0;height:12px;background:#ff6a13;width:0"></div>
     <script>
-      const N=${cenas.length}, DUR=4.5; window.DURATION=N*DUR;
+      const D=${JSON.stringify(duracoes)}, N=D.length, INI=[];
+      let acc=0; for(const d of D){INI.push(acc); acc+=d;} window.DURATION=acc;
+      const ease=(x)=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3);
       window.render=function(t){
         for(let i=0;i<N;i++){
-          const el=document.getElementById('c'+i); const lt=t-i*DUR;
-          const ativo=lt>=0&&lt<DUR; el.style.opacity=ativo?1:0;
+          const el=document.getElementById('c'+i); const lt=t-INI[i], dur=D[i];
+          const ativo=lt>=0&&lt<dur; el.style.opacity=ativo?1:0;
           if(!ativo) continue;
+          // zoom lento na cena inteira (sensação de câmera)
+          el.style.transform='scale('+(1+0.04*lt/dur)+')';
           el.querySelectorAll('.el').forEach((e,k)=>{
-            const p=Math.min(1,Math.max(0,(lt-k*0.25)/0.5));
-            const sai=i<N-1?Math.min(1,Math.max(0,(lt-(DUR-0.4))/0.4)):0;
-            e.style.opacity=p*(1-sai); e.style.transform='translateY('+((1-p)*50)+'px)';
+            const p=ease((lt-0.1-k*0.22)/0.55);
+            const sai=i<N-1?ease((lt-(dur-0.35))/0.35):0;
+            e.style.opacity=p*(1-sai);
+            e.style.transform='translateY('+((1-p)*60-sai*40)+'px)';
           });
         }
+        // brilho laranja que passeia devagar
+        const luz=document.getElementById('luz');
+        luz.style.left=(-300+260*Math.sin(t/3))+'px'; luz.style.top=(-300+900*(t/window.DURATION))+'px';
+        // "piscada" curta na troca de cena
+        let f=0; for(let i=1;i<N;i++){const d=t-INI[i]; if(d>=0&&d<0.18) f=0.18*(1-d/0.18);} document.getElementById('flash').style.opacity=f;
         document.getElementById('barra').style.width=(100*t/window.DURATION)+'%';
       };
     </script>`);
 }
 
-async function renderReel(browser, cenas, arquivoMp4, tmpDir) {
+async function renderReel(browser, cenas, arquivoMp4, tmpDir, { duracoes, trilha } = {}) {
   fs.mkdirSync(tmpDir, { recursive: true });
+  const durs = duracoes && duracoes.length === cenas.length ? duracoes : cenas.map(() => 4.5);
   const page = await browser.newPage({ viewport: { width: S.w, height: S.h } });
-  await page.setContent(reelHtml(cenas), { waitUntil: 'load' });
+  await page.setContent(reelHtml(cenas, durs), { waitUntil: 'load' });
   await page.evaluate(() => document.fonts.ready);
   const dur = await page.evaluate(() => window.DURATION);
   const fps = 30;
@@ -179,9 +192,10 @@ async function renderReel(browser, cenas, arquivoMp4, tmpDir) {
     await page.screenshot({ path: path.join(tmpDir, `f${String(i).padStart(5, '0')}.jpg`), type: 'jpeg', quality: 90 });
   }
   await page.close();
+  const audio = trilha && fs.existsSync(trilha) ? ['-i', trilha] : ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo'];
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(fps), '-i', path.join(tmpDir, 'f%05d.jpg'),
-    '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest', '-c:v', 'libx264', '-pix_fmt', 'yuv420p',
-    '-crf', '20', '-c:a', 'aac', '-movflags', '+faststart', arquivoMp4]);
+    ...audio, '-map', '0:v', '-map', '1:a', '-shortest', '-c:v', 'libx264', '-pix_fmt', 'yuv420p',
+    '-crf', '20', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', arquivoMp4]);
   fs.rmSync(tmpDir, { recursive: true, force: true });
 }
 
