@@ -1,0 +1,21 @@
+name: Amostra de Reels (só para ouvir)
+on:
+  workflow_dispatch: {}
+jobs:
+  amostra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - run: pipx install edge-tts
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node src/amostra.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: amostras-reels
+          path: amostras/*.mp4
+          retention-days: 7
