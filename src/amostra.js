@@ -1,4 +1,4 @@
-// Gera Reels de amostra, um com cada voz de config.reels.vozes_amostra, para ouvir antes de escolher.
+// Gera Reels de amostra, um com cada estilo de música feita pelo robô, para ouvir antes de subir.
 // Não publica nada e não mexe nos planos do dia. Uso: node src/amostra.js
 const fs = require('fs');
 const path = require('path');
@@ -13,9 +13,10 @@ const { fazerReel } = require('./reel');
   const f = temas[0].feed;
   const browser = await abrir();
   try {
-    for (const voz of config.reels.vozes_amostra) {
-      const arquivo = `reel-${voz.replace(/^pt-BR-|Neural$/g, '')}.mp4`;
-      const r = await fazerReel(browser, f, pasta, 0, { voz, arquivo });
+    // Uma amostra por estilo de música, todas com a voz principal do config.
+    for (const estilo of Object.keys(require('./musica').ESTILOS)) {
+      const arquivo = `reel-musica-${estilo}.mp4`;
+      const r = await fazerReel(browser, f, pasta, 0, { voz: config.reels.voz, arquivo, estilo });
       console.log(`${arquivo}: narração ${r.narracao ? 'com ' + r.voz : 'falhou'}, música ${r.musica}`);
     }
   } finally {

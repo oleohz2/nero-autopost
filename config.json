@@ -40,7 +40,7 @@
   },
   "reels": {
     "narracao": true,
-        "voz": "pt-BR-AntonioNeural",
+    "voz": "pt-BR-AntonioNeural",
     "vozes_reserva": [
       "pt-BR-AntonioNeural",
       "pt-BR-FranciscaNeural"

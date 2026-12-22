@@ -55,24 +55,18 @@ function escolherMusica(seed) {
   return lista.length ? path.join(dir, lista[seed % lista.length]) : null;
 }
 
-// 2b) Trilha reserva gerada na hora (acordes suaves), para nenhum Reels sair mudo
-//     mesmo sem arquivo de música. É feita pelo próprio robô, então não tem direitos autorais.
-function trilhaReserva(total, saida) {
-  const acordes = [[220, 261.63, 329.63], [174.61, 220, 261.63], [261.63, 329.63, 392], [196, 246.94, 293.66]];
-  const seg = 2.5;
-  const termo = (fs_) => fs_.map((f) => `sin(2*PI*${f}*t)`).join('+');
-  let expr = '0';
-  for (let i = acordes.length - 1; i >= 0; i--) {
-    expr = `if(lt(mod(t,${seg * acordes.length}),${seg * (i + 1)}),${termo(acordes[i])}+0.6*sin(2*PI*${acordes[i][0] / 2}*t),${expr})`;
-  }
-  const env = `(0.35+0.65*min(1,mod(t,${seg})/0.4))*exp(-0.25*mod(t,${seg}))`;
-  run('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'lavfi', '-i', `aevalsrc='0.09*${env}*(${expr})':s=44100:d=${total}`,
-    '-af', 'lowpass=f=2200,aecho=0.8:0.7:60|120:0.35|0.25,volume=2.2', '-ac', '2', saida]);
+// 2b) Sem arquivo de música, o robô compõe a trilha na hora (4 estilos que se revezam).
+//     É feita pelo próprio robô, então não tem direitos autorais e não depende de nenhum site.
+const musica = require('./musica');
+function trilhaReserva(total, saida, seed = 0, estilo) {
+  const nomes = Object.keys(musica.ESTILOS);
+  musica.gerar(estilo || nomes[seed % nomes.length], total, saida);
   return saida;
 }
 
 // 3) Junta voz (cada cena começa junto com a sua tela) + música baixinha por baixo.
-function montarTrilha({ vozes, duracoes, musica, saida, tmp }) {
+function montarTrilha({ vozes, duracoes, musica: arqMusica, saida, tmp, seed = 0, estilo }) {
+  let musica = arqMusica;
   const total = duracoes.reduce((a, b) => a + b, 0);
   const cfg = config.reels || {};
   const partes = [];
@@ -89,7 +83,7 @@ function montarTrilha({ vozes, duracoes, musica, saida, tmp }) {
     narr = path.join(tmp, 'narracao.wav');
     run('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lista, '-c', 'copy', narr]);
   }
-  if (!musica) musica = trilhaReserva(total + 1, path.join(tmp, 'reserva.wav'));
+  if (!musica) musica = trilhaReserva(total + 1, path.join(tmp, 'reserva.wav'), seed, estilo);
   const volMusica = vozes ? (cfg.volume_musica_com_voz ?? 0.12) : (cfg.volume_musica_sem_voz ?? 0.35);
   const fadeOut = Math.max(0, total - 1.5).toFixed(2);
   if (narr && musica) {
@@ -104,7 +98,7 @@ function montarTrilha({ vozes, duracoes, musica, saida, tmp }) {
       '-t', String(total), '-ar', '44100', '-ac', '2', saida]);
   } else {
     // Regra da Nero: nenhum Reels sai mudo. Sem voz e sem música, usa a trilha reserva.
-    trilhaReserva(total, saida);
+    trilhaReserva(total, saida, seed, estilo);
   }
   return saida;
 }

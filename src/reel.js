@@ -3,6 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const { renderReel } = require('./render');
 const { narrar, escolherMusica, montarTrilha } = require('./audio');
+const nomesEstilos = Object.keys(require('./musica').ESTILOS);
 
 function cenasEFalas(f) {
   const cenas = [
@@ -21,7 +22,7 @@ function cenasEFalas(f) {
   return { cenas, falas };
 }
 
-async function fazerReel(browser, f, pasta, seed, { voz, arquivo = 'reel.mp4' } = {}) {
+async function fazerReel(browser, f, pasta, seed, { voz, arquivo = 'reel.mp4', estilo } = {}) {
   const { cenas, falas } = cenasEFalas(f);
   const tmpAudio = path.join(pasta, `_audio-${path.parse(arquivo).name}`);
   const vozes = await narrar(falas, tmpAudio, voz);
@@ -30,15 +31,15 @@ async function fazerReel(browser, f, pasta, seed, { voz, arquivo = 'reel.mp4' } 
   const saidaAudio = path.join(tmpAudio, 'trilha.m4a');
   let trilha;
   try {
-    trilha = montarTrilha({ vozes, duracoes, musica, saida: saidaAudio, tmp: tmpAudio });
+    trilha = montarTrilha({ vozes, duracoes, musica, saida: saidaAudio, tmp: tmpAudio, seed, estilo });
   } catch (e) {
     console.warn('Trilha com voz falhou, seguindo só com música:', e.message);
-    trilha = montarTrilha({ vozes: null, duracoes: cenas.map(() => 4.5), musica, saida: saidaAudio, tmp: tmpAudio });
+    trilha = montarTrilha({ vozes: null, duracoes: cenas.map(() => 4.5), musica, saida: saidaAudio, tmp: tmpAudio, seed, estilo });
   }
   await renderReel(browser, cenas, path.join(pasta, arquivo), path.join(pasta, `_quadros-${path.parse(arquivo).name}`),
     { duracoes: vozes ? duracoes : cenas.map(() => 4.5), trilha });
   fs.rmSync(tmpAudio, { recursive: true, force: true });
-  return { narracao: !!vozes, voz: vozes ? vozes.voz : null, musica: musica ? path.basename(musica) : 'trilha reserva' };
+  return { narracao: !!vozes, voz: vozes ? vozes.voz : null, musica: musica ? path.basename(musica) : `trilha do robô (${estilo || nomesEstilos[seed % nomesEstilos.length]})` };
 }
 
 module.exports = { fazerReel, cenasEFalas };

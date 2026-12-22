@@ -1,3 +1,4 @@
-Coloque aqui de 5 a 10 músicas instrumentais (mp3), livres para uso comercial.
-O robô usa uma diferente a cada Reels, baixinho por baixo da narração.
-Sem nenhuma música aqui, ele usa uma trilha simples que ele mesmo gera, para nenhum Reels sair mudo.
+Esta pasta é opcional. Sem nada aqui, o robô compõe a música de fundo sozinho a cada Reels
+(4 estilos que se revezam: corporativo, lofi, tech e calmo), sem direitos autorais.
+Se um dia quiserem usar músicas próprias, coloquem mp3 instrumentais livres para uso comercial aqui:
+o robô passa a usar essas no lugar das dele.
