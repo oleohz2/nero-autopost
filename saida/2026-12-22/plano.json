@@ -1,0 +1,92 @@
+{
+  "data": "2026-12-22",
+  "tema": "Sala de espera",
+  "textos_manha": "reserva",
+  "itens": [
+    {
+      "id": "manha-1",
+      "tipo": "STORY",
+      "hora": "06:30",
+      "arquivos": [
+        "manha-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-2",
+      "tipo": "STORY",
+      "hora": "07:00",
+      "arquivos": [
+        "manha-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-3",
+      "tipo": "STORY",
+      "hora": "07:20",
+      "arquivos": [
+        "manha-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-1",
+      "tipo": "STORY",
+      "hora": "13:30",
+      "arquivos": [
+        "tarde-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-2",
+      "tipo": "STORY",
+      "hora": "14:30",
+      "arquivos": [
+        "tarde-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-3",
+      "tipo": "STORY",
+      "hora": "15:15",
+      "arquivos": [
+        "tarde-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "feed",
+      "tipo": "CAROUSEL",
+      "hora": "19:00",
+      "arquivos": [
+        "feed-1.jpg",
+        "feed-2.jpg",
+        "feed-3.jpg",
+        "feed-4.jpg"
+      ],
+      "legenda": "Como é esperar na sua clínica?\n\nAtraso sem aviso, ambiente desconfortável e silêncio da recepção pesam na avaliação, mesmo com um ótimo atendimento depois.\n\nAvisar atrasos, oferecer conforto e usar a TV da recepção para informar sobre os tratamentos da clínica.\n\nSua recepção avisa quando há atraso? Conta aqui nos comentários.\n\nQuer ajuda para colocar isso em prática? Chama a gente no direct.\n\n#assessorianero #marketingparaclinicas #clinicas #brasilia #df",
+      "status": "pendente"
+    },
+    {
+      "id": "noite-1",
+      "tipo": "STORY",
+      "hora": "19:10",
+      "arquivos": [
+        "noite-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "noite-2",
+      "tipo": "STORY",
+      "hora": "20:00",
+      "arquivos": [
+        "noite-2.jpg"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
