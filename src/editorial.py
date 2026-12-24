@@ -1,6 +1,6 @@
 # Feed editorial da Nero: 3 fotos (foto real ocupando tudo + frase curta) e 3 tweets (fundo branco) por dia.
 # Uso: python src/editorial.py AAAA-MM-DD   (roda depois do gerar.js; acrescenta os posts no plano.json do dia)
-# Fotos: banco grátis Pexels (segredo PEXELS_API_KEY). Sem chave ou sem foto, o post sai em versão escura só com texto.
+# Fotos: bancos grátis Pixabay (segredo PIXABAY_API_KEY) e, se houver chave, Pexels (PEXELS_API_KEY). Sem chave ou sem foto, o post sai em versão escura só com texto.
 # Revisão automática opcional (segredo GEMINI_API_KEY): confere português e se a foto combina com o post.
 import base64, datetime, io, json, os, re, sys, urllib.parse, urllib.request
 from PIL import Image, ImageDraw, ImageFont, ImageStat
@@ -13,6 +13,7 @@ W, H = 1080, 1350
 LAR = (255, 106, 19); TINTA = (20, 20, 20); CLARO = (244, 241, 234); CINZA = (120, 120, 120)
 SANS, SANSB, SANSM, ITAL = A('InterTight-SemiBold.ttf'), A('InterTight-Bold.ttf'), A('InterTight-Medium.ttf'), A('InstrumentSerif-Italic.ttf')
 PEXELS = os.environ.get('PEXELS_API_KEY', '').strip()
+PIXABAY = os.environ.get('PIXABAY_API_KEY', '').strip()
 GEMINI = os.environ.get('GEMINI_API_KEY', '').strip()
 UA = {'User-Agent': 'nero-autopost/1.0'}
 
@@ -61,6 +62,18 @@ def fotos_pexels(busca):
         return [{'id': p['id'], 'url': p['src']['original'] + '?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop', 'autor': p.get('photographer', '')} for p in j.get('photos', [])]
     except Exception as e:
         print('Pexels falhou:', e); return []
+def fotos_pixabay(busca):
+    # Pixabay: grátis, uso comercial liberado. A foto é baixada e redesenhada pelo robô (não usamos o link direto deles).
+    if not PIXABAY: return []
+    try:
+        q = urllib.parse.urlencode({'key': PIXABAY, 'q': busca[:100], 'image_type': 'photo', 'orientation': 'vertical',
+                                    'safesearch': 'true', 'per_page': 20, 'min_width': 800})
+        j = json.loads(baixar(f'https://pixabay.com/api/?{q}'))
+        return [{'id': f"pixabay-{h['id']}", 'url': h['largeImageURL'], 'autor': h.get('user', '')} for h in j.get('hits', [])]
+    except Exception as e:
+        print('Pixabay falhou:', e); return []
+def buscar_fotos(busca):
+    return fotos_pixabay(busca) + fotos_pexels(busca)
 def recortar(im):
     im = im.convert('RGB'); r = max(W / im.width, H / im.height)
     im = im.resize((round(im.width * r), round(im.height * r)), Image.LANCZOS)
@@ -218,7 +231,7 @@ def main():
     usados = set()
     for k, (hora, p) in enumerate(zip(vagas_f, fotos)):
         frase = ' '.join(l.strip('*') for l in p['linhas']); foto = None; credito = None
-        for c in fotos_pexels(p['busca']):
+        for c in buscar_fotos(p['busca']):
             if c['id'] in usados: continue
             try: im = recortar(Image.open(io.BytesIO(baixar(c['url']))))
             except Exception as e: print('Foto não baixou:', e); continue
@@ -229,7 +242,7 @@ def main():
         nome = f'foto-{k + 1}.jpg'
         arte_editorial(p, foto, n_dia % 100).save(os.path.join(pasta, nome), quality=92)
         plano['itens'].append({'id': f'foto-{k + 1}', 'tipo': 'IMAGE', 'hora': hora, 'arquivos': [nome], 'legenda': legenda_foto(p),
-                               'status': 'pendente', 'foto_pexels': credito['id'] if credito else None, 'fotografo': credito['autor'] if credito else None})
+                               'status': 'pendente', 'foto_id': credito['id'] if credito else None, 'fotografo': credito['autor'] if credito else None})
     for k, (hora, t) in enumerate(zip(vagas_t, tweets)):
         nome = f'tweet-{k + 1}.jpg'
         arte_tweet(t).save(os.path.join(pasta, nome), quality=92)
