@@ -1,0 +1,44 @@
+{
+  "_como_usar": "Cada post usa 1 palavra-chave principal (na 1ª linha da legenda, no texto da arte quando couber e na narração do Reels) e até 3 secundárias no corpo, sempre de forma natural. Depois, 3 a 5 hashtags de nicho do mesmo grupo. Escolha pelo campo 'tema' do post; se nenhum grupo servir, use 'perfil'.",
+  "perfil": {
+    "principais": ["marketing para clínicas", "marketing para clínicas em Brasília", "marketing médico", "marketing odontológico"],
+    "secundarias": ["pacientes novos", "agenda cheia", "clínica em Brasília", "Asa Sul", "Asa Norte", "Águas Claras", "Noroeste", "Guará"],
+    "hashtags": ["#marketingparaclinicas", "#marketingmedico", "#marketingodontologico", "#clinicasbrasilia", "#brasilia"]
+  },
+  "agenda": {
+    "temas": ["Confirmação de consultas", "faltas", "agenda", "retorno"],
+    "principais": ["falta de paciente", "confirmação de consulta", "agenda da clínica"],
+    "secundarias": ["lembrete de consulta", "paciente que falta", "horário vazio", "lista de espera"],
+    "hashtags": ["#gestaodeclinicas", "#agendacheia", "#marketingparaclinicas", "#brasilia"]
+  },
+  "whatsapp": {
+    "temas": ["Tempo de resposta no WhatsApp", "atendimento", "recepção"],
+    "principais": ["atendimento no WhatsApp", "WhatsApp da clínica", "atendimento ao paciente"],
+    "secundarias": ["recepção da clínica", "resposta rápida", "primeiro contato", "secretária de clínica"],
+    "hashtags": ["#atendimentoaopaciente", "#gestaodeclinicas", "#marketingparaclinicas", "#brasilia"]
+  },
+  "google": {
+    "temas": ["Google", "Perfil da Empresa", "avaliações", "horário"],
+    "principais": ["Google Meu Negócio", "Perfil da Empresa no Google", "avaliações no Google"],
+    "secundarias": ["clínica perto de mim", "aparecer no Google", "horário de funcionamento", "nota no Google"],
+    "hashtags": ["#googlemeunegocio", "#marketinglocal", "#marketingparaclinicas", "#brasilia"]
+  },
+  "instagram": {
+    "temas": ["Instagram", "conteúdo", "Reels", "perfil"],
+    "principais": ["Instagram para clínicas", "Instagram para dentistas", "Instagram médico"],
+    "secundarias": ["conteúdo para clínica", "Reels para clínica", "bio do Instagram", "posts para clínica"],
+    "hashtags": ["#instagramparaclinicas", "#marketingodontologico", "#marketingmedico", "#brasilia"]
+  },
+  "trafego": {
+    "temas": ["anúncios", "tráfego pago", "captação"],
+    "principais": ["tráfego pago para clínicas", "anúncios para clínicas", "captação de pacientes"],
+    "secundarias": ["anúncio no Instagram", "anúncio no Google", "custo por paciente", "pacientes novos"],
+    "hashtags": ["#trafegopago", "#captacaodepacientes", "#marketingparaclinicas", "#brasilia"]
+  },
+  "estetica": {
+    "temas": ["estética", "harmonização", "procedimentos"],
+    "principais": ["marketing para clínica de estética", "clínica de estética em Brasília"],
+    "secundarias": ["harmonização facial", "biomedicina estética", "procedimentos estéticos"],
+    "hashtags": ["#clinicadeestetica", "#marketingparaestetica", "#esteticabrasilia", "#brasilia"]
+  }
+}

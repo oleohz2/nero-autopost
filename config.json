@@ -8,16 +8,24 @@
     "tarde-1": "13:30",
     "tarde-2": "14:30",
     "tarde-3": "15:15",
-    "feed": "19:00",
-    "noite-1": "19:10",
-    "noite-2": "20:00"
+    "noite-2": "20:00",
+    "foto-09:00": "09:00",
+    "tweet-11:00": "11:00",
+    "foto-13:00": "13:00",
+    "tweet-16:00": "16:00",
+    "foto-19:00": "19:00",
+    "tweet-21:00": "21:00"
   },
   "dias_reels": [
+    0,
     1,
+    2,
     3,
-    5
+    4,
+    5,
+    6
   ],
-  "hashtags": "#assessorianero #marketingparaclinicas #clinicas #brasilia #df",
+  "hashtags": "#marketingparaclinicas #marketingmedico #marketingodontologico #clinicasbrasilia #brasilia",
   "graph_version": "v26.0",
   "janela_atraso_min": 180,
   "rss": [
@@ -56,5 +64,16 @@
       "pt-BR-FranciscaNeural",
       "pt-BR-MacerioMultilingualNeural"
     ]
+  },
+  "feed": {
+    "09:00": "foto",
+    "11:00": "tweet",
+    "13:00": "foto",
+    "16:00": "tweet",
+    "19:00": "foto",
+    "21:00": "tweet"
+  },
+  "revisao": {
+    "modelo": "gemini-flash-latest"
   }
 }
