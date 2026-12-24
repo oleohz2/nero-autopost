@@ -31,6 +31,53 @@
       "status": "pendente"
     },
     {
+      "id": "foto-1",
+      "tipo": "IMAGE",
+      "hora": "09:00",
+      "arquivos": [
+        "foto-1.jpg"
+      ],
+      "legenda": "Véspera de Natal, a clínica descansa e a cidade desacelera.\n\nObrigado a cada clínica, profissional e paciente que caminhou com a gente este ano.\n\nA Nero deseja um Natal tranquilo, perto de quem importa.\n\nAssessoria Nero · marketing para clínicas em Brasília\n\n#marketingparaclinicas #marketingmedico #marketingodontologico #clinicasbrasilia #brasilia",
+      "status": "pendente",
+      "foto_id": "pixabay-3000311",
+      "fotografo": "NoeIIa"
+    },
+    {
+      "id": "tweet-1",
+      "tipo": "IMAGE",
+      "hora": "11:00",
+      "arquivos": [
+        "tweet-1.jpg"
+      ],
+      "legenda": "Hoje a agenda pode esperar. Feliz Natal.\n\nAssessoria Nero · marketing para clínicas\n\n#marketingparaclinicas #marketingmedico #marketingodontologico #clinicasbrasilia #brasilia",
+      "status": "pendente"
+    },
+    {
+      "id": "reel",
+      "tipo": "REEL",
+      "hora": "12:00",
+      "arquivos": [
+        "reel.mp4"
+      ],
+      "legenda": "Seu Instagram ensina ou só anuncia?\n\nConteúdo útil constrói a confiança que a venda precisa.\n\nAssessoria Nero · marketing para clínicas em Brasília\n\n#marketingparaclinicas #marketingmedico #marketingodontologico #clinicasbrasilia #brasilia",
+      "status": "pendente",
+      "narracao": true,
+      "voz": "pt-BR-AntonioNeural",
+      "musica": "trilha do robô (calmo)"
+    },
+    {
+      "id": "foto-2",
+      "tipo": "IMAGE",
+      "hora": "13:00",
+      "arquivos": [
+        "foto-2.jpg"
+      ],
+      "legenda": "Hoje as cadeiras que importam estão em volta da mesa.\n\nQue a noite seja de descanso, conversa boa e gente querida por perto.\n\nFeliz Natal, de toda a equipe da Nero.\n\nAssessoria Nero · marketing para clínicas em Brasília\n\n#marketingparaclinicas #marketingmedico #marketingodontologico #clinicasbrasilia #brasilia",
+      "status": "pendente",
+      "foto_id": "pixabay-2295052",
+      "fotografo": "StarFlames"
+    },
+    {
       "id": "tarde-1",
       "tipo": "STORY",
       "hora": "13:30",
@@ -58,26 +105,26 @@
       "status": "pendente"
     },
     {
-      "id": "feed",
-      "tipo": "CAROUSEL",
-      "hora": "19:00",
+      "id": "tweet-2",
+      "tipo": "IMAGE",
+      "hora": "16:00",
       "arquivos": [
-        "feed-1.jpg",
-        "feed-2.jpg",
-        "feed-3.jpg",
-        "feed-4.jpg"
+        "tweet-2.jpg"
       ],
-      "legenda": "Seu Instagram ensina ou só anuncia?\n\nEntender o próprio problema, conhecer quem vai atender e se sentir seguro. Promoção sozinha não entrega nada disso.\n\nAs perguntas que a recepção ouve todo dia. Cada uma pode virar um post que responde e aproxima.\n\nQual pergunta a sua recepção mais ouve? Conta aqui nos comentários.\n\nQuer ajuda para colocar isso em prática? Chama a gente no direct.\n\n#assessorianero #marketingparaclinicas #clinicas #brasilia #df",
+      "legenda": "Obrigado por acompanhar a Nero em 2026. Que a noite seja leve.\n\nAssessoria Nero · marketing para clínicas\n\n#marketingparaclinicas #marketingmedico #marketingodontologico #clinicasbrasilia #brasilia",
       "status": "pendente"
     },
     {
-      "id": "noite-1",
-      "tipo": "STORY",
-      "hora": "19:10",
+      "id": "foto-3",
+      "tipo": "IMAGE",
+      "hora": "19:00",
       "arquivos": [
-        "noite-1.jpg"
+        "foto-3.jpg"
       ],
-      "status": "pendente"
+      "legenda": "Avaliações no Google antigas passam a impressão de clínica parada.\n\nPedir avaliação logo após o atendimento, com o link pronto no WhatsApp, mantém o perfil vivo.\n\nRecente transmite confiança.\n\nAssessoria Nero · marketing para clínicas em Brasília\n\n#googlemeunegocio #marketinglocal #marketingparaclinicas #brasilia",
+      "status": "pendente",
+      "foto_id": "pixabay-4222025",
+      "fotografo": "monicore"
     },
     {
       "id": "noite-2",
@@ -87,6 +134,17 @@
         "noite-2.jpg"
       ],
       "status": "pendente"
+    },
+    {
+      "id": "tweet-3",
+      "tipo": "IMAGE",
+      "hora": "21:00",
+      "arquivos": [
+        "tweet-3.jpg"
+      ],
+      "legenda": "Bio confusa faz o paciente desistir antes de marcar.\n\nAssessoria Nero · Instagram para clínicas\n\n#instagramparaclinicas #marketingodontologico #marketingmedico #brasilia #marketingparaclinicas",
+      "status": "pendente"
     }
-  ]
+  ],
+  "data_especial": "Véspera de Natal"
 }
