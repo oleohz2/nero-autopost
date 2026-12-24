@@ -1,4 +1,4 @@
-// Gera os 9 criativos do dia (e o Reels em seg/qua/sex) e grava saida/AAAA-MM-DD/plano.json.
+// Gera os stories do dia e o Reels diário e grava saida/AAAA-MM-DD/plano.json.
 // Uso: node src/gerar.js [AAAA-MM-DD]   (sem data = hoje no fuso de Brasília)
 const fs = require('fs');
 const path = require('path');
@@ -62,26 +62,14 @@ async function main() {
     await story('tarde-2', stories.passos({ rotulo: 'Dica para aplicar hoje', titulo: t.dica.titulo, passos: t.dica.passos }));
     await story('tarde-3', stories.cta({ rotulo: 'Assessoria Nero', titulo: 'Quer que a gente olhe a sua clínica?', destaque: 'sua clínica', texto: 'Manda PERFIL no direct que a gente analisa o Instagram da sua clínica e te diz o que melhorar primeiro.', botao: 'Me chama no direct' }));
 
-    // NOITE: carrossel do feed
+    // NOITE: o feed agora é editorial (fotos e tweets), feito pelo src/editorial.py depois deste script.
     const f = t.feed;
-    const slides = [
-      ['feed-1.jpg', feed.capa(f)],
-      ['feed-2.jpg', feed.conteudo({ n: 1, ...f.slides[0] })],
-      ['feed-3.jpg', feed.conteudo({ n: 2, ...f.slides[1] })],
-      ['feed-4.jpg', feed.final({ pergunta: f.pergunta })],
-    ];
-    for (const [arq, html] of slides) await salvarJpg(browser, html, F.w, F.h, path.join(pasta, arq));
-    const legenda = `${f.gancho}\n\n${f.slides[0].texto}\n\n${f.slides[1].texto}\n\n${f.pergunta} Conta aqui nos comentários.\n\nQuer ajuda para colocar isso em prática? Chama a gente no direct.\n\n${config.hashtags}`;
-    itens.push({ id: 'feed', tipo: 'CAROUSEL', hora: H.feed, arquivos: slides.map((s) => s[0]), legenda, status: 'pendente' });
-
-    const capaB64 = fs.readFileSync(path.join(pasta, 'feed-1.jpg')).toString('base64');
-    await story('noite-1', stories.avisoFeed({ capaB64 }));
     await story('noite-2', stories.cta({ rotulo: 'Amanhã cedo', titulo: 'Tem Bom dia, doutor(a)', destaque: 'Bom dia, doutor(a)', texto: 'As notícias que mexem com a sua clínica, resumidas antes de você abrir as portas. Ativa as notificações.', botao: '@assessorianero' }));
 
-    // REELS: seg, qua e sex — o carrossel do dia animado
+    // REELS: todo dia no horário do config — o tema do dia animado, com narração e música
     if (config.dias_reels.includes(semana)) {
       const r = await fazerReel(browser, f, pasta, Math.floor(dia.getTime() / 864e5));
-      const legReel = `${f.gancho}\n\n${f.subtitulo}\n\n${f.pergunta}\n\nManda NERO no direct.\n\n${config.hashtags}`;
+      const legReel = `${f.gancho}\n\n${f.subtitulo}\n\nAssessoria Nero · marketing para clínicas em Brasília\n\n${config.hashtags}`;
       itens.push({ id: 'reel', tipo: 'REEL', hora: H.reel, arquivos: ['reel.mp4'], legenda: legReel, status: 'pendente', narracao: r.narracao, voz: r.voz, musica: r.musica });
     }
   } finally {

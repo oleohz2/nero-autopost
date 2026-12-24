@@ -50,6 +50,8 @@ async function publicar(item, data) {
     for (const a of item.arquivos) filhos.push((await api('POST', `${IG_USER_ID}/media`, { image_url: url(a), is_carousel_item: 'true' })).id);
     for (const f of filhos) await esperarPronto(f, 120);
     criacao = (await api('POST', `${IG_USER_ID}/media`, { media_type: 'CAROUSEL', children: filhos.join(','), caption: item.legenda })).id;
+  } else if (item.tipo === 'IMAGE') {
+    criacao = (await api('POST', `${IG_USER_ID}/media`, { image_url: url(item.arquivos[0]), caption: item.legenda })).id;
   } else if (item.tipo === 'REEL') {
     criacao = (await api('POST', `${IG_USER_ID}/media`, { media_type: 'REELS', video_url: url(item.arquivos[0]), caption: item.legenda, share_to_feed: 'true' })).id;
   } else throw new Error(`tipo desconhecido ${item.tipo}`);
