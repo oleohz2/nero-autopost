@@ -111,7 +111,9 @@
       "arquivos": [
         "tarde-2.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "ig_media_id": "17979718146179212",
+      "publicado_em": "2026-12-24T17:30:36.589Z"
     },
     {
       "id": "tarde-3",
