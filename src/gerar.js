@@ -69,7 +69,7 @@ async function main() {
     // REELS: todo dia no horário do config — o tema do dia animado, com narração e música
     if (config.dias_reels.includes(semana)) {
       const r = await fazerReel(browser, f, pasta, Math.floor(dia.getTime() / 864e5));
-      const legReel = `${f.gancho}\n\n${f.subtitulo}\n\nAssessoria Nero · marketing para clínicas em Brasília\n\n${config.hashtags}`;
+      const legReel = `${f.gancho}\n\n${f.subtitulo}\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n${config.hashtags}`;
       itens.push({ id: 'reel', tipo: 'REEL', hora: H.reel, arquivos: ['reel.mp4'], legenda: legReel, status: 'pendente', narracao: r.narracao, voz: r.voz, musica: r.musica });
     }
   } finally {

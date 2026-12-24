@@ -193,13 +193,18 @@ def arte_tweet(tw):
 PALAVRAS = C('palavras-chave.json')
 def hashtags(tema):
     g = PALAVRAS.get(tema) or PALAVRAS['perfil']
-    return ' '.join(list(dict.fromkeys(g['hashtags'] + ['#marketingparaclinicas']))[:5])
-def legenda_foto(p):
+    return ' '.join(list(dict.fromkeys(['#marketingparaclinicas'] + g['hashtags']))[:2])
+def assinatura(tema, semente):
+    g = PALAVRAS.get(tema) or PALAVRAS['perfil']
+    a = g.get('assinaturas') or PALAVRAS['perfil']['assinaturas']
+    return a[semente % len(a)]
+def legenda_foto(p, semente=0):
     l = p['legenda']
-    return '\n\n'.join([l['abertura'], l['observacao'], l['fechamento'], 'Assessoria Nero · marketing para clínicas em Brasília', hashtags(p['tema'])])
-def legenda_tweet(t):
-    g = PALAVRAS.get(t['tema']) or PALAVRAS['perfil']
-    return '\n\n'.join([f"{t['texto']} {t['destaque']}", f"Assessoria Nero · {g['principais'][0]}", hashtags(t['tema'])])
+    return '\n\n'.join([l['abertura'], l['observacao'], l['fechamento'], assinatura(p['tema'], semente),
+                        'Assessoria Nero', hashtags(p['tema'])])
+def legenda_tweet(t, semente=0):
+    return '\n\n'.join([f"{t['texto']} {t['destaque']}", assinatura(t['tema'], semente),
+                        'Assessoria Nero', hashtags(t['tema'])])
 
 # ---------- principal ----------
 def main():
@@ -241,12 +246,12 @@ def main():
         if foto is None: print(f'Sem foto para "{frase}": saindo na versão escura só com texto.')
         nome = f'foto-{k + 1}.jpg'
         arte_editorial(p, foto, n_dia % 100).save(os.path.join(pasta, nome), quality=92)
-        plano['itens'].append({'id': f'foto-{k + 1}', 'tipo': 'IMAGE', 'hora': hora, 'arquivos': [nome], 'legenda': legenda_foto(p),
+        plano['itens'].append({'id': f'foto-{k + 1}', 'tipo': 'IMAGE', 'hora': hora, 'arquivos': [nome], 'legenda': legenda_foto(p, n_dia + k),
                                'status': 'pendente', 'foto_id': credito['id'] if credito else None, 'fotografo': credito['autor'] if credito else None})
     for k, (hora, t) in enumerate(zip(vagas_t, tweets)):
         nome = f'tweet-{k + 1}.jpg'
         arte_tweet(t).save(os.path.join(pasta, nome), quality=92)
-        plano['itens'].append({'id': f'tweet-{k + 1}', 'tipo': 'IMAGE', 'hora': hora, 'arquivos': [nome], 'legenda': legenda_tweet(t), 'status': 'pendente'})
+        plano['itens'].append({'id': f'tweet-{k + 1}', 'tipo': 'IMAGE', 'hora': hora, 'arquivos': [nome], 'legenda': legenda_tweet(t, n_dia + k), 'status': 'pendente'})
     plano['itens'].sort(key=lambda it: it['hora'])
     plano['data_especial'] = esp['nome'] if esp else None
     json.dump(plano, open(arq, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
