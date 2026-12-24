@@ -21,9 +21,11 @@
       "arquivos": [
         "manha-2.jpg"
       ],
-      "status": "pendente",
+      "status": "publicado",
       "tentativas": 1,
-      "ultimo_erro": "17841432610382960/media_publish: Media ID is not available"
+      "ultimo_erro": "17841432610382960/media_publish: Media ID is not available",
+      "ig_media_id": "18026153936728972",
+      "publicado_em": "2026-12-24T10:11:02.477Z"
     },
     {
       "id": "manha-3",
