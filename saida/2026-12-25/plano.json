@@ -1,0 +1,150 @@
+{
+  "data": "2026-12-25",
+  "tema": "Origem dos pacientes",
+  "textos_manha": "reserva",
+  "itens": [
+    {
+      "id": "manha-1",
+      "tipo": "STORY",
+      "hora": "06:30",
+      "arquivos": [
+        "manha-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-2",
+      "tipo": "STORY",
+      "hora": "07:00",
+      "arquivos": [
+        "manha-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-3",
+      "tipo": "STORY",
+      "hora": "07:20",
+      "arquivos": [
+        "manha-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "foto-1",
+      "tipo": "IMAGE",
+      "hora": "09:00",
+      "arquivos": [
+        "foto-1.jpg"
+      ],
+      "legenda": "Natal é dia de deixar o celular de lado.\n\nQuem cuida dos outros o ano inteiro também merece ser cuidado.\n\nFeliz Natal, com carinho, Assessoria Nero.\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente",
+      "foto_id": "pixabay-7830087",
+      "fotografo": "RuslanSikunov"
+    },
+    {
+      "id": "tweet-1",
+      "tipo": "IMAGE",
+      "hora": "11:00",
+      "arquivos": [
+        "tweet-1.jpg"
+      ],
+      "legenda": "Hoje ninguém precisa confirmar consulta. Só aproveitar.\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente"
+    },
+    {
+      "id": "reel",
+      "tipo": "REEL",
+      "hora": "12:00",
+      "arquivos": [
+        "reel.mp4"
+      ],
+      "legenda": "Uma pergunta no cadastro pode mudar o seu marketing.\n\nUma pergunta simples que orienta todo o investimento.\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n#marketingparaclinicas #brasilia",
+      "status": "pendente",
+      "narracao": true,
+      "voz": "pt-BR-AntonioNeural",
+      "musica": "trilha do robô (corporativo)"
+    },
+    {
+      "id": "foto-2",
+      "tipo": "IMAGE",
+      "hora": "13:00",
+      "arquivos": [
+        "foto-2.jpg"
+      ],
+      "legenda": "Hoje o tempo é de quem está por perto.\n\nA gente volta amanhã com novidades para a sua clínica.\n\nFeliz Natal.\n\nAssessoria de marketing médico e odontológico em Brasília, do Plano Piloto a Águas Claras.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente",
+      "foto_id": "pixabay-7638962",
+      "fotografo": "Sunriseforever"
+    },
+    {
+      "id": "tarde-1",
+      "tipo": "STORY",
+      "hora": "13:30",
+      "arquivos": [
+        "tarde-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-2",
+      "tipo": "STORY",
+      "hora": "14:30",
+      "arquivos": [
+        "tarde-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-3",
+      "tipo": "STORY",
+      "hora": "15:15",
+      "arquivos": [
+        "tarde-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-2",
+      "tipo": "IMAGE",
+      "hora": "16:00",
+      "arquivos": [
+        "tweet-2.jpg"
+      ],
+      "legenda": "Cuidar dos outros o ano inteiro é bonito. Hoje, cuide de você.\n\nAssessoria de marketing médico e odontológico em Brasília, do Plano Piloto a Águas Claras.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente"
+    },
+    {
+      "id": "foto-3",
+      "tipo": "IMAGE",
+      "hora": "19:00",
+      "arquivos": [
+        "foto-3.jpg"
+      ],
+      "legenda": "Confirmação de consulta é rotina, não favor.\n\nUma mensagem padrão, enviada sempre no mesmo horário, tira esse peso da recepção.\n\nRotina boa trabalha sozinha.\n\nConfirmação de consulta, lista de espera e agenda da clínica cheia: é disso que cuidamos.\n\nAssessoria Nero\n\n#marketingparaclinicas #gestaodeclinicas",
+      "status": "pendente",
+      "foto_id": "pixabay-4091620",
+      "fotografo": "fernandozhiminaicela"
+    },
+    {
+      "id": "noite-2",
+      "tipo": "STORY",
+      "hora": "20:00",
+      "arquivos": [
+        "noite-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-3",
+      "tipo": "IMAGE",
+      "hora": "21:00",
+      "arquivos": [
+        "tweet-3.jpg"
+      ],
+      "legenda": "Mesmo anúncio por meses cansa até quem gostou dele.\n\nTráfego pago para clínicas, com o custo por paciente sempre à vista.\n\nAssessoria Nero\n\n#marketingparaclinicas #trafegopago",
+      "status": "pendente"
+    }
+  ],
+  "data_especial": "Natal"
+}
