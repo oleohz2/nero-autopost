@@ -1,0 +1,150 @@
+{
+  "data": "2026-12-26",
+  "tema": "Lista de espera",
+  "textos_manha": "reserva",
+  "itens": [
+    {
+      "id": "manha-1",
+      "tipo": "STORY",
+      "hora": "06:30",
+      "arquivos": [
+        "manha-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-2",
+      "tipo": "STORY",
+      "hora": "07:00",
+      "arquivos": [
+        "manha-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-3",
+      "tipo": "STORY",
+      "hora": "07:20",
+      "arquivos": [
+        "manha-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "foto-1",
+      "tipo": "IMAGE",
+      "hora": "09:00",
+      "arquivos": [
+        "foto-1.jpg"
+      ],
+      "legenda": "Anúncios para clínicas cansam o público com o tempo.\n\nTrocar a foto e a frase a cada poucas semanas devolve a atenção sem aumentar o investimento.\n\nÀs vezes, só falta novidade.\n\nAnúncios para clínicas pensados para trazer pacientes novos, não só cliques.\n\nAssessoria Nero\n\n#marketingparaclinicas #trafegopago",
+      "status": "pendente",
+      "foto_id": "pixabay-1276384",
+      "fotografo": "carlosalvarenga"
+    },
+    {
+      "id": "tweet-1",
+      "tipo": "IMAGE",
+      "hora": "11:00",
+      "arquivos": [
+        "tweet-1.jpg"
+      ],
+      "legenda": "Nem todo crescimento é barulhento. Alguns são só bem feitos.\n\nAssessoria de marketing médico e odontológico em Brasília, do Plano Piloto a Águas Claras.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente"
+    },
+    {
+      "id": "reel",
+      "tipo": "REEL",
+      "hora": "12:00",
+      "arquivos": [
+        "reel.mp4"
+      ],
+      "legenda": "Horário desmarcado não precisa ficar vazio.\n\nComo não perder horários quando um paciente desmarca.\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n#marketingparaclinicas #brasilia",
+      "status": "pendente",
+      "narracao": true,
+      "voz": "pt-BR-AntonioNeural",
+      "musica": "trilha do robô (lofi)"
+    },
+    {
+      "id": "foto-2",
+      "tipo": "IMAGE",
+      "hora": "13:00",
+      "arquivos": [
+        "foto-2.jpg"
+      ],
+      "legenda": "Assessoria de marketing para clínicas em Brasília.\n\nA Nero cuida de Instagram, Google e anúncios de clínicas da cidade, com o olhar de quem conhece cada região.\n\nPerto de quem atende perto.\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente",
+      "foto_id": "pixabay-83837",
+      "fotografo": "12019"
+    },
+    {
+      "id": "tarde-1",
+      "tipo": "STORY",
+      "hora": "13:30",
+      "arquivos": [
+        "tarde-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-2",
+      "tipo": "STORY",
+      "hora": "14:30",
+      "arquivos": [
+        "tarde-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-3",
+      "tipo": "STORY",
+      "hora": "15:15",
+      "arquivos": [
+        "tarde-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-2",
+      "tipo": "IMAGE",
+      "hora": "16:00",
+      "arquivos": [
+        "tweet-2.jpg"
+      ],
+      "legenda": "Agenda cheia na terça começa com a confirmação de segunda.\n\nConfirmação de consulta, lista de espera e agenda da clínica cheia: é disso que cuidamos.\n\nAssessoria Nero\n\n#marketingparaclinicas #gestaodeclinicas",
+      "status": "pendente"
+    },
+    {
+      "id": "foto-3",
+      "tipo": "IMAGE",
+      "hora": "19:00",
+      "arquivos": [
+        "foto-3.jpg"
+      ],
+      "legenda": "Atendimento no WhatsApp funciona melhor com mensagens claras.\n\nTexto curto, com horário e valor quando o paciente pede, é mais fácil de ler entre uma tarefa e outra.\n\nClareza poupa o tempo dos dois lados.\n\nAtendimento ao paciente rápido e educado também é marketing para clínicas.\n\nAssessoria Nero\n\n#marketingparaclinicas #atendimentoaopaciente",
+      "status": "pendente",
+      "foto_id": "pixabay-8625474",
+      "fotografo": "Surprising_Media"
+    },
+    {
+      "id": "noite-2",
+      "tipo": "STORY",
+      "hora": "20:00",
+      "arquivos": [
+        "noite-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-3",
+      "tipo": "IMAGE",
+      "hora": "21:00",
+      "arquivos": [
+        "tweet-3.jpg"
+      ],
+      "legenda": "Responder rápido não é pressa. É respeito pelo tempo do paciente.\n\nAtendimento ao paciente rápido e educado também é marketing para clínicas.\n\nAssessoria Nero\n\n#marketingparaclinicas #atendimentoaopaciente",
+      "status": "pendente"
+    }
+  ],
+  "data_especial": null
+}
