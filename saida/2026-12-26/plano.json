@@ -157,7 +157,9 @@
       "arquivos": [
         "noite-2.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "ig_media_id": "18091381229557083",
+      "publicado_em": "2026-12-26T23:00:52.690Z"
     },
     {
       "id": "tweet-3",
