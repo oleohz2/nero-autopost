@@ -120,7 +120,9 @@
       "arquivos": [
         "tarde-3.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "ig_media_id": "17950617834378879",
+      "publicado_em": "2026-12-26T18:20:42.352Z"
     },
     {
       "id": "tweet-2",
