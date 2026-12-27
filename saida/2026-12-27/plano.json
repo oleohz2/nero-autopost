@@ -46,7 +46,9 @@
       "legenda": "Falta de paciente às 14h quase nunca é descaso. É esquecimento.\n\nUma confirmação de consulta na véspera, com resposta simples pelo WhatsApp, devolve esse horário para a agenda da clínica.\n\nQuem remarca libera a vaga para a lista de espera.\n\nConfirmação de consulta, lista de espera e agenda da clínica cheia: é disso que cuidamos.\n\nAssessoria Nero\n\n#marketingparaclinicas #gestaodeclinicas",
       "status": "pendente",
       "foto_id": "pixabay-9529139",
-      "fotografo": "Mollyroselee"
+      "fotografo": "Mollyroselee",
+      "tentativas": 1,
+      "ultimo_erro": "17841432610382960/media_publish: Media ID is not available"
     },
     {
       "id": "tweet-1",
