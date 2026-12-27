@@ -1,0 +1,150 @@
+{
+  "data": "2026-12-27",
+  "tema": "Anúncio sem destino certo",
+  "textos_manha": "reserva",
+  "itens": [
+    {
+      "id": "manha-1",
+      "tipo": "STORY",
+      "hora": "06:30",
+      "arquivos": [
+        "manha-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-2",
+      "tipo": "STORY",
+      "hora": "07:00",
+      "arquivos": [
+        "manha-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-3",
+      "tipo": "STORY",
+      "hora": "07:20",
+      "arquivos": [
+        "manha-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "foto-1",
+      "tipo": "IMAGE",
+      "hora": "09:00",
+      "arquivos": [
+        "foto-1.jpg"
+      ],
+      "legenda": "Falta de paciente às 14h quase nunca é descaso. É esquecimento.\n\nUma confirmação de consulta na véspera, com resposta simples pelo WhatsApp, devolve esse horário para a agenda da clínica.\n\nQuem remarca libera a vaga para a lista de espera.\n\nConfirmação de consulta, lista de espera e agenda da clínica cheia: é disso que cuidamos.\n\nAssessoria Nero\n\n#marketingparaclinicas #gestaodeclinicas",
+      "status": "pendente",
+      "foto_id": "pixabay-9529139",
+      "fotografo": "Mollyroselee"
+    },
+    {
+      "id": "tweet-1",
+      "tipo": "IMAGE",
+      "hora": "11:00",
+      "arquivos": [
+        "tweet-1.jpg"
+      ],
+      "legenda": "Paciente não some porque desistiu. Some porque ninguém confirmou a consulta.\n\nConfirmação de consulta, lista de espera e agenda da clínica cheia: é disso que cuidamos.\n\nAssessoria Nero\n\n#marketingparaclinicas #gestaodeclinicas",
+      "status": "pendente"
+    },
+    {
+      "id": "reel",
+      "tipo": "REEL",
+      "hora": "12:00",
+      "arquivos": [
+        "reel.mp4"
+      ],
+      "legenda": "Antes de aumentar o anúncio, olhe o atendimento.\n\nO anúncio traz a pessoa. O resto da clínica precisa receber.\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n#marketingparaclinicas #brasilia",
+      "status": "pendente",
+      "narracao": true,
+      "voz": "pt-BR-AntonioNeural",
+      "musica": "trilha do robô (tech)"
+    },
+    {
+      "id": "foto-2",
+      "tipo": "IMAGE",
+      "hora": "13:00",
+      "arquivos": [
+        "foto-2.jpg"
+      ],
+      "legenda": "Atendimento no WhatsApp começa antes da consulta.\n\nQuem procura uma clínica costuma escrever para três ao mesmo tempo e fica com a que responde primeiro.\n\nResponder rápido também é cuidado.\n\nAtendimento ao paciente rápido e educado também é marketing para clínicas.\n\nAssessoria Nero\n\n#marketingparaclinicas #atendimentoaopaciente",
+      "status": "pendente",
+      "foto_id": null,
+      "fotografo": null
+    },
+    {
+      "id": "tarde-1",
+      "tipo": "STORY",
+      "hora": "13:30",
+      "arquivos": [
+        "tarde-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-2",
+      "tipo": "STORY",
+      "hora": "14:30",
+      "arquivos": [
+        "tarde-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-3",
+      "tipo": "STORY",
+      "hora": "15:15",
+      "arquivos": [
+        "tarde-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-2",
+      "tipo": "IMAGE",
+      "hora": "16:00",
+      "arquivos": [
+        "tweet-2.jpg"
+      ],
+      "legenda": "Quem pergunta preço no WhatsApp costuma chamar três clínicas ao mesmo tempo. Fica com a que responde primeiro.\n\nAtendimento ao paciente rápido e educado também é marketing para clínicas.\n\nAssessoria Nero\n\n#marketingparaclinicas #atendimentoaopaciente",
+      "status": "pendente"
+    },
+    {
+      "id": "foto-3",
+      "tipo": "IMAGE",
+      "hora": "19:00",
+      "arquivos": [
+        "foto-3.jpg"
+      ],
+      "legenda": "Marketing para clínicas em Brasília tem sotaque próprio.\n\nAsa Sul, Águas Claras, Noroeste e Guará buscam a mesma coisa de jeitos diferentes. Conhecer o bairro muda o anúncio, a foto e a frase.\n\nÉ daqui que a Nero trabalha.\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente",
+      "foto_id": "pixabay-3900070",
+      "fotografo": "Raphael_FMP"
+    },
+    {
+      "id": "noite-2",
+      "tipo": "STORY",
+      "hora": "20:00",
+      "arquivos": [
+        "noite-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-3",
+      "tipo": "IMAGE",
+      "hora": "21:00",
+      "arquivos": [
+        "tweet-3.jpg"
+      ],
+      "legenda": "O paciente escolhe a clínica pelo Instagram antes de escolher pelo preço. O perfil é a primeira consulta.\n\nInstagram para clínicas e dentistas, com conteúdo real e constância.\n\nAssessoria Nero\n\n#marketingparaclinicas #instagramparaclinicas",
+      "status": "pendente"
+    }
+  ],
+  "data_especial": null
+}
