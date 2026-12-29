@@ -53,20 +53,6 @@
       "status": "pendente"
     },
     {
-      "id": "reel",
-      "tipo": "REEL",
-      "hora": "12:00",
-      "arquivos": [
-        "reel.mp4"
-      ],
-      "legenda": "Você sabe quanto custa cada hora da sua clínica?\n\nConhecer o custo de cada atendimento muda as decisões da clínica.\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n#marketingparaclinicas #brasilia\n\nVídeo de abertura: Destroyer Experiment, CC BY 3.0, via Wikimedia Commons.",
-      "status": "pendente",
-      "narracao": true,
-      "voz": "pt-BR-AntonioNeural",
-      "musica": "trilha do robô (corporativo)",
-      "gancho": "melancia-carro"
-    },
-    {
       "id": "foto-2",
       "tipo": "IMAGE",
       "hora": "13:00",
@@ -147,5 +133,6 @@
       "status": "pendente"
     }
   ],
-  "data_especial": null
+  "data_especial": null,
+  "reels_segurados": "Reels diário segurado a pedido do Mauricio até aprovar o modelo novo (29/12)."
 }
