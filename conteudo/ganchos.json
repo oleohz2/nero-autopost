@@ -1,20 +1,63 @@
 {
   "LEIA": "Vídeos reais para abrir os Reels. Só domínio público ou CC BY (com crédito na legenda). 'ativo' liga o gancho nos Reels do dia; 'dias' usa 0 = domingo. Só entram os vídeos com 'aprovado': true. 'impacto' (segundos) fixa o corte à mão; vazio = o robô acha sozinho.",
   "ativo": false,
-  "dias": [1, 3, 5],
+  "dias": [
+    1,
+    3,
+    5
+  ],
   "videos": [
     {
-      "id": "batida-nhtsa",
-      "descricao": "teste de colisão de uma picape (governo dos EUA)",
-      "arquivo": "https://upload.wikimedia.org/wikipedia/commons/9/93/2017_Honda_Ridgeline_Crash_Test-NHTSA.gif",
-      "pagina": "https://commons.wikimedia.org/wiki/File:2017_Honda_Ridgeline_Crash_Test-NHTSA.gif",
-      "licenca": "Domínio público",
-      "autor": "NHTSA (governo dos EUA)",
       "credito_obrigatorio": false,
       "impacto": null,
-      "segundos_antes": 3.0,
+      "segundos_antes": 2.2,
       "segundos_depois": 0.15,
-      "aprovado": false
+      "aprovado": false,
+      "id": "batida-ambulancia",
+      "descricao": "teste de colisão de uma ambulância (governo dos EUA)",
+      "arquivo": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Crash_Testing_an_Ambulance.webm",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Crash_Testing_an_Ambulance.webm",
+      "licenca": "Domínio público",
+      "autor": "NIOSH, CDC (governo dos EUA)"
+    },
+    {
+      "credito_obrigatorio": false,
+      "impacto": null,
+      "segundos_antes": 2.2,
+      "segundos_depois": 0.15,
+      "aprovado": false,
+      "id": "batida-ems",
+      "descricao": "testes de colisão com ambulância e equipamentos (governo dos EUA)",
+      "arquivo": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Improving_EMS_Worker_and_Patient_Safety_Through_Crash_Testing.webm",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Improving_EMS_Worker_and_Patient_Safety_Through_Crash_Testing.webm",
+      "licenca": "Domínio público",
+      "autor": "NIOSH, CDC (governo dos EUA)"
+    },
+    {
+      "credito_obrigatorio": false,
+      "impacto": null,
+      "segundos_antes": 2.2,
+      "segundos_depois": 0.15,
+      "aprovado": false,
+      "id": "batida-aviao-antigo",
+      "descricao": "teste de colisão antigo de transporte aéreo (filme de arquivo)",
+      "arquivo": "https://upload.wikimedia.org/wikipedia/commons/6/6d/F-453_Clip_of_Crash_Transport_Safety_Test_Part_2_%287009324553%29.webm",
+      "pagina": "https://commons.wikimedia.org/wiki/File:F-453_Clip_of_Crash_Transport_Safety_Test_Part_2_(7009324553).webm",
+      "licenca": "Domínio público",
+      "autor": "San Diego Air & Space Museum Archives"
+    },
+    {
+      "credito_obrigatorio": true,
+      "impacto": null,
+      "segundos_antes": 2.2,
+      "segundos_depois": 0.15,
+      "aprovado": false,
+      "id": "melancia-carro",
+      "descricao": "carro passa por cima de uma melancia (satisfatório)",
+      "arquivo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/EXPERIMENT-_WATERMELON_VS_CAR_Crushing_Crunchy_%26_Soft_Things_by_Car%21.webm",
+      "pagina": "https://commons.wikimedia.org/wiki/File:EXPERIMENT-_WATERMELON_VS_CAR_Crushing_Crunchy_%26_Soft_Things_by_Car!.webm",
+      "licenca": "CC BY 3.0",
+      "autor": "Destroyer Experiment"
     },
     {
       "id": "queda-nasa",
@@ -25,7 +68,7 @@
       "autor": "NASA Langley Research Center",
       "credito_obrigatorio": false,
       "impacto": null,
-      "segundos_antes": 3.0,
+      "segundos_antes": 2.2,
       "segundos_depois": 0.15,
       "aprovado": false
     },

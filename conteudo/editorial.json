@@ -1,38 +1,2523 @@
 [
- {"tema":"agenda","linhas":["14h.","Uma cadeira","*vazia.*"],"busca":"empty dental chair clinic","alt":"Consultório odontológico vazio com a cadeira pronta para o atendimento.","legenda":{"abertura":"Falta de paciente às 14h quase nunca é descaso. É esquecimento.","observacao":"Uma confirmação de consulta na véspera, com resposta simples pelo WhatsApp, devolve esse horário para a agenda da clínica.","fechamento":"Quem remarca libera a vaga para a lista de espera."}},
- {"tema":"whatsapp","linhas":["Ela já mandou","*três mensagens.*"],"busca":"woman waiting room phone","alt":"Mulher sentada em uma sala de espera olhando o celular.","legenda":{"abertura":"Atendimento no WhatsApp começa antes da consulta.","observacao":"Quem procura uma clínica costuma escrever para três ao mesmo tempo e fica com a que responde primeiro.","fechamento":"Responder rápido também é cuidado."}},
- {"tema":"perfil","linhas":["Hoje, a visita é","*Brasília.*"],"busca":"Brasilia cathedral","alt":"Catedral de Brasília ao entardecer.","legenda":{"abertura":"Marketing para clínicas em Brasília tem sotaque próprio.","observacao":"Asa Sul, Águas Claras, Noroeste e Guará buscam a mesma coisa de jeitos diferentes. Conhecer o bairro muda o anúncio, a foto e a frase.","fechamento":"É daqui que a Nero trabalha."}},
- {"tema":"trafego","linhas":["Quatro cadeiras.","*Ninguém esperando.*"],"busca":"empty waiting room chairs","alt":"Sala de espera vazia com quatro cadeiras.","legenda":{"abertura":"Captação de pacientes começa longe da recepção.","observacao":"Antes de pensar em reforma, vale saber onde o paciente procura a sua clínica: no Google, no Instagram ou na indicação de alguém.","fechamento":"É por aí que a sala enche."}},
- {"tema":"agenda","linhas":["Luz acesa,","*cadeira cheia?*"],"busca":"dentist adjusting lamp patient","alt":"Dentista ajustando a luz sobre um paciente na cadeira.","legenda":{"abertura":"Agenda da clínica cheia não acontece por acaso.","observacao":"Retorno marcado na saída, lembrete na véspera e uma mensagem depois do atendimento seguram o paciente perto.","fechamento":"A luz acesa é só a parte que aparece."}},
- {"tema":"google","linhas":["Ele procurou","*perto de casa.*"],"busca":"man looking at phone street","alt":"Homem na rua olhando o celular.","legenda":{"abertura":"Quem digita clínica perto de mim decide em poucos segundos.","observacao":"Foto da fachada, horário de funcionamento certo e avaliações recentes no Perfil da Empresa no Google pesam mais que qualquer anúncio.","fechamento":"O primeiro contato acontece no mapa."}},
- {"tema":"whatsapp","linhas":["A recepção","*às 8h01.*"],"busca":"clinic reception desk","alt":"Balcão de recepção de uma clínica pela manhã.","legenda":{"abertura":"A recepção da clínica é o primeiro atendimento ao paciente.","observacao":"As mensagens da noite esperam resposta logo cedo. Uma resposta pronta e educada para as perguntas mais comuns poupa tempo da equipe.","fechamento":"Quem chega primeiro ao paciente fica com ele."}},
- {"tema":"instagram","linhas":["Um perfil","*sem rosto.*"],"busca":"doctor portrait smiling clinic","alt":"Profissional de saúde sorrindo dentro da clínica.","legenda":{"abertura":"Instagram para clínicas funciona melhor com gente de verdade.","observacao":"O paciente quer saber quem vai atendê-lo. Foto da equipe, bastidor do consultório e a voz do profissional geram mais confiança que arte pronta.","fechamento":"Confiança começa pelo rosto."}},
- {"tema":"google","linhas":["Cinco estrelas,","*nenhuma resposta.*"],"busca":"hands holding smartphone review","alt":"Mãos segurando um celular.","legenda":{"abertura":"Avaliações no Google também são conversa.","observacao":"Responder cada avaliação, boa ou ruim, mostra para o próximo paciente que alguém do outro lado escuta.","fechamento":"Um obrigado escrito vale mais que a estrela."}},
- {"tema":"estetica","linhas":["Antes do espelho,","*a conversa.*"],"busca":"aesthetic clinic consultation","alt":"Consulta em uma clínica de estética.","legenda":{"abertura":"Marketing para clínica de estética vende segurança antes do resultado.","observacao":"Explicar o procedimento, o tempo de recuperação e o que esperar deixa o paciente mais tranquilo para marcar.","fechamento":"Quem entende, confia."}},
- {"tema":"agenda","linhas":["Segunda-feira,","*agenda em branco.*"],"busca":"calendar planner desk","alt":"Agenda aberta sobre uma mesa de trabalho.","legenda":{"abertura":"Agenda da clínica vazia na segunda costuma ter explicação na sexta.","observacao":"Confirmar na sexta as consultas de segunda evita faltas e abre espaço para encaixes.","fechamento":"Um hábito simples muda a semana."}},
- {"tema":"trafego","linhas":["R$ 50 por dia.","*Para quem?*"],"busca":"laptop analytics dashboard","alt":"Notebook mostrando gráficos de resultados.","legenda":{"abertura":"Tráfego pago para clínicas começa pelo público certo.","observacao":"Anúncio para todo mundo custa caro e traz pouco paciente. Bairro, idade e interesse bem escolhidos fazem o mesmo valor render mais.","fechamento":"Antes do orçamento, o endereço."}},
- {"tema":"instagram","linhas":["Doze segundos","*de bastidor.*"],"busca":"filming smartphone clinic","alt":"Celular gravando um vídeo dentro de um consultório.","legenda":{"abertura":"Reels para clínica não precisam de estúdio.","observacao":"Mostrar a esterilização, a chegada da equipe ou a preparação da sala aproxima o paciente da rotina real.","fechamento":"O simples também é conteúdo."}},
- {"tema":"whatsapp","linhas":["Quanto custa?","*E depois, silêncio.*"],"busca":"person typing phone message","alt":"Pessoa digitando uma mensagem no celular.","legenda":{"abertura":"Atendimento no WhatsApp não termina no preço.","observacao":"Depois do valor, vale perguntar o que o paciente procura e oferecer um horário. Quem só recebe um número costuma sumir.","fechamento":"Preço sem conversa vira comparação."}},
- {"tema":"perfil","linhas":["Uma clínica,","*mil detalhes.*"],"busca":"modern clinic interior plants","alt":"Interior de uma clínica moderna com plantas.","legenda":{"abertura":"Marketing para clínicas também está no que o paciente sente ao chegar.","observacao":"Cheiro, luz, música baixa e uma recepção que chama pelo nome contam a história da marca antes de qualquer post.","fechamento":"O detalhe é o que fica."}},
- {"tema":"google","linhas":["Fechado","*às 18h?*"],"busca":"closed door clinic evening","alt":"Porta de vidro de uma clínica ao fim do dia.","legenda":{"abertura":"Horário de funcionamento errado no Google custa pacientes.","observacao":"Quem vê aberto, liga e não é atendido raramente tenta de novo. Feriados e recessos precisam estar atualizados no Perfil da Empresa.","fechamento":"Informação certa também é atendimento."}},
- {"tema":"estetica","linhas":["O resultado","*começa na foto.*"],"busca":"skincare treatment woman","alt":"Mulher recebendo um cuidado com a pele.","legenda":{"abertura":"Procedimentos estéticos pedem fotos honestas.","observacao":"Luz natural, mesmo ângulo e autorização do paciente valem mais que filtro. É isso que transmite confiança.","fechamento":"Verdade também é estética."}},
- {"tema":"agenda","linhas":["Ele voltou","*seis meses depois.*"],"busca":"dentist patient smiling consultation","alt":"Dentista conversando com um paciente sorridente.","legenda":{"abertura":"Retorno de paciente é o marketing mais barato da clínica.","observacao":"Um lembrete na data certa traz de volta quem já confia em você, sem custo de anúncio.","fechamento":"Cuidar de quem já veio também é crescer."}},
- {"tema":"trafego","linhas":["Clicou.","*E aí?*"],"busca":"finger touching phone screen","alt":"Dedo tocando a tela de um celular.","legenda":{"abertura":"Anúncios para clínicas precisam de um caminho depois do clique.","observacao":"Se o anúncio leva para um WhatsApp que demora ou para um site confuso, o paciente se perde. O clique é só a porta.","fechamento":"Anúncio bom termina em consulta marcada."}},
- {"tema":"instagram","linhas":["A bio","*em três segundos.*"],"busca":"phone instagram profile hand","alt":"Mão segurando um celular com um perfil aberto.","legenda":{"abertura":"A bio do Instagram da clínica responde três perguntas.","observacao":"O que vocês fazem, onde ficam e como marcar. Se a pessoa precisa procurar, ela desiste.","fechamento":"Clareza também é design."}},
- {"tema":"perfil","linhas":["O cuidado","*que se vê.*"],"busca":"doctor hands gloves care","alt":"Mãos de um profissional de saúde com luvas.","legenda":{"abertura":"Marketing médico e odontológico começa no cuidado real.","observacao":"Mostrar biossegurança, preparo e atenção ao paciente comunica mais que qualquer promessa.","fechamento":"O cuidado é a mensagem."}},
- {"tema":"whatsapp","linhas":["Depois da consulta,","*uma mensagem.*"],"busca":"woman smiling reading phone home","alt":"Mulher sorrindo enquanto lê o celular em casa.","legenda":{"abertura":"Atendimento ao paciente continua depois que ele vai embora.","observacao":"Perguntar como ele está, alguns dias depois, mostra cuidado de verdade. Poucas clínicas fazem, por isso fica marcado.","fechamento":"Lembrança gera indicação."}},
- {"tema":"google","linhas":["A fachada","*que ninguém fotografou.*"],"busca":"building facade street","alt":"Fachada de um prédio comercial na rua.","legenda":{"abertura":"Perfil da Empresa no Google sem foto da fachada confunde o paciente.","observacao":"Ele chega, não reconhece o prédio e liga para perguntar. Uma foto clara da entrada resolve.","fechamento":"Achar a clínica deveria ser fácil."}},
- {"tema":"estetica","linhas":["Pele,","*paciência.*"],"busca":"facial treatment calm spa","alt":"Tratamento facial em um ambiente calmo.","legenda":{"abertura":"Clínica de estética em Brasília vive de constância.","observacao":"Explicar que alguns resultados levam semanas evita frustração e aumenta a chance de o paciente seguir o tratamento até o fim.","fechamento":"Expectativa certa, paciente fiel."}},
- {"tema":"agenda","linhas":["Encaixe","*das 17h40.*"],"busca":"clock wall clinic","alt":"Relógio de parede em uma clínica.","legenda":{"abertura":"Lista de espera transforma desmarcação em consulta.","observacao":"Quando alguém remarca, avisar quem esperava por um horário enche a agenda da clínica sem esforço extra.","fechamento":"Nenhum horário precisa ficar parado."}},
- {"tema":"instagram","linhas":["Ninguém lê","*textão no story.*"],"busca":"person scrolling phone couch","alt":"Pessoa deslizando a tela do celular no sofá.","legenda":{"abertura":"Conteúdo para clínica precisa caber na tela.","observacao":"Uma ideia por story, letra grande e uma pergunta no final. O resto vai para o post do feed.","fechamento":"Menos texto, mais conversa."}},
- {"tema":"trafego","linhas":["Paciente novo","*custa quanto?*"],"busca":"calculator notebook office","alt":"Calculadora e caderno sobre a mesa.","legenda":{"abertura":"Custo por paciente é o número que guia o tráfego pago.","observacao":"Saber quanto se investe para cada consulta marcada mostra o que funciona e o que pode parar.","fechamento":"Sem número, todo anúncio parece bom."}},
- {"tema":"perfil","linhas":["Nem toda clínica","*precisa gritar.*"],"busca":"minimal clinic white interior","alt":"Ambiente clínico claro e minimalista.","legenda":{"abertura":"Marketing para clínicas pode ser discreto e ainda assim funcionar.","observacao":"Tom calmo, fotos reais e informação útil atraem o paciente que valoriza cuidado.","fechamento":"Elegância também vende."}},
- {"tema":"whatsapp","linhas":["Bom dia,","*em quanto tempo?*"],"busca":"coffee phone morning desk","alt":"Café e celular sobre uma mesa pela manhã.","legenda":{"abertura":"Tempo de resposta no WhatsApp da clínica é medido pelo paciente.","observacao":"Combinar com a equipe um prazo máximo, como 15 minutos no horário comercial, já muda a experiência.","fechamento":"O relógio também atende."}},
- {"tema":"google","linhas":["Três avaliações","*de 2023.*"],"busca":"old notebook dusty desk","alt":"Caderno antigo esquecido sobre uma mesa.","legenda":{"abertura":"Avaliações no Google antigas passam a impressão de clínica parada.","observacao":"Pedir avaliação logo após o atendimento, com o link pronto no WhatsApp, mantém o perfil vivo.","fechamento":"Recente transmite confiança."}},
- {"tema":"estetica","linhas":["O primeiro","*olhar.*"],"busca":"woman mirror morning light","alt":"Mulher se olhando no espelho com luz natural.","legenda":{"abertura":"Biomedicina estética trabalha com autoestima.","observacao":"Por isso a comunicação precisa ser respeitosa: sem promessa exagerada, sem antes e depois sem autorização.","fechamento":"Respeito é o melhor anúncio."}},
- {"tema":"instagram","linhas":["Um post por semana","*não é presença.*"],"busca":"calendar phone schedule","alt":"Calendário e celular lado a lado.","legenda":{"abertura":"Instagram para clínicas pede constância.","observacao":"Quem posta pouco é esquecido entre uma visita e outra. Um calendário simples resolve mais que inspiração.","fechamento":"Presença é repetição."}},
- {"tema":"agenda","linhas":["Sexta, 16h.","*Ninguém confirmou.*"],"busca":"receptionist phone call desk","alt":"Recepcionista ao telefone no balcão.","legenda":{"abertura":"Confirmação de consulta é rotina, não favor.","observacao":"Uma mensagem padrão, enviada sempre no mesmo horário, tira esse peso da recepção.","fechamento":"Rotina boa trabalha sozinha."}},
- {"tema":"trafego","linhas":["O anúncio","*parou de funcionar?*"],"busca":"person thinking laptop","alt":"Pessoa pensativa diante do notebook.","legenda":{"abertura":"Anúncios para clínicas cansam o público com o tempo.","observacao":"Trocar a foto e a frase a cada poucas semanas devolve a atenção sem aumentar o investimento.","fechamento":"Às vezes, só falta novidade."}},
- {"tema":"perfil","linhas":["Feito em","*Brasília.*"],"busca":"Brasilia architecture","alt":"Arquitetura moderna de Brasília.","legenda":{"abertura":"Assessoria de marketing para clínicas em Brasília.","observacao":"A Nero cuida de Instagram, Google e anúncios de clínicas da cidade, com o olhar de quem conhece cada região.","fechamento":"Perto de quem atende perto."}},
- {"tema":"whatsapp","linhas":["Áudio de","*três minutos.*"],"busca":"woman listening phone headphones","alt":"Mulher ouvindo um áudio no celular.","legenda":{"abertura":"Atendimento no WhatsApp funciona melhor com mensagens claras.","observacao":"Texto curto, com horário e valor quando o paciente pede, é mais fácil de ler entre uma tarefa e outra.","fechamento":"Clareza poupa o tempo dos dois lados."}}
+ {
+  "tema": "google",
+  "linhas": [
+   "Acesso",
+   "*para todos.*"
+  ],
+  "busca": "wheelchair ramp entrance",
+  "alt": "Rampa de acesso na entrada de um prédio.",
+  "legenda": {
+   "abertura": "Informar a acessibilidade no Google ajuda quem precisa planejar a visita.",
+   "observacao": "Rampa, elevador e estacionamento próximo são detalhes decisivos para muitas famílias.",
+   "fechamento": "Incluir é atender melhor."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Fim de tarde,",
+   "*agenda fechada.*"
+  ],
+  "busca": "sunset office window calm",
+  "alt": "Fim de tarde visto da janela de um consultório.",
+  "legenda": {
+   "abertura": "Agenda da clínica organizada termina o dia com calma.",
+   "observacao": "Confirmar o dia seguinte antes de fechar evita surpresas logo cedo.",
+   "fechamento": "Organização também é descanso."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Fixados",
+   "*no topo.*"
+  ],
+  "busca": "smartphone social media app",
+  "alt": "Celular aberto em uma rede social.",
+  "legenda": {
+   "abertura": "Os três posts fixados são o cartão de visita do perfil.",
+   "observacao": "Apresentação da clínica, principal serviço e localização fixados respondem a quem chega pela primeira vez.",
+   "fechamento": "Boas-vindas em três posts."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Quem já",
+   "*confia.*"
+  ],
+  "busca": "doctor greeting patient",
+  "alt": "Profissional cumprimentando um paciente.",
+  "legenda": {
+   "abertura": "Nem todo anúncio precisa buscar paciente novo.",
+   "observacao": "Lembrar quem já foi atendido sobre retornos e revisões costuma custar menos e trazer resultado mais rápido.",
+   "fechamento": "Quem já confia responde melhor."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Ela indicou",
+   "*a amiga.*"
+  ],
+  "busca": "two women talking cafe",
+  "alt": "Duas amigas conversando em um café.",
+  "legenda": {
+   "abertura": "Atendimento ao paciente bem feito vira indicação.",
+   "observacao": "Uma experiência boa do primeiro contato ao pós-consulta faz o paciente falar da clínica sem que ninguém peça.",
+   "fechamento": "A melhor propaganda é a conversa."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Moda",
+   "*passageira.*"
+  ],
+  "busca": "woman browsing phone trends",
+  "alt": "Mulher olhando tendências no celular.",
+  "legenda": {
+   "abertura": "Nem toda tendência da internet serve para todo paciente.",
+   "observacao": "Avaliar cada caso e explicar o que faz sentido protege o paciente e fortalece a confiança na clínica.",
+   "fechamento": "Critério é diferencial."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Começo",
+   "*de tudo.*"
+  ],
+  "busca": "open door light",
+  "alt": "Porta aberta deixando entrar a luz.",
+  "legenda": {
+   "abertura": "Toda clínica cheia começou com um paciente bem atendido.",
+   "observacao": "O marketing amplia o que já acontece de bom no consultório. Por isso, o cuidado vem sempre primeiro.",
+   "fechamento": "É nisso que a Nero acredita."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Antes de seguir,",
+   "*ela olhou tudo.*"
+  ],
+  "busca": "woman scrolling phone sofa",
+  "alt": "Mulher deslizando a tela do celular no sofá.",
+  "legenda": {
+   "abertura": "Instagram para clínicas é visitado antes da primeira consulta.",
+   "observacao": "Destaques organizados, bio clara e posts recentes respondem às dúvidas antes mesmo da mensagem.",
+   "fechamento": "O perfil trabalha enquanto a clínica atende."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Dia cheio,",
+   "*equipe pronta.*"
+  ],
+  "busca": "clinic team morning meeting",
+  "alt": "Equipe da clínica reunida no início do dia.",
+  "legenda": {
+   "abertura": "Cinco minutos de conversa antes de abrir a clínica organizam o dia.",
+   "observacao": "Revisar os atendimentos, os encaixes e os pacientes que precisam de atenção especial evita correria.",
+   "fechamento": "Equipe alinhada atende melhor."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Segunda, 8h.",
+   "*A agenda já sabe.*"
+  ],
+  "busca": "doctor desk calendar morning",
+  "alt": "Mesa de consultório com agenda aberta pela manhã.",
+  "legenda": {
+   "abertura": "A semana da clínica se decide antes de segunda.",
+   "observacao": "Quem revisa a agenda na sexta e confirma os primeiros horários começa a semana sem buracos logo cedo.",
+   "fechamento": "Organização também é atendimento."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "14h.",
+   "Uma cadeira",
+   "*vazia.*"
+  ],
+  "busca": "empty dental chair clinic",
+  "alt": "Consultório odontológico vazio com a cadeira pronta para o atendimento.",
+  "legenda": {
+   "abertura": "Falta de paciente às 14h quase nunca é descaso. É esquecimento.",
+   "observacao": "Uma confirmação de consulta na véspera, com resposta simples pelo WhatsApp, devolve esse horário para a agenda da clínica.",
+   "fechamento": "Quem remarca libera a vaga para a lista de espera."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Digitando...",
+   "*há dez minutos.*"
+  ],
+  "busca": "woman looking at smartphone sofa",
+  "alt": "Mulher no sofá olhando o celular, à espera de uma resposta.",
+  "legenda": {
+   "abertura": "No WhatsApp, a espera parece maior do que é.",
+   "observacao": "Uma resposta curta avisando que a mensagem foi vista acalma quem está do outro lado enquanto a recepção prepara a informação completa.",
+   "fechamento": "Quem se sente visto espera com paciência."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Rota",
+   "*traçada.*"
+  ],
+  "busca": "smartphone map navigation car",
+  "alt": "Celular no painel do carro mostrando um mapa com a rota.",
+  "legenda": {
+   "abertura": "O paciente chega pelo mapa antes de chegar pela porta.",
+   "observacao": "Endereço certo, ponto de referência e informação sobre estacionamento no Perfil da Empresa no Google evitam ligações e atrasos.",
+   "fechamento": "Chegar fácil é o primeiro conforto."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Ela já mandou",
+   "*três mensagens.*"
+  ],
+  "busca": "woman waiting room phone",
+  "alt": "Mulher sentada em uma sala de espera olhando o celular.",
+  "legenda": {
+   "abertura": "Atendimento no WhatsApp começa antes da consulta.",
+   "observacao": "Quem procura uma clínica costuma escrever para três ao mesmo tempo e fica com a que responde primeiro.",
+   "fechamento": "Responder rápido também é cuidado."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Salvou",
+   "*para depois.*"
+  ],
+  "busca": "woman scrolling phone coffee",
+  "alt": "Mulher segurando um café e rolando a tela do celular.",
+  "legenda": {
+   "abertura": "Post salvo é paciente pensando no assunto.",
+   "observacao": "Conteúdo que responde a uma dúvida real, como os cuidados depois de um procedimento, costuma ser guardado e reaberto na hora de decidir.",
+   "fechamento": "Ser útil hoje é ser lembrado amanhã."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Quem clicou",
+   "*mora onde?*"
+  ],
+  "busca": "city aerial view buildings",
+  "alt": "Vista aérea de uma cidade com prédios e avenidas.",
+  "legenda": {
+   "abertura": "Anúncio de clínica funciona melhor perto de casa.",
+   "observacao": "Limitar o alcance aos bairros de onde o paciente realmente vem reduz o desperdício e melhora a qualidade dos contatos.",
+   "fechamento": "Alcance grande não é alcance certo."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Hoje, a visita é",
+   "*Brasília.*"
+  ],
+  "busca": "Brasilia cathedral",
+  "alt": "Catedral de Brasília ao entardecer.",
+  "legenda": {
+   "abertura": "Marketing para clínicas em Brasília tem sotaque próprio.",
+   "observacao": "Asa Sul, Águas Claras, Noroeste e Guará buscam a mesma coisa de jeitos diferentes. Conhecer o bairro muda o anúncio, a foto e a frase.",
+   "fechamento": "É daqui que a Nero trabalha."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Um espelho,",
+   "*muitas dúvidas.*"
+  ],
+  "busca": "woman looking mirror skincare",
+  "alt": "Mulher olhando o rosto no espelho com calma.",
+  "legenda": {
+   "abertura": "Na estética, a decisão começa em frente ao espelho.",
+   "observacao": "Quem chega com dúvida precisa de uma conversa honesta sobre o que o procedimento faz e o que ele não faz.",
+   "fechamento": "Clareza é o melhor convite."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Cada detalhe",
+   "*fala.*"
+  ],
+  "busca": "clean clinic reception plant",
+  "alt": "Recepção de clínica limpa e organizada, com uma planta.",
+  "legenda": {
+   "abertura": "Uma clínica comunica muito antes de alguém dizer bom dia.",
+   "observacao": "A recepção arrumada, o cheiro do ambiente e o tom de voz ao telefone formam a primeira impressão do paciente.",
+   "fechamento": "O marketing começa dentro da clínica."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Quatro cadeiras.",
+   "*Ninguém esperando.*"
+  ],
+  "busca": "empty waiting room chairs",
+  "alt": "Sala de espera vazia com quatro cadeiras.",
+  "legenda": {
+   "abertura": "Captação de pacientes começa longe da recepção.",
+   "observacao": "Antes de pensar em reforma, vale saber onde o paciente procura a sua clínica: no Google, no Instagram ou na indicação de alguém.",
+   "fechamento": "É por aí que a sala enche."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Cancelou",
+   "*às 7h.*"
+  ],
+  "busca": "alarm clock morning bed",
+  "alt": "Despertador ao lado da cama no começo da manhã.",
+  "legenda": {
+   "abertura": "Cancelamento em cima da hora sempre vai acontecer.",
+   "observacao": "O que muda o resultado é ter uma lista de espera pronta para oferecer o horário em poucos minutos.",
+   "fechamento": "Vaga aberta pode virar consulta."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Uma pergunta,",
+   "*uma resposta.*"
+  ],
+  "busca": "hands typing smartphone",
+  "alt": "Mãos digitando uma mensagem no celular.",
+  "legenda": {
+   "abertura": "Responder exatamente o que foi perguntado é uma forma de respeito.",
+   "observacao": "Quando o paciente pergunta o horário, ele quer o horário. As outras informações podem vir em seguida, se forem úteis.",
+   "fechamento": "Simples também é profissional."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Luz acesa,",
+   "*cadeira cheia?*"
+  ],
+  "busca": "dentist adjusting lamp patient",
+  "alt": "Dentista ajustando a luz sobre um paciente na cadeira.",
+  "legenda": {
+   "abertura": "Agenda da clínica cheia não acontece por acaso.",
+   "observacao": "Retorno marcado na saída, lembrete na véspera e uma mensagem depois do atendimento seguram o paciente perto.",
+   "fechamento": "A luz acesa é só a parte que aparece."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Nota 4,9.",
+   "*E agora?*"
+  ],
+  "busca": "rating stars smartphone",
+  "alt": "Celular mostrando avaliações com estrelas.",
+  "legenda": {
+   "abertura": "Uma boa nota no Google precisa de cuidado contínuo.",
+   "observacao": "Avaliações recentes pesam mais na decisão do paciente do que uma nota alta de anos atrás.",
+   "fechamento": "Pedir avaliação faz parte da rotina."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Rosto",
+   "*conhecido.*"
+  ],
+  "busca": "doctor smiling portrait clinic",
+  "alt": "Profissional de saúde sorrindo no consultório.",
+  "legenda": {
+   "abertura": "O paciente confia mais em quem ele já viu falar.",
+   "observacao": "Vídeos curtos com o profissional explicando um assunto simples criam familiaridade antes da primeira consulta.",
+   "fechamento": "Confiança se constrói aos poucos."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Ele procurou",
+   "*perto de casa.*"
+  ],
+  "busca": "man looking at phone street",
+  "alt": "Homem na rua olhando o celular.",
+  "legenda": {
+   "abertura": "Quem digita clínica perto de mim decide em poucos segundos.",
+   "observacao": "Foto da fachada, horário de funcionamento certo e avaliações recentes no Perfil da Empresa no Google pesam mais que qualquer anúncio.",
+   "fechamento": "O primeiro contato acontece no mapa."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "O clique",
+   "*chegou.*"
+  ],
+  "busca": "person using laptop desk",
+  "alt": "Pessoa usando o notebook em uma mesa de trabalho.",
+  "legenda": {
+   "abertura": "O anúncio termina no clique. O atendimento começa nele.",
+   "observacao": "Se a página ou o WhatsApp não respondem bem, todo o investimento em anúncio se perde no caminho.",
+   "fechamento": "Antes de anunciar mais, vale atender melhor."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Natural",
+   "*e seguro.*"
+  ],
+  "busca": "skincare products bathroom",
+  "alt": "Produtos de cuidado com a pele sobre a pia do banheiro.",
+  "legenda": {
+   "abertura": "Quem procura estética hoje quer resultado discreto.",
+   "observacao": "Mostrar o cuidado com a segurança e a avaliação individual passa mais confiança do que prometer transformação.",
+   "fechamento": "Discrição também conquista."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "A recepção",
+   "*às 8h01.*"
+  ],
+  "busca": "clinic reception desk",
+  "alt": "Balcão de recepção de uma clínica pela manhã.",
+  "legenda": {
+   "abertura": "A recepção da clínica é o primeiro atendimento ao paciente.",
+   "observacao": "As mensagens da noite esperam resposta logo cedo. Uma resposta pronta e educada para as perguntas mais comuns poupa tempo da equipe.",
+   "fechamento": "Quem chega primeiro ao paciente fica com ele."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Nem pressa,",
+   "*nem demora.*"
+  ],
+  "busca": "hourglass desk",
+  "alt": "Ampulheta sobre uma mesa de trabalho.",
+  "legenda": {
+   "abertura": "Crescer com consistência é melhor do que crescer de uma vez.",
+   "observacao": "A clínica que mantém a comunicação constante por meses colhe mais do que aquela que aparece muito por uma semana e depois some.",
+   "fechamento": "Ritmo é estratégia."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Horário",
+   "*de almoço.*"
+  ],
+  "busca": "lunch break office",
+  "alt": "Pessoa almoçando rapidamente no escritório.",
+  "legenda": {
+   "abertura": "Muita gente só consegue marcar consulta no intervalo do trabalho.",
+   "observacao": "Responder mensagens na hora do almoço e oferecer horários no início ou no fim do dia aproxima a clínica de quem trabalha.",
+   "fechamento": "Agenda boa conversa com a rotina do paciente."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Um perfil",
+   "*sem rosto.*"
+  ],
+  "busca": "doctor portrait smiling clinic",
+  "alt": "Profissional de saúde sorrindo dentro da clínica.",
+  "legenda": {
+   "abertura": "Instagram para clínicas funciona melhor com gente de verdade.",
+   "observacao": "O paciente quer saber quem vai atendê-lo. Foto da equipe, bastidor do consultório e a voz do profissional geram mais confiança que arte pronta.",
+   "fechamento": "Confiança começa pelo rosto."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Mensagem",
+   "*de boas-vindas.*"
+  ],
+  "busca": "smartphone chat message",
+  "alt": "Tela de celular com uma conversa aberta.",
+  "legenda": {
+   "abertura": "A primeira mensagem define o tom de todo o atendimento.",
+   "observacao": "Uma saudação curta, com o nome da clínica e uma pergunta simples sobre o que o paciente procura, organiza a conversa desde o início.",
+   "fechamento": "Começar bem economiza tempo."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Aberto",
+   "*agora?*"
+  ],
+  "busca": "open sign door shop",
+  "alt": "Placa de aberto pendurada na porta.",
+  "legenda": {
+   "abertura": "O Google mostra se a clínica está aberta. Às vezes, mostra errado.",
+   "observacao": "Horários de feriado e de recesso precisam ser atualizados no perfil para o paciente não perder a viagem.",
+   "fechamento": "Informação certa evita frustração."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Cinco estrelas,",
+   "*nenhuma resposta.*"
+  ],
+  "busca": "hands holding smartphone review",
+  "alt": "Mãos segurando um celular.",
+  "legenda": {
+   "abertura": "Avaliações no Google também são conversa.",
+   "observacao": "Responder cada avaliação, boa ou ruim, mostra para o próximo paciente que alguém do outro lado escuta.",
+   "fechamento": "Um obrigado escrito vale mais que a estrela."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Três segundos",
+   "*de atenção.*"
+  ],
+  "busca": "woman scrolling social media phone",
+  "alt": "Mulher rolando o feed no celular.",
+  "legenda": {
+   "abertura": "No feed, a capa decide se alguém para.",
+   "observacao": "Uma frase clara na primeira tela do post comunica mais do que uma arte cheia de elementos.",
+   "fechamento": "Menos ruído, mais leitura."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Orçamento",
+   "*pequeno.*"
+  ],
+  "busca": "coins jar savings",
+  "alt": "Pote de vidro com moedas.",
+  "legenda": {
+   "abertura": "Dá para começar a anunciar com pouco.",
+   "observacao": "Com orçamento pequeno, o melhor caminho é um objetivo só, uma região próxima e uma mensagem bem clara.",
+   "fechamento": "Foco rende mais que volume."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Antes do espelho,",
+   "*a conversa.*"
+  ],
+  "busca": "aesthetic clinic consultation",
+  "alt": "Consulta em uma clínica de estética.",
+  "legenda": {
+   "abertura": "Marketing para clínica de estética vende segurança antes do resultado.",
+   "observacao": "Explicar o procedimento, o tempo de recuperação e o que esperar deixa o paciente mais tranquilo para marcar.",
+   "fechamento": "Quem entende, confia."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Primeira",
+   "*avaliação.*"
+  ],
+  "busca": "dermatologist consultation",
+  "alt": "Consulta de avaliação em uma clínica de estética.",
+  "legenda": {
+   "abertura": "A avaliação é a etapa mais importante da estética.",
+   "observacao": "É nela que o paciente entende o que é possível para o caso dele e decide se confia no profissional.",
+   "fechamento": "Ouvir bem vem antes de indicar."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Asa Norte,",
+   "*Asa Sul.*"
+  ],
+  "busca": "brasilia city",
+  "alt": "Vista de Brasília com prédios residenciais.",
+  "legenda": {
+   "abertura": "Cada região de Brasília tem um jeito próprio de procurar clínica.",
+   "observacao": "Em Águas Claras, a praticidade pesa. No Lago Sul, a experiência conta mais. Conhecer o público muda a comunicação.",
+   "fechamento": "Marketing local começa pelo mapa."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Segunda-feira,",
+   "*agenda em branco.*"
+  ],
+  "busca": "calendar planner desk",
+  "alt": "Agenda aberta sobre uma mesa de trabalho.",
+  "legenda": {
+   "abertura": "Agenda da clínica vazia na segunda costuma ter explicação na sexta.",
+   "observacao": "Confirmar na sexta as consultas de segunda evita faltas e abre espaço para encaixes.",
+   "fechamento": "Um hábito simples muda a semana."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Uma ligação",
+   "*a menos.*"
+  ],
+  "busca": "telephone desk office",
+  "alt": "Telefone fixo sobre a mesa da recepção.",
+  "legenda": {
+   "abertura": "Agendamento que depende só de ligação perde paciente.",
+   "observacao": "Oferecer o WhatsApp ou um link de agendamento dá ao paciente o caminho que ele já prefere usar.",
+   "fechamento": "Facilitar é atender melhor."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Domingo,",
+   "*22h.*"
+  ],
+  "busca": "phone night bed light",
+  "alt": "Celular aceso sobre a cama, à noite.",
+  "legenda": {
+   "abertura": "Muita gente procura clínica à noite e no fim de semana.",
+   "observacao": "Uma mensagem automática que informa quando a equipe vai responder evita que o paciente procure outro lugar enquanto espera.",
+   "fechamento": "Ninguém gosta de falar sozinho."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "R$ 50 por dia.",
+   "*Para quem?*"
+  ],
+  "busca": "laptop analytics dashboard",
+  "alt": "Notebook mostrando gráficos de resultados.",
+  "legenda": {
+   "abertura": "Tráfego pago para clínicas começa pelo público certo.",
+   "observacao": "Anúncio para todo mundo custa caro e traz pouco paciente. Bairro, idade e interesse bem escolhidos fazem o mesmo valor render mais.",
+   "fechamento": "Antes do orçamento, o endereço."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Fotos",
+   "*de verdade.*"
+  ],
+  "busca": "clinic interior modern",
+  "alt": "Interior moderno de uma clínica.",
+  "legenda": {
+   "abertura": "Foto real no Google vale mais do que foto bonita de banco de imagens.",
+   "observacao": "O paciente quer ver a recepção, a fachada e a sala onde vai ser atendido antes de ir.",
+   "fechamento": "Mostrar é tranquilizar."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Dúvida",
+   "*frequente.*"
+  ],
+  "busca": "question mark notebook",
+  "alt": "Caderno com um ponto de interrogação desenhado.",
+  "legenda": {
+   "abertura": "As perguntas da recepção são a melhor pauta de conteúdo.",
+   "observacao": "Se dez pacientes perguntam a mesma coisa, um post respondendo à dúvida ajuda os próximos e poupa o tempo da equipe.",
+   "fechamento": "A pauta já está na clínica."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Doze segundos",
+   "*de bastidor.*"
+  ],
+  "busca": "filming smartphone clinic",
+  "alt": "Celular gravando um vídeo dentro de um consultório.",
+  "legenda": {
+   "abertura": "Reels para clínica não precisam de estúdio.",
+   "observacao": "Mostrar a esterilização, a chegada da equipe ou a preparação da sala aproxima o paciente da rotina real.",
+   "fechamento": "O simples também é conteúdo."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Mesmo público,",
+   "*nova mensagem.*"
+  ],
+  "busca": "advertising billboard city",
+  "alt": "Painel de anúncio em uma rua da cidade.",
+  "legenda": {
+   "abertura": "Anúncio cansa, e o público percebe.",
+   "observacao": "Trocar a imagem e o texto a cada poucas semanas mantém o interesse sem precisar aumentar o investimento.",
+   "fechamento": "Renovar é manter vivo."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Cuidado",
+   "*depois.*"
+  ],
+  "busca": "woman applying face cream",
+  "alt": "Mulher aplicando creme no rosto.",
+  "legenda": {
+   "abertura": "O resultado da estética também depende do que acontece em casa.",
+   "observacao": "Orientações claras de pós-procedimento, enviadas por escrito, deixam o paciente mais seguro e mais satisfeito.",
+   "fechamento": "Acompanhar faz parte do serviço."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Quanto custa?",
+   "*E depois, silêncio.*"
+  ],
+  "busca": "person typing phone message",
+  "alt": "Pessoa digitando uma mensagem no celular.",
+  "legenda": {
+   "abertura": "Atendimento no WhatsApp não termina no preço.",
+   "observacao": "Depois do valor, vale perguntar o que o paciente procura e oferecer um horário. Quem só recebe um número costuma sumir.",
+   "fechamento": "Preço sem conversa vira comparação."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Feito",
+   "*com calma.*"
+  ],
+  "busca": "doctor writing notes desk",
+  "alt": "Profissional anotando informações em uma mesa.",
+  "legenda": {
+   "abertura": "Marketing para clínicas pede paciência e método.",
+   "observacao": "Resultados consistentes vêm de pequenas melhorias feitas toda semana, não de uma campanha milagrosa.",
+   "fechamento": "Constância é o que sustenta."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Retorno",
+   "*esquecido.*"
+  ],
+  "busca": "calendar planner pen",
+  "alt": "Agenda de papel aberta com uma caneta.",
+  "legenda": {
+   "abertura": "Paciente que não volta nem sempre está insatisfeito.",
+   "observacao": "Muitas vezes ele só esqueceu. Um lembrete no momento certo traz de volta quem já confia na clínica.",
+   "fechamento": "Lembrar é cuidar."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Uma clínica,",
+   "*mil detalhes.*"
+  ],
+  "busca": "modern clinic interior plants",
+  "alt": "Interior de uma clínica moderna com plantas.",
+  "legenda": {
+   "abertura": "Marketing para clínicas também está no que o paciente sente ao chegar.",
+   "observacao": "Cheiro, luz, música baixa e uma recepção que chama pelo nome contam a história da marca antes de qualquer post.",
+   "fechamento": "O detalhe é o que fica."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Preço",
+   "*sem contexto.*"
+  ],
+  "busca": "calculator desk papers",
+  "alt": "Calculadora e papéis sobre a mesa.",
+  "legenda": {
+   "abertura": "Responder só o valor pode afastar o paciente.",
+   "observacao": "Explicar em poucas linhas o que está incluído na consulta ajuda o paciente a entender o preço antes de comparar.",
+   "fechamento": "Valor precisa de explicação."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Perguntas",
+   "*e respostas.*"
+  ],
+  "busca": "woman reading phone street",
+  "alt": "Mulher lendo algo no celular na rua.",
+  "legenda": {
+   "abertura": "O Perfil da Empresa no Google também recebe perguntas.",
+   "observacao": "Responder a dúvidas sobre estacionamento, convênios e acessibilidade mostra cuidado com quem ainda está decidindo.",
+   "fechamento": "Cada resposta ajuda o próximo paciente."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Fechado",
+   "*às 18h?*"
+  ],
+  "busca": "closed door clinic evening",
+  "alt": "Porta de vidro de uma clínica ao fim do dia.",
+  "legenda": {
+   "abertura": "Horário de funcionamento errado no Google custa pacientes.",
+   "observacao": "Quem vê aberto, liga e não é atendido raramente tenta de novo. Feriados e recessos precisam estar atualizados no Perfil da Empresa.",
+   "fechamento": "Informação certa também é atendimento."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Bastidor",
+   "*da manhã.*"
+  ],
+  "busca": "coffee morning office",
+  "alt": "Café sendo preparado no início do expediente.",
+  "legenda": {
+   "abertura": "O bastidor humaniza a clínica.",
+   "observacao": "Mostrar a equipe se preparando para o dia aproxima o paciente de quem vai atendê-lo.",
+   "fechamento": "Gente confia em gente."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Mais curtidas,",
+   "*menos consultas.*"
+  ],
+  "busca": "social media likes phone",
+  "alt": "Celular com notificações de curtidas.",
+  "legenda": {
+   "abertura": "Curtida não é a métrica que enche a agenda.",
+   "observacao": "Para uma clínica, o número que importa é quantas conversas o anúncio gerou e quantas viraram consulta.",
+   "fechamento": "Medir certo muda a decisão."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "O resultado",
+   "*começa na foto.*"
+  ],
+  "busca": "skincare treatment woman",
+  "alt": "Mulher recebendo um cuidado com a pele.",
+  "legenda": {
+   "abertura": "Procedimentos estéticos pedem fotos honestas.",
+   "observacao": "Luz natural, mesmo ângulo e autorização do paciente valem mais que filtro. É isso que transmite confiança.",
+   "fechamento": "Verdade também é estética."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Expectativa",
+   "*alinhada.*"
+  ],
+  "busca": "woman consultation clinic talking",
+  "alt": "Paciente conversando com a profissional durante a consulta.",
+  "legenda": {
+   "abertura": "Paciente satisfeito é paciente que sabia o que esperar.",
+   "observacao": "Falar sobre tempo de recuperação, número de sessões e limites do procedimento evita frustração.",
+   "fechamento": "Honestidade fideliza."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Uma equipe,",
+   "*um tom.*"
+  ],
+  "busca": "team meeting office",
+  "alt": "Equipe reunida conversando em uma sala.",
+  "legenda": {
+   "abertura": "A clínica fala com muitas vozes: recepção, profissionais e redes sociais.",
+   "observacao": "Quando todas seguem o mesmo tom, o paciente reconhece a marca em qualquer contato.",
+   "fechamento": "Coerência é identidade."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Ele voltou",
+   "*seis meses depois.*"
+  ],
+  "busca": "dentist patient smiling consultation",
+  "alt": "Dentista conversando com um paciente sorridente.",
+  "legenda": {
+   "abertura": "Retorno de paciente é o marketing mais barato da clínica.",
+   "observacao": "Um lembrete na data certa traz de volta quem já confia em você, sem custo de anúncio.",
+   "fechamento": "Cuidar de quem já veio também é crescer."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Encaixe",
+   "*bem-vindo.*"
+  ],
+  "busca": "wall clock office",
+  "alt": "Relógio de parede em um ambiente de trabalho.",
+  "legenda": {
+   "abertura": "Encaixes bem organizados aproveitam horários que seriam perdidos.",
+   "observacao": "Deixar claro para a recepção quais horários aceitam encaixe evita atrasos e mantém a agenda fluindo.",
+   "fechamento": "Organização abre espaço."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Nome",
+   "*salvo.*"
+  ],
+  "busca": "woman smiling phone",
+  "alt": "Mulher sorrindo enquanto lê o celular.",
+  "legenda": {
+   "abertura": "Chamar o paciente pelo nome muda a conversa.",
+   "observacao": "Salvar o contato com o nome e o motivo da procura ajuda a recepção a retomar o atendimento sem perguntar tudo de novo.",
+   "fechamento": "Detalhe que faz diferença."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Clicou.",
+   "*E aí?*"
+  ],
+  "busca": "finger touching phone screen",
+  "alt": "Dedo tocando a tela de um celular.",
+  "legenda": {
+   "abertura": "Anúncios para clínicas precisam de um caminho depois do clique.",
+   "observacao": "Se o anúncio leva para um WhatsApp que demora ou para um site confuso, o paciente se perde. O clique é só a porta.",
+   "fechamento": "Anúncio bom termina em consulta marcada."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Uma busca,",
+   "*três clínicas.*"
+  ],
+  "busca": "laptop search browser",
+  "alt": "Notebook aberto com uma página de busca.",
+  "legenda": {
+   "abertura": "No Google, o paciente compara antes de ligar.",
+   "observacao": "Nota, quantidade de avaliações, fotos e horário de funcionamento aparecem lado a lado. Perfil incompleto perde para o vizinho.",
+   "fechamento": "Completar o perfil é competir."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Uma série,",
+   "*toda semana.*"
+  ],
+  "busca": "smartphone tripod recording",
+  "alt": "Celular preso em um tripé, pronto para gravar.",
+  "legenda": {
+   "abertura": "Série semanal cria hábito em quem acompanha.",
+   "observacao": "Um quadro fixo, como uma dúvida respondida toda terça, facilita a produção e faz o público esperar pelo próximo.",
+   "fechamento": "Repetição bem pensada é marca."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "A bio",
+   "*em três segundos.*"
+  ],
+  "busca": "phone instagram profile hand",
+  "alt": "Mão segurando um celular com um perfil aberto.",
+  "legenda": {
+   "abertura": "A bio do Instagram da clínica responde três perguntas.",
+   "observacao": "O que vocês fazem, onde ficam e como marcar. Se a pessoa precisa procurar, ela desiste.",
+   "fechamento": "Clareza também é design."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Teste",
+   "*pequeno.*"
+  ],
+  "busca": "notebook pen planning",
+  "alt": "Caderno aberto com anotações e uma caneta.",
+  "legenda": {
+   "abertura": "Antes de investir mais, teste.",
+   "observacao": "Duas versões do mesmo anúncio rodando por alguns dias mostram qual imagem e qual frase trazem mais conversas.",
+   "fechamento": "O dado decide melhor que o palpite."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Pele",
+   "*e sol.*"
+  ],
+  "busca": "sunscreen beach",
+  "alt": "Protetor solar sobre a areia da praia.",
+  "legenda": {
+   "abertura": "Sol e estética pedem orientação.",
+   "observacao": "Conteúdo sobre proteção solar e cuidados depois de procedimentos ajuda o paciente e mostra o cuidado da clínica.",
+   "fechamento": "Educar também é atrair."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "O cuidado",
+   "*que se vê.*"
+  ],
+  "busca": "doctor hands gloves care",
+  "alt": "Mãos de um profissional de saúde com luvas.",
+  "legenda": {
+   "abertura": "Marketing médico e odontológico começa no cuidado real.",
+   "observacao": "Mostrar biossegurança, preparo e atenção ao paciente comunica mais que qualquer promessa.",
+   "fechamento": "O cuidado é a mensagem."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Pequena,",
+   "*mas lembrada.*"
+  ],
+  "busca": "small clinic entrance door",
+  "alt": "Porta de entrada de uma pequena clínica.",
+  "legenda": {
+   "abertura": "Clínica pequena pode ter marca forte.",
+   "observacao": "O paciente lembra de quem atendeu bem, respondeu rápido e explicou com calma, não do tamanho da recepção.",
+   "fechamento": "Ser lembrada é o que importa."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Primeira",
+   "*consulta.*"
+  ],
+  "busca": "patient reception clipboard",
+  "alt": "Paciente preenchendo uma ficha na recepção.",
+  "legenda": {
+   "abertura": "A primeira consulta é quando o paciente decide se volta.",
+   "observacao": "Pontualidade, explicação clara e um próximo passo combinado antes de sair aumentam a chance de retorno.",
+   "fechamento": "Fidelizar começa no primeiro dia."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Depois da consulta,",
+   "*uma mensagem.*"
+  ],
+  "busca": "woman smiling reading phone home",
+  "alt": "Mulher sorrindo enquanto lê o celular em casa.",
+  "legenda": {
+   "abertura": "Atendimento ao paciente continua depois que ele vai embora.",
+   "observacao": "Perguntar como ele está, alguns dias depois, mostra cuidado de verdade. Poucas clínicas fazem, por isso fica marcado.",
+   "fechamento": "Lembrança gera indicação."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Áudio",
+   "*ou texto?*"
+  ],
+  "busca": "person listening phone earphones",
+  "alt": "Pessoa ouvindo uma mensagem no celular com fones.",
+  "legenda": {
+   "abertura": "Nem todo paciente pode ouvir um áudio na hora.",
+   "observacao": "Informações importantes, como endereço, valor e horário, funcionam melhor por escrito, para o paciente consultar depois.",
+   "fechamento": "Facilidade é cuidado."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Avaliação",
+   "*sincera.*"
+  ],
+  "busca": "woman typing laptop home",
+  "alt": "Mulher escrevendo no notebook em casa.",
+  "legenda": {
+   "abertura": "Avaliação negativa também é oportunidade.",
+   "observacao": "Uma resposta educada, que reconhece o problema e oferece contato, mostra a quem lê que a clínica escuta.",
+   "fechamento": "Quem responde bem passa confiança."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "A fachada",
+   "*que ninguém fotografou.*"
+  ],
+  "busca": "building facade street",
+  "alt": "Fachada de um prédio comercial na rua.",
+  "legenda": {
+   "abertura": "Perfil da Empresa no Google sem foto da fachada confunde o paciente.",
+   "observacao": "Ele chega, não reconhece o prédio e liga para perguntar. Uma foto clara da entrada resolve.",
+   "fechamento": "Achar a clínica deveria ser fácil."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Destaques",
+   "*em ordem.*"
+  ],
+  "busca": "organized desk minimal",
+  "alt": "Mesa organizada com poucos objetos.",
+  "legenda": {
+   "abertura": "Os destaques do perfil funcionam como uma recepção virtual.",
+   "observacao": "Convênios, localização, procedimentos e equipe organizados ali respondem a dúvidas antes da primeira mensagem.",
+   "fechamento": "Perfil arrumado convida."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Público",
+   "*certo.*"
+  ],
+  "busca": "target arrow bullseye",
+  "alt": "Alvo com uma flecha no centro.",
+  "legenda": {
+   "abertura": "Alcançar todo mundo raramente é o objetivo.",
+   "observacao": "Idade, região e interesse bem definidos fazem o anúncio aparecer para quem tem mais chance de virar paciente.",
+   "fechamento": "Precisão economiza."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Pele,",
+   "*paciência.*"
+  ],
+  "busca": "facial treatment calm spa",
+  "alt": "Tratamento facial em um ambiente calmo.",
+  "legenda": {
+   "abertura": "Clínica de estética em Brasília vive de constância.",
+   "observacao": "Explicar que alguns resultados levam semanas evita frustração e aumenta a chance de o paciente seguir o tratamento até o fim.",
+   "fechamento": "Expectativa certa, paciente fiel."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "O tempo",
+   "*de cada pele.*"
+  ],
+  "busca": "woman natural skin portrait",
+  "alt": "Retrato de mulher com a pele natural.",
+  "legenda": {
+   "abertura": "Cada pele responde de um jeito.",
+   "observacao": "Explicar que o resultado varia de pessoa para pessoa protege a relação com o paciente e a reputação da clínica.",
+   "fechamento": "Verdade é cuidado."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Recepção",
+   "*que acolhe.*"
+  ],
+  "busca": "receptionist smiling desk",
+  "alt": "Recepcionista sorrindo atrás do balcão.",
+  "legenda": {
+   "abertura": "A recepção é a voz da clínica.",
+   "observacao": "Treinar a equipe para receber com atenção e resolver com agilidade vale tanto quanto qualquer campanha.",
+   "fechamento": "Quem recebe bem conquista."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Encaixe",
+   "*das 17h40.*"
+  ],
+  "busca": "clock wall clinic",
+  "alt": "Relógio de parede em uma clínica.",
+  "legenda": {
+   "abertura": "Lista de espera transforma desmarcação em consulta.",
+   "observacao": "Quando alguém remarca, avisar quem esperava por um horário enche a agenda da clínica sem esforço extra.",
+   "fechamento": "Nenhum horário precisa ficar parado."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Sala de espera",
+   "*tranquila.*"
+  ],
+  "busca": "waiting room armchairs calm",
+  "alt": "Sala de espera calma com poltronas.",
+  "legenda": {
+   "abertura": "Atraso constante cansa o paciente.",
+   "observacao": "Planejar o intervalo entre consultas de acordo com o tipo de atendimento evita filas e deixa a sala de espera tranquila.",
+   "fechamento": "Pontualidade também é marketing."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Lista",
+   "*de transmissão.*"
+  ],
+  "busca": "phone notification hand",
+  "alt": "Mão segurando um celular que recebe uma notificação.",
+  "legenda": {
+   "abertura": "Lista de transmissão não serve para mandar promoção toda semana.",
+   "observacao": "Uma mensagem por mês com um lembrete útil ou uma orientação de saúde mantém o contato sem incomodar.",
+   "fechamento": "Pouco e útil vale mais."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Ninguém lê",
+   "*textão no story.*"
+  ],
+  "busca": "person scrolling phone couch",
+  "alt": "Pessoa deslizando a tela do celular no sofá.",
+  "legenda": {
+   "abertura": "Conteúdo para clínica precisa caber na tela.",
+   "observacao": "Uma ideia por story, letra grande e uma pergunta no final. O resto vai para o post do feed.",
+   "fechamento": "Menos texto, mais conversa."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Nome",
+   "*do bairro.*"
+  ],
+  "busca": "street sign city",
+  "alt": "Placa de rua em uma cidade.",
+  "legenda": {
+   "abertura": "O paciente busca pelo bairro.",
+   "observacao": "Mencionar a região de atendimento na descrição do Google e no site ajuda a clínica a aparecer para quem mora perto.",
+   "fechamento": "Ser encontrado começa pelo endereço."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Legenda",
+   "*curta.*"
+  ],
+  "busca": "hand writing notebook",
+  "alt": "Mão escrevendo em um caderno.",
+  "legenda": {
+   "abertura": "Legenda boa explica uma coisa só.",
+   "observacao": "Uma frase de abertura forte e uma orientação prática fazem o paciente ler até o fim.",
+   "fechamento": "Clareza prende mais que tamanho."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Paciente novo",
+   "*custa quanto?*"
+  ],
+  "busca": "calculator notebook office",
+  "alt": "Calculadora e caderno sobre a mesa.",
+  "legenda": {
+   "abertura": "Custo por paciente é o número que guia o tráfego pago.",
+   "observacao": "Saber quanto se investe para cada consulta marcada mostra o que funciona e o que pode parar.",
+   "fechamento": "Sem número, todo anúncio parece bom."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Fim de semana,",
+   "*pausa?*"
+  ],
+  "busca": "coffee table sunday morning",
+  "alt": "Mesa com café em uma manhã de domingo.",
+  "legenda": {
+   "abertura": "Nem todo anúncio precisa rodar todos os dias.",
+   "observacao": "Se a clínica não responde no fim de semana, concentrar o investimento nos dias úteis evita contatos sem retorno.",
+   "fechamento": "Anunciar quando dá para atender."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Medo",
+   "*de agulha.*"
+  ],
+  "busca": "nervous hands woman",
+  "alt": "Mãos de uma mulher entrelaçadas, em sinal de nervosismo.",
+  "legenda": {
+   "abertura": "Muita gente desiste da estética por medo.",
+   "observacao": "Conteúdo que mostra o passo a passo do atendimento, com calma, tira o receio de quem ainda não marcou.",
+   "fechamento": "Explicar acolhe."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Nem toda clínica",
+   "*precisa gritar.*"
+  ],
+  "busca": "minimal clinic white interior",
+  "alt": "Ambiente clínico claro e minimalista.",
+  "legenda": {
+   "abertura": "Marketing para clínicas pode ser discreto e ainda assim funcionar.",
+   "observacao": "Tom calmo, fotos reais e informação útil atraem o paciente que valoriza cuidado.",
+   "fechamento": "Elegância também vende."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Escuta",
+   "*primeiro.*"
+  ],
+  "busca": "doctor listening patient",
+  "alt": "Profissional ouvindo a paciente com atenção.",
+  "legenda": {
+   "abertura": "Antes de qualquer estratégia, ouvir o paciente.",
+   "observacao": "As palavras que ele usa para descrever o problema são as mesmas que ele digita no Google e no Instagram.",
+   "fechamento": "Comunicação boa nasce da escuta."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Confirmação",
+   "*de manhã.*"
+  ],
+  "busca": "morning coffee phone window",
+  "alt": "Pessoa com café e celular perto da janela.",
+  "legenda": {
+   "abertura": "O horário da confirmação também importa.",
+   "observacao": "Mensagens enviadas no meio da manhã do dia anterior costumam ter mais resposta do que as enviadas tarde da noite.",
+   "fechamento": "Hora certa, resposta certa."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Bom dia,",
+   "*em quanto tempo?*"
+  ],
+  "busca": "coffee phone morning desk",
+  "alt": "Café e celular sobre uma mesa pela manhã.",
+  "legenda": {
+   "abertura": "Tempo de resposta no WhatsApp da clínica é medido pelo paciente.",
+   "observacao": "Combinar com a equipe um prazo máximo, como 15 minutos no horário comercial, já muda a experiência.",
+   "fechamento": "O relógio também atende."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Etiqueta",
+   "*colorida.*"
+  ],
+  "busca": "colorful sticky notes",
+  "alt": "Notas adesivas coloridas sobre a mesa.",
+  "legenda": {
+   "abertura": "O WhatsApp Business tem etiquetas por um motivo.",
+   "observacao": "Separar novos contatos, pacientes agendados e retornos ajuda a recepção a não esquecer ninguém.",
+   "fechamento": "Organização evita perda."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Site",
+   "*no celular.*"
+  ],
+  "busca": "website mobile phone",
+  "alt": "Pessoa navegando em um site pelo celular.",
+  "legenda": {
+   "abertura": "Quase todo paciente abre o site da clínica pelo celular.",
+   "observacao": "Página lenta ou difícil de ler no celular faz o paciente voltar para a busca e escolher outra opção.",
+   "fechamento": "Rapidez também acolhe."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Três avaliações",
+   "*de 2023.*"
+  ],
+  "busca": "old notebook dusty desk",
+  "alt": "Caderno antigo esquecido sobre uma mesa.",
+  "legenda": {
+   "abertura": "Avaliações no Google antigas passam a impressão de clínica parada.",
+   "observacao": "Pedir avaliação logo após o atendimento, com o link pronto no WhatsApp, mantém o perfil vivo.",
+   "fechamento": "Recente transmite confiança."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Antes de postar,",
+   "*uma pergunta.*"
+  ],
+  "busca": "woman thinking laptop",
+  "alt": "Mulher pensativa diante do notebook.",
+  "legenda": {
+   "abertura": "Todo post pode passar por um teste simples.",
+   "observacao": "Isso ajuda o paciente a entender, decidir ou confiar? Se a resposta for não, vale repensar.",
+   "fechamento": "Conteúdo com propósito rende mais."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Formulário",
+   "*ou conversa?*"
+  ],
+  "busca": "laptop online form",
+  "alt": "Notebook com um formulário aberto na tela.",
+  "legenda": {
+   "abertura": "Cada clínica tem um caminho de contato que funciona melhor.",
+   "observacao": "Para muitos pacientes, conversar no WhatsApp é mais natural do que preencher um formulário. O anúncio deve levar para onde ele prefere.",
+   "fechamento": "Menos atrito, mais contato."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "O primeiro",
+   "*olhar.*"
+  ],
+  "busca": "woman mirror morning light",
+  "alt": "Mulher se olhando no espelho com luz natural.",
+  "legenda": {
+   "abertura": "Biomedicina estética trabalha com autoestima.",
+   "observacao": "Por isso a comunicação precisa ser respeitosa: sem promessa exagerada, sem antes e depois sem autorização.",
+   "fechamento": "Respeito é o melhor anúncio."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Resultado",
+   "*que dura.*"
+  ],
+  "busca": "woman relaxing spa",
+  "alt": "Mulher relaxando em um ambiente de spa.",
+  "legenda": {
+   "abertura": "Manutenção faz parte do tratamento estético.",
+   "observacao": "Explicar desde o início quando o paciente deve voltar ajuda a manter o resultado e a relação com a clínica.",
+   "fechamento": "Cuidado contínuo fideliza."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "O nome",
+   "*que fica.*"
+  ],
+  "busca": "business card desk",
+  "alt": "Cartão de visita sobre uma mesa.",
+  "legenda": {
+   "abertura": "Ser indicada é o melhor sinal de que a clínica está no caminho certo.",
+   "observacao": "O paciente indica quando foi bem atendido do primeiro contato até depois da consulta.",
+   "fechamento": "Indicação é consequência."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Um post por semana",
+   "*não é presença.*"
+  ],
+  "busca": "calendar phone schedule",
+  "alt": "Calendário e celular lado a lado.",
+  "legenda": {
+   "abertura": "Instagram para clínicas pede constância.",
+   "observacao": "Quem posta pouco é esquecido entre uma visita e outra. Um calendário simples resolve mais que inspiração.",
+   "fechamento": "Presença é repetição."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Feriado",
+   "*chegando.*"
+  ],
+  "busca": "calendar marked dates",
+  "alt": "Calendário com datas marcadas.",
+  "legenda": {
+   "abertura": "Feriado muda a agenda da clínica e a do paciente.",
+   "observacao": "Avisar com antecedência sobre o funcionamento e reagendar quem seria afetado evita faltas e mal-entendidos.",
+   "fechamento": "Antecipar é respeitar."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Resposta",
+   "*pronta.*"
+  ],
+  "busca": "typing laptop keyboard",
+  "alt": "Mãos digitando no teclado do notebook.",
+  "legenda": {
+   "abertura": "Respostas rápidas salvas aceleram o atendimento.",
+   "observacao": "Endereço, formas de pagamento e preparo para exames podem ficar prontos, desde que sejam personalizados com o nome do paciente.",
+   "fechamento": "Agilidade com cuidado."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Sexta, 16h.",
+   "*Ninguém confirmou.*"
+  ],
+  "busca": "receptionist phone call desk",
+  "alt": "Recepcionista ao telefone no balcão.",
+  "legenda": {
+   "abertura": "Confirmação de consulta é rotina, não favor.",
+   "observacao": "Uma mensagem padrão, enviada sempre no mesmo horário, tira esse peso da recepção.",
+   "fechamento": "Rotina boa trabalha sozinha."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Serviços",
+   "*listados.*"
+  ],
+  "busca": "checklist paper pen",
+  "alt": "Lista de tarefas em uma folha de papel.",
+  "legenda": {
+   "abertura": "O Google mostra o que a clínica informa.",
+   "observacao": "Cadastrar cada serviço no perfil, com uma descrição simples, ajuda o paciente a encontrar exatamente o que procura.",
+   "fechamento": "Detalhar é ser encontrado."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Um rosto",
+   "*na capa.*"
+  ],
+  "busca": "woman portrait smiling natural light",
+  "alt": "Retrato de uma mulher sorrindo com luz natural.",
+  "legenda": {
+   "abertura": "Posts com pessoas costumam gerar mais conexão.",
+   "observacao": "Uma foto da equipe ou do profissional na capa chama mais atenção do que um fundo colorido com texto.",
+   "fechamento": "Gente atrai gente."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "O anúncio",
+   "*parou de funcionar?*"
+  ],
+  "busca": "person thinking laptop",
+  "alt": "Pessoa pensativa diante do notebook.",
+  "legenda": {
+   "abertura": "Anúncios para clínicas cansam o público com o tempo.",
+   "observacao": "Trocar a foto e a frase a cada poucas semanas devolve a atenção sem aumentar o investimento.",
+   "fechamento": "Às vezes, só falta novidade."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Do anúncio",
+   "*à cadeira.*"
+  ],
+  "busca": "dental chair clinic",
+  "alt": "Cadeira odontológica em um consultório.",
+  "legenda": {
+   "abertura": "O caminho do paciente tem várias etapas.",
+   "observacao": "Anúncio, conversa, agendamento e comparecimento: medir cada etapa mostra exatamente onde a clínica perde pacientes.",
+   "fechamento": "Cada etapa conta."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Sem filtro,",
+   "*com cuidado.*"
+  ],
+  "busca": "natural beauty woman face",
+  "alt": "Rosto de mulher sem maquiagem, com luz suave.",
+  "legenda": {
+   "abertura": "Imagens muito editadas criam expectativas irreais.",
+   "observacao": "Na estética, mostrar a pele com naturalidade comunica confiança e respeito ao paciente.",
+   "fechamento": "Natural convence mais."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Feito em",
+   "*Brasília.*"
+  ],
+  "busca": "Brasilia architecture",
+  "alt": "Arquitetura moderna de Brasília.",
+  "legenda": {
+   "abertura": "Assessoria de marketing para clínicas em Brasília.",
+   "observacao": "A Nero cuida de Instagram, Google e anúncios de clínicas da cidade, com o olhar de quem conhece cada região.",
+   "fechamento": "Perto de quem atende perto."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Brasília",
+   "*acorda cedo.*"
+  ],
+  "busca": "sunrise city skyline",
+  "alt": "Nascer do sol sobre uma cidade.",
+  "legenda": {
+   "abertura": "Em Brasília, muita gente começa o dia antes das 7h.",
+   "observacao": "Clínicas que oferecem horários cedo e respondem logo pela manhã encaixam o atendimento na rotina de quem trabalha.",
+   "fechamento": "Conhecer a cidade é atender melhor."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Faltou.",
+   "*E agora?*"
+  ],
+  "busca": "empty chair window",
+  "alt": "Cadeira vazia perto de uma janela.",
+  "legenda": {
+   "abertura": "Falta sem aviso pede um contato gentil.",
+   "observacao": "Uma mensagem perguntando se está tudo bem e oferecendo um novo horário recupera muitos pacientes que só tiveram um imprevisto.",
+   "fechamento": "Acolher traz de volta."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Áudio de",
+   "*três minutos.*"
+  ],
+  "busca": "woman listening phone headphones",
+  "alt": "Mulher ouvindo um áudio no celular.",
+  "legenda": {
+   "abertura": "Atendimento no WhatsApp funciona melhor com mensagens claras.",
+   "observacao": "Texto curto, com horário e valor quando o paciente pede, é mais fácil de ler entre uma tarefa e outra.",
+   "fechamento": "Clareza poupa o tempo dos dois lados."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Perfil",
+   "*comercial.*"
+  ],
+  "busca": "smartphone screen app",
+  "alt": "Tela de celular com um aplicativo de mensagens aberto.",
+  "legenda": {
+   "abertura": "O WhatsApp da clínica também tem uma vitrine.",
+   "observacao": "Logo nítida, descrição clara, horário e endereço no perfil comercial passam profissionalismo antes da primeira resposta.",
+   "fechamento": "Primeira impressão importa."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Pergunta",
+   "*na pesquisa.*"
+  ],
+  "busca": "search bar typing",
+  "alt": "Mão digitando em uma barra de pesquisa.",
+  "legenda": {
+   "abertura": "O paciente pesquisa com perguntas.",
+   "observacao": "Responder a dúvidas comuns no site, com palavras simples, ajuda a clínica a aparecer quando alguém procura uma solução.",
+   "fechamento": "Responder é aparecer."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Terça, 10h.",
+   "*Ela remarcou.*"
+  ],
+  "busca": "woman phone calendar desk",
+  "alt": "Mulher olhando o celular ao lado de uma agenda.",
+  "legenda": {
+   "abertura": "Remarcação de consulta bem feita segura o paciente.",
+   "observacao": "Oferecer duas opções de horário na mesma mensagem resolve mais rápido que perguntar quando ele pode.",
+   "fechamento": "Facilitar também é atender bem."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Repost",
+   "*com contexto.*"
+  ],
+  "busca": "people sharing phone",
+  "alt": "Duas pessoas olhando juntas a tela de um celular.",
+  "legenda": {
+   "abertura": "Compartilhar conteúdo é bom quando ele conversa com o seu paciente.",
+   "observacao": "Acrescentar uma frase explicando por que aquilo importa para quem é atendido na clínica transforma o repost em orientação.",
+   "fechamento": "Contexto valoriza."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Mensagem",
+   "*clara.*"
+  ],
+  "busca": "megaphone",
+  "alt": "Megafone sobre um fundo neutro.",
+  "legenda": {
+   "abertura": "Anúncio confuso não traz paciente.",
+   "observacao": "Uma frase dizendo o que a clínica oferece, para quem e onde, funciona melhor do que slogans genéricos.",
+   "fechamento": "Ser direto é ser entendido."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Visto às 22h.",
+   "*Respondido às 10h.*"
+  ],
+  "busca": "phone night bed light",
+  "alt": "Celular aceso à noite sobre a cama.",
+  "legenda": {
+   "abertura": "Mensagem da noite no WhatsApp da clínica merece resposta automática.",
+   "observacao": "Uma mensagem curta, com o horário em que a equipe volta, mostra que o paciente foi visto.",
+   "fechamento": "Ninguém gosta de falar com o silêncio."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Indicação",
+   "*de amiga.*"
+  ],
+  "busca": "two women talking coffee",
+  "alt": "Duas amigas conversando em um café.",
+  "legenda": {
+   "abertura": "Na estética, a indicação ainda é o principal caminho.",
+   "observacao": "A paciente que se sente bem tratada conta para as amigas. A experiência inteira vira divulgação.",
+   "fechamento": "Encantar é divulgar."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Um mês",
+   "*planejado.*"
+  ],
+  "busca": "planner notebook goals",
+  "alt": "Caderno de planejamento aberto sobre a mesa.",
+  "legenda": {
+   "abertura": "Clínica com plano de comunicação decide com mais calma.",
+   "observacao": "Saber o que será divulgado em cada semana evita correria e permite preparar as datas importantes com antecedência.",
+   "fechamento": "Planejar é ganhar tempo."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Clínica perto de mim.",
+   "*E a sua?*"
+  ],
+  "busca": "map phone navigation city",
+  "alt": "Mapa aberto no celular na rua.",
+  "legenda": {
+   "abertura": "Clínica perto de mim é uma das buscas mais feitas por pacientes.",
+   "observacao": "Endereço certo, categoria correta e fotos atuais no Perfil da Empresa no Google ajudam a aparecer nessa lista.",
+   "fechamento": "Ser encontrada é o primeiro passo."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Agenda",
+   "*à vista.*"
+  ],
+  "busca": "computer screen schedule",
+  "alt": "Tela de computador mostrando uma agenda.",
+  "legenda": {
+   "abertura": "Recepção que enxerga a agenda inteira oferece horários melhores.",
+   "observacao": "Um sistema simples, atualizado em tempo real, evita conflitos e deixa a equipe mais segura ao marcar.",
+   "fechamento": "Clareza organiza o dia."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Depois",
+   "*do sim.*"
+  ],
+  "busca": "woman happy phone",
+  "alt": "Mulher satisfeita segurando o celular.",
+  "legenda": {
+   "abertura": "Agendar não é o fim da conversa.",
+   "observacao": "Enviar a confirmação com data, endereço e orientações deixa o paciente seguro e reduz as dúvidas de última hora.",
+   "fechamento": "Confirmar é cuidar."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "A legenda",
+   "*que ninguém leu.*"
+  ],
+  "busca": "person reading phone cafe",
+  "alt": "Pessoa lendo no celular em um café.",
+  "legenda": {
+   "abertura": "Conteúdo para clínica precisa prender nas primeiras palavras.",
+   "observacao": "A primeira linha da legenda decide se o paciente continua lendo. Comece pelo que importa para ele.",
+   "fechamento": "O resto é consequência."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Concorrente",
+   "*ao lado.*"
+  ],
+  "busca": "street shops storefronts",
+  "alt": "Rua com várias lojas lado a lado.",
+  "legenda": {
+   "abertura": "No mapa, a clínica vizinha aparece junto.",
+   "observacao": "Perfil atualizado, fotos recentes e avaliações respondidas fazem a diferença quando o paciente compara em segundos.",
+   "fechamento": "Detalhe decide a escolha."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Story",
+   "*diário.*"
+  ],
+  "busca": "recording vertical video phone",
+  "alt": "Pessoa gravando um vídeo vertical com o celular.",
+  "legenda": {
+   "abertura": "Stories mantêm a clínica presente sem exigir grande produção.",
+   "observacao": "Um bastidor, uma enquete ou um lembrete por dia bastam para o paciente lembrar que a clínica existe.",
+   "fechamento": "Presença se faz no dia a dia."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Mil visualizações.",
+   "*Zero consultas.*"
+  ],
+  "busca": "analytics chart screen office",
+  "alt": "Tela com gráficos de resultados em um escritório.",
+  "legenda": {
+   "abertura": "Tráfego pago para clínicas se mede em consultas marcadas.",
+   "observacao": "Visualização sem contato é vitrine sem porta. Vale olhar quantas pessoas chamaram no WhatsApp depois do anúncio.",
+   "fechamento": "O número que importa é outro."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Investiu.",
+   "*Mediu?*"
+  ],
+  "busca": "analytics chart laptop",
+  "alt": "Gráfico de resultados na tela do notebook.",
+  "legenda": {
+   "abertura": "Investimento sem acompanhamento vira aposta.",
+   "observacao": "Olhar o custo por conversa uma vez por semana permite ajustar antes de desperdiçar o orçamento do mês.",
+   "fechamento": "Acompanhar é economizar."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Ambiente",
+   "*que acalma.*"
+  ],
+  "busca": "spa room candles",
+  "alt": "Sala de atendimento com luz suave e velas.",
+  "legenda": {
+   "abertura": "Na estética, o ambiente faz parte da experiência.",
+   "observacao": "Luz suave, silêncio e uma recepção acolhedora deixam o paciente mais tranquilo antes do procedimento.",
+   "fechamento": "Conforto também comunica."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Ela pesquisou",
+   "*por três meses.*"
+  ],
+  "busca": "woman researching laptop home",
+  "alt": "Mulher pesquisando no notebook em casa.",
+  "legenda": {
+   "abertura": "Procedimentos estéticos são decisões pensadas com calma.",
+   "observacao": "Conteúdo que explica, mostra a equipe e responde dúvidas comuns acompanha essa pesquisa até o dia da consulta.",
+   "fechamento": "Quem informa, é lembrada."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Saúde",
+   "*com respeito.*"
+  ],
+  "busca": "stethoscope desk",
+  "alt": "Estetoscópio sobre uma mesa de consultório.",
+  "legenda": {
+   "abertura": "Marketing em saúde tem regras, e elas protegem o paciente.",
+   "observacao": "Seguir as normas dos conselhos profissionais evita problemas e reforça a credibilidade da clínica.",
+   "fechamento": "Ética também é marca."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Manhã cheia,",
+   "*tarde vazia.*"
+  ],
+  "busca": "empty office afternoon light",
+  "alt": "Consultório vazio com a luz da tarde.",
+  "legenda": {
+   "abertura": "Toda agenda tem horários mais difíceis de preencher.",
+   "observacao": "Saber quais são e oferecê-los primeiro nas mensagens de agendamento equilibra o dia da clínica.",
+   "fechamento": "Agenda equilibrada rende mais."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Antes da consulta,",
+   "*a impressão.*"
+  ],
+  "busca": "clinic entrance door glass",
+  "alt": "Entrada de vidro de uma clínica.",
+  "legenda": {
+   "abertura": "Marketing para clínicas começa antes de o paciente entrar.",
+   "observacao": "Perfil no Instagram, avaliações no Google e o primeiro atendimento no WhatsApp formam a impressão que ele leva para a consulta.",
+   "fechamento": "Cada detalhe conta a mesma história."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Erro",
+   "*de digitação.*"
+  ],
+  "busca": "typing phone close up",
+  "alt": "Close de dedos digitando no celular.",
+  "legenda": {
+   "abertura": "Mensagem com erro passa descuido.",
+   "observacao": "Revisar antes de enviar, principalmente valores e horários, evita confusão e transmite profissionalismo.",
+   "fechamento": "Cuidado aparece nos detalhes."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Logo",
+   "*no lugar.*"
+  ],
+  "busca": "company sign wall",
+  "alt": "Placa com o nome de uma empresa na parede.",
+  "legenda": {
+   "abertura": "Logo e capa no Google ajudam o paciente a reconhecer a clínica.",
+   "observacao": "Usar a mesma identidade do Instagram e da fachada cria uma imagem única em todos os lugares.",
+   "fechamento": "Reconhecer gera confiança."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Uma falta",
+   "*por dia.*"
+  ],
+  "busca": "empty chair office window",
+  "alt": "Cadeira vazia perto da janela.",
+  "legenda": {
+   "abertura": "Falta de paciente todos os dias pesa no fim do mês.",
+   "observacao": "Uma falta por dia são mais de vinte horários perdidos no mês. A confirmação de consulta é o jeito mais simples de reduzir isso.",
+   "fechamento": "Pequeno hábito, grande diferença."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Comentário",
+   "*respondido.*"
+  ],
+  "busca": "reading comments phone",
+  "alt": "Pessoa lendo comentários no celular.",
+  "legenda": {
+   "abertura": "Comentário respondido incentiva mais conversa.",
+   "observacao": "Responder com atenção, sem dar diagnóstico pela internet, mostra que há pessoas reais cuidando do perfil.",
+   "fechamento": "Conversa constrói comunidade."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Página",
+   "*de chegada.*"
+  ],
+  "busca": "website laptop clean",
+  "alt": "Notebook mostrando um site limpo.",
+  "legenda": {
+   "abertura": "Quem clica no anúncio precisa encontrar o que foi prometido.",
+   "observacao": "Se o anúncio fala de clareamento, a página ou a conversa deve começar falando de clareamento.",
+   "fechamento": "Coerência converte."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Olá, tudo bem?",
+   "*E depois?*"
+  ],
+  "busca": "hands typing phone close",
+  "alt": "Mãos digitando no celular.",
+  "legenda": {
+   "abertura": "Primeiro contato no WhatsApp da clínica pede objetividade.",
+   "observacao": "Cumprimentar e já perguntar o que o paciente procura encurta a conversa e mostra atenção.",
+   "fechamento": "Gentileza e clareza andam juntas."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Dúvida",
+   "*comum.*"
+  ],
+  "busca": "woman reading phone bed",
+  "alt": "Mulher lendo no celular, deitada.",
+  "legenda": {
+   "abertura": "Toda dúvida sobre estética é legítima.",
+   "observacao": "Responder sem julgamento e com informação clara faz o paciente se sentir à vontade para perguntar mais.",
+   "fechamento": "Acolher é o começo."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Direção",
+   "*clara.*"
+  ],
+  "busca": "compass wooden table",
+  "alt": "Bússola sobre uma mesa de madeira.",
+  "legenda": {
+   "abertura": "Clínica que sabe por que existe comunica melhor.",
+   "observacao": "Quando o propósito é claro, fica mais fácil escolher temas, tom de voz e o tipo de paciente que se quer atrair.",
+   "fechamento": "Direção antes de divulgação."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Uma avaliação",
+   "*de uma estrela.*"
+  ],
+  "busca": "person thinking phone window",
+  "alt": "Pessoa pensativa olhando o celular perto da janela.",
+  "legenda": {
+   "abertura": "Avaliação negativa no Google também é oportunidade.",
+   "observacao": "Uma resposta educada, sem discutir, mostra para quem lê depois que a clínica escuta e resolve.",
+   "fechamento": "A resposta pesa mais que a nota."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Horário",
+   "*reservado.*"
+  ],
+  "busca": "planner time blocks",
+  "alt": "Agenda com blocos de horário marcados.",
+  "legenda": {
+   "abertura": "Reservar horários para urgências evita encaixes apertados.",
+   "observacao": "Alguns horários livres por semana dão espaço para quem precisa ser atendido logo, sem atrasar os demais.",
+   "fechamento": "Planejar o imprevisto também é gestão."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Paciente",
+   "*antigo.*"
+  ],
+  "busca": "elderly woman phone home",
+  "alt": "Senhora usando o celular em casa.",
+  "legenda": {
+   "abertura": "Quem já foi paciente merece atendimento sem repetição.",
+   "observacao": "Ter o histórico à mão evita perguntar de novo o que o paciente já informou na última visita.",
+   "fechamento": "Ser lembrado é ser bem tratado."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Quem atende",
+   "*aparece.*"
+  ],
+  "busca": "dentist team smiling clinic",
+  "alt": "Equipe de uma clínica sorrindo.",
+  "legenda": {
+   "abertura": "Instagram para dentistas e médicos funciona melhor com a equipe na tela.",
+   "observacao": "Apresentar quem atende, com nome e especialidade, deixa o paciente mais seguro para marcar.",
+   "fechamento": "Gente confia em gente."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Link",
+   "*de agendamento.*"
+  ],
+  "busca": "phone booking appointment",
+  "alt": "Pessoa marcando um horário pelo celular.",
+  "legenda": {
+   "abertura": "O Perfil da Empresa no Google aceita um link para agendar.",
+   "observacao": "Com ele, o paciente marca a consulta direto da busca, sem precisar ligar ou esperar resposta.",
+   "fechamento": "Menos passos, mais consultas."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Vídeo",
+   "*de 30 segundos.*"
+  ],
+  "busca": "woman recording selfie video",
+  "alt": "Mulher gravando um vídeo curto com o celular.",
+  "legenda": {
+   "abertura": "Vídeo curto não precisa de grande produção.",
+   "observacao": "Boa luz natural, som limpo e uma ideia só por vídeo já entregam um conteúdo claro e confiável.",
+   "fechamento": "Simples e bem feito funciona."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "O mesmo anúncio",
+   "*há três meses.*"
+  ],
+  "busca": "tired person laptop evening",
+  "alt": "Pessoa cansada diante do notebook à noite.",
+  "legenda": {
+   "abertura": "Anúncios para clínicas precisam de renovação.",
+   "observacao": "Trocar a imagem e a frase a cada poucas semanas mantém o anúncio interessante para quem já viu.",
+   "fechamento": "Novidade também é estratégia."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Quem visitou,",
+   "*lembra.*"
+  ],
+  "busca": "woman laptop home browsing",
+  "alt": "Mulher navegando no notebook em casa.",
+  "legenda": {
+   "abertura": "Quem visitou o perfil e não marcou ainda está pensando.",
+   "observacao": "Um anúncio lembrando os diferenciais da clínica para esse público costuma custar menos e trazer contatos mais qualificados.",
+   "fechamento": "Lembrar é diferente de insistir."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Primeira vez",
+   "*na clínica.*"
+  ],
+  "busca": "clinic entrance door",
+  "alt": "Entrada de uma clínica com a porta de vidro.",
+  "legenda": {
+   "abertura": "Quem vai pela primeira vez a uma clínica de estética chega cheio de perguntas.",
+   "observacao": "Uma mensagem antes da consulta explicando como será o atendimento deixa a pessoa mais tranquila.",
+   "fechamento": "Preparar acolhe."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Natural",
+   "*é tendência.*"
+  ],
+  "busca": "natural beauty woman portrait soft light",
+  "alt": "Retrato de uma mulher com luz suave.",
+  "legenda": {
+   "abertura": "Clínica de estética em Brasília fala com quem quer resultado natural.",
+   "observacao": "Mostrar cuidado com a proporção e com a individualidade de cada paciente atrai quem procura discrição.",
+   "fechamento": "Menos exagero, mais confiança."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Valores",
+   "*visíveis.*"
+  ],
+  "busca": "team hands together",
+  "alt": "Mãos da equipe unidas sobre a mesa.",
+  "legenda": {
+   "abertura": "O paciente percebe os valores da clínica no dia a dia.",
+   "observacao": "Pontualidade, transparência e gentileza falam mais alto do que qualquer frase na parede.",
+   "fechamento": "Valor se mostra fazendo."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Ficha",
+   "*pronta.*"
+  ],
+  "busca": "clipboard form pen",
+  "alt": "Prancheta com ficha de cadastro e caneta.",
+  "legenda": {
+   "abertura": "Cadastro feito antes da consulta economiza tempo na recepção.",
+   "observacao": "Enviar a ficha pelo WhatsApp para o paciente preencher em casa agiliza a chegada e reduz a espera.",
+   "fechamento": "Tempo poupado é cuidado."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Uma marca",
+   "*que cuida.*"
+  ],
+  "busca": "hands holding care gentle",
+  "alt": "Mãos se segurando com cuidado.",
+  "legenda": {
+   "abertura": "Marketing médico e odontológico é sobre confiança.",
+   "observacao": "Tom calmo, informação correta e respeito às regras dos conselhos constroem uma marca que o paciente indica.",
+   "fechamento": "Cuidado também se comunica."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Mensagem",
+   "*longa demais.*"
+  ],
+  "busca": "reading phone message",
+  "alt": "Pessoa lendo uma mensagem longa no celular.",
+  "legenda": {
+   "abertura": "Texto enorme no WhatsApp desanima.",
+   "observacao": "Frases curtas, com uma informação por mensagem, facilitam a leitura de quem está no trabalho ou no trânsito.",
+   "fechamento": "Ser breve é ser gentil."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Perfil",
+   "*verificado.*"
+  ],
+  "busca": "office building entrance",
+  "alt": "Entrada de um prédio comercial.",
+  "legenda": {
+   "abertura": "Perfil verificado no Google transmite segurança.",
+   "observacao": "Ele confirma que a clínica existe naquele endereço e dá à equipe controle sobre as informações publicadas.",
+   "fechamento": "Segurança começa na busca."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Retorno",
+   "*em seis meses.*"
+  ],
+  "busca": "calendar marked date pen",
+  "alt": "Calendário com uma data marcada.",
+  "legenda": {
+   "abertura": "Retorno de paciente começa no dia da consulta.",
+   "observacao": "Agendar a próxima visita antes de ele sair e lembrar perto da data mantém a agenda da clínica viva.",
+   "fechamento": "Paciente que volta é paciente que confia."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Feed",
+   "*coerente.*"
+  ],
+  "busca": "color palette design desk",
+  "alt": "Paleta de cores sobre uma mesa de trabalho.",
+  "legenda": {
+   "abertura": "O feed é visto como um conjunto.",
+   "observacao": "Cores, fontes e tipos de foto parecidos fazem o perfil parecer organizado e profissional à primeira vista.",
+   "fechamento": "Coerência visual gera confiança."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Antes",
+   "*de impulsionar.*"
+  ],
+  "busca": "woman phone decision",
+  "alt": "Pessoa pensando antes de tocar na tela do celular.",
+  "legenda": {
+   "abertura": "O botão de impulsionar é tentador.",
+   "observacao": "Escolher o objetivo e o público certos no gerenciador de anúncios costuma render mais do que impulsionar qualquer post.",
+   "fechamento": "Estratégia antes do clique."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Três perguntas,",
+   "*uma resposta.*"
+  ],
+  "busca": "receptionist smiling phone",
+  "alt": "Recepcionista sorrindo ao celular.",
+  "legenda": {
+   "abertura": "Atendimento no WhatsApp rende mais com respostas completas.",
+   "observacao": "Quando o paciente pergunta valor, horário e endereço, responder tudo de uma vez evita idas e vindas.",
+   "fechamento": "Clareza poupa tempo dos dois lados."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Quem faz",
+   "*importa.*"
+  ],
+  "busca": "doctor gloves preparing",
+  "alt": "Profissional calçando luvas antes do atendimento.",
+  "legenda": {
+   "abertura": "Na estética, mostrar a formação do profissional é mostrar segurança.",
+   "observacao": "Informar registro, especialidade e experiência ajuda o paciente a escolher com tranquilidade.",
+   "fechamento": "Credibilidade se apresenta."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Uma frase",
+   "*que resume.*"
+  ],
+  "busca": "minimal desk notebook",
+  "alt": "Caderno aberto sobre uma mesa minimalista.",
+  "legenda": {
+   "abertura": "Toda clínica deveria se explicar em uma frase.",
+   "observacao": "Quem atende, como atende e onde. Essa frase guia o perfil, o anúncio e a conversa na recepção.",
+   "fechamento": "Simplicidade organiza a marca."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Fotos",
+   "*de 2019.*"
+  ],
+  "busca": "old photos album table",
+  "alt": "Álbum de fotos antigas sobre a mesa.",
+  "legenda": {
+   "abertura": "Fotos antigas no Google Meu Negócio passam a impressão de clínica parada.",
+   "observacao": "Atualizar as fotos da recepção, das salas e da equipe a cada poucos meses mostra que a clínica está ativa.",
+   "fechamento": "O paciente quer ver o que vai encontrar."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Paciente",
+   "*de longe.*"
+  ],
+  "busca": "car road traffic",
+  "alt": "Carro na estrada a caminho da cidade.",
+  "legenda": {
+   "abertura": "Quem vem de longe precisa de horários estratégicos.",
+   "observacao": "Evitar o horário de pico e enviar a localização exata reduzem os atrasos de quem atravessa a cidade para a consulta.",
+   "fechamento": "Pensar no trajeto é cuidar."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Pagamento",
+   "*combinado.*"
+  ],
+  "busca": "card payment terminal",
+  "alt": "Maquininha de cartão sobre o balcão.",
+  "legenda": {
+   "abertura": "Dúvida sobre pagamento atrasa a decisão.",
+   "observacao": "Informar as formas de pagamento logo no início da conversa evita surpresas e deixa o paciente mais confiante para agendar.",
+   "fechamento": "Transparência acelera."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Um carrossel",
+   "*que ensina.*"
+  ],
+  "busca": "notebook learning desk coffee",
+  "alt": "Caderno aberto e café sobre a mesa.",
+  "legenda": {
+   "abertura": "Posts para clínica que ensinam algo são mais salvos e compartilhados.",
+   "observacao": "Explicar um cuidado simples, como a escovação certa ou o protetor solar, aproxima o paciente da clínica.",
+   "fechamento": "Ensinar também é atrair."
+  }
+ },
+ {
+  "tema": "google",
+  "linhas": [
+   "Atualizado",
+   "*esta semana.*"
+  ],
+  "busca": "man using laptop office",
+  "alt": "Pessoa atualizando informações no notebook.",
+  "legenda": {
+   "abertura": "O Google valoriza perfis atualizados.",
+   "observacao": "Publicar novidades, fotos e avisos com frequência mostra que a clínica está ativa e ajuda na visibilidade.",
+   "fechamento": "Movimento é sinal de vida."
+  }
+ },
+ {
+  "tema": "instagram",
+  "linhas": [
+   "Números",
+   "*do perfil.*"
+  ],
+  "busca": "analytics smartphone",
+  "alt": "Gráficos de desempenho na tela do celular.",
+  "legenda": {
+   "abertura": "As estatísticas do Instagram mostram o que funciona.",
+   "observacao": "Ver quais posts foram mais salvos e compartilhados ajuda a decidir o conteúdo do mês seguinte.",
+   "fechamento": "O público já está respondendo."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Bairro certo,",
+   "*público certo.*"
+  ],
+  "busca": "city neighborhood aerial",
+  "alt": "Vista aérea de um bairro.",
+  "legenda": {
+   "abertura": "Tráfego pago para clínicas funciona melhor perto de casa.",
+   "observacao": "Anunciar para quem mora ou trabalha perto da clínica reduz o custo por paciente e aumenta as chances de ele ir.",
+   "fechamento": "Perto também é estratégia."
+  }
+ },
+ {
+  "tema": "trafego",
+  "linhas": [
+   "Foto",
+   "*real.*"
+  ],
+  "busca": "doctor office portrait",
+  "alt": "Profissional de saúde no próprio consultório.",
+  "legenda": {
+   "abertura": "Anúncio com foto real da clínica gera mais confiança.",
+   "observacao": "O paciente quer saber onde vai ser atendido e por quem. Imagens genéricas não respondem a isso.",
+   "fechamento": "Verdade aproxima."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Sem pressa",
+   "*de decidir.*"
+  ],
+  "busca": "woman thinking window",
+  "alt": "Mulher olhando pela janela, pensativa.",
+  "legenda": {
+   "abertura": "Pressionar o paciente a fechar na hora afasta.",
+   "observacao": "Dar tempo, enviar as informações por escrito e se colocar à disposição mostra respeito pela decisão.",
+   "fechamento": "Respeito conquista mais que pressa."
+  }
+ },
+ {
+  "tema": "estetica",
+  "linhas": [
+   "Antes",
+   "*e com calma.*"
+  ],
+  "busca": "consultation doctor patient talking",
+  "alt": "Profissional conversando com uma paciente.",
+  "legenda": {
+   "abertura": "Marketing para clínica de estética começa na consulta de avaliação.",
+   "observacao": "Explicar opções, riscos e cuidados antes do procedimento deixa a paciente segura e evita expectativas erradas.",
+   "fechamento": "Confiança se constrói antes do resultado."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Clínica",
+   "*de bairro.*"
+  ],
+  "busca": "neighborhood street trees",
+  "alt": "Rua arborizada de um bairro residencial.",
+  "legenda": {
+   "abertura": "Ser a clínica de referência do bairro é uma grande conquista.",
+   "observacao": "Parcerias com o comércio local, presença no Google e atendimento próximo tornam a clínica parte da vizinhança.",
+   "fechamento": "Proximidade é força."
+  }
+ },
+ {
+  "tema": "agenda",
+  "linhas": [
+   "Lembrete",
+   "*com mapa.*"
+  ],
+  "busca": "phone map location pin",
+  "alt": "Celular mostrando uma localização no mapa.",
+  "legenda": {
+   "abertura": "O lembrete da consulta também pode ajudar a chegar.",
+   "observacao": "Incluir o link do endereço na mensagem da véspera evita que o paciente se perca ou se atrase.",
+   "fechamento": "Pequenos gestos, menos faltas."
+  }
+ },
+ {
+  "tema": "perfil",
+  "linhas": [
+   "Bom dia,",
+   "*Brasília.*"
+  ],
+  "busca": "Brasilia morning sky",
+  "alt": "Céu de Brasília pela manhã.",
+  "legenda": {
+   "abertura": "Marketing para clínicas em Brasília, todos os dias.",
+   "observacao": "Da Asa Norte ao Guará, ajudamos clínicas a serem encontradas, lembradas e indicadas.",
+   "fechamento": "Bom dia de trabalho."
+  }
+ },
+ {
+  "tema": "whatsapp",
+  "linhas": [
+   "Status",
+   "*da clínica.*"
+  ],
+  "busca": "person looking phone updates",
+  "alt": "Pessoa vendo atualizações no celular.",
+  "legenda": {
+   "abertura": "O status do WhatsApp também é vitrine.",
+   "observacao": "Avisos de horários, dicas rápidas e bastidores aparecem para quem já salvou o contato da clínica.",
+   "fechamento": "Presença discreta e constante."
+  }
+ }
 ]
