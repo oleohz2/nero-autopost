@@ -10,7 +10,7 @@
     {
       "credito_obrigatorio": false,
       "impacto": null,
-      "segundos_antes": 3.0,
+      "segundos_antes": 2.2,
       "segundos_depois": 0.15,
       "aprovado": false,
       "id": "batida-ambulancia",
@@ -23,7 +23,7 @@
     {
       "credito_obrigatorio": false,
       "impacto": null,
-      "segundos_antes": 3.0,
+      "segundos_antes": 2.2,
       "segundos_depois": 0.15,
       "aprovado": false,
       "id": "batida-ems",
@@ -36,7 +36,7 @@
     {
       "credito_obrigatorio": false,
       "impacto": null,
-      "segundos_antes": 3.0,
+      "segundos_antes": 2.2,
       "segundos_depois": 0.15,
       "aprovado": false,
       "id": "batida-aviao-antigo",
@@ -49,7 +49,7 @@
     {
       "credito_obrigatorio": true,
       "impacto": null,
-      "segundos_antes": 3.0,
+      "segundos_antes": 2.2,
       "segundos_depois": 0.15,
       "aprovado": false,
       "id": "melancia-carro",
@@ -68,7 +68,7 @@
       "autor": "NASA Langley Research Center",
       "credito_obrigatorio": false,
       "impacto": null,
-      "segundos_antes": 3.0,
+      "segundos_antes": 2.2,
       "segundos_depois": 0.15,
       "aprovado": false
     },
