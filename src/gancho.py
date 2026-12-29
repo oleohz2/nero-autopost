@@ -7,7 +7,7 @@
 #   python src/gancho.py previa                 -> uma prévia por vídeo, em previa-gancho/ (não posta nada)
 #   python src/gancho.py aplicar REEL.mp4 DATA  -> se o gancho estiver ligado para o dia, cola no Reels
 #                                                  e imprime a linha de crédito (ou nada)
-import array, glob, json, math, os, random, shutil, subprocess, sys, tempfile, urllib.error, urllib.parse, urllib.request, wave
+import array, glob, json, math, os, random, re, shutil, subprocess, sys, tempfile, urllib.error, urllib.parse, urllib.request, wave
 
 W, H, FPS, SR = 1080, 1920, 30, 44100
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -31,6 +31,13 @@ def duracao(arq):
 def tem_audio(arq):
     r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'a', '-show_entries', 'stream=index', '-of', 'csv=p=0', arq], capture_output=True, text=True)
     return bool(r.stdout.strip())
+
+def som_util(arq, ini, dur):
+    """O som do trecho serve? Trecho mudo ou quase mudo não serve (vira chiado quando o volume sobe)."""
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-ss', f'{ini:.3f}', '-t', f'{dur:.3f}', '-i', arq, '-vn',
+                        '-af', 'volumedetect', '-f', 'null', '-'], capture_output=True, text=True)
+    m = re.search(r'mean_volume:\s*(-?[\d.]+)', r.stderr)
+    return bool(m) and float(m.group(1)) > -40
 
 # ------------------------------------------------------------------ baixar
 GUARDADOS = os.path.join(RAIZ, 'previa-gancho', 'videos')
@@ -177,9 +184,10 @@ def montar(g, reel, saida, tmp):
     vf = (f"fps={FPS},scale='if(gt(a,{W}/{H}),-2,{W})':'if(gt(a,{W}/{H}),{H},-2)',"
           f"crop={W}:{H}:'(iw-{W})*{x}':'(ih-{H})/2',setsar=1,format=yuv420p")
     gv = os.path.join(tmp, 'gancho.mkv'); gw = os.path.join(tmp, 'boom.wav'); estrondo_wav(gw)
-    if tem_audio(fonte):
+    # 'som_proprio': false no ganchos.json = o vídeo tem narração ou música por cima; usa o ronco no lugar
+    if g.get('som_proprio', True) and tem_audio(fonte) and som_util(fonte, ini, dur):
         audio = f'[0:a]aresample={SR},aformat=channel_layouts=stereo,loudnorm=I=-15:TP=-2[ga]'
-    else:  # vídeo sem som: um ronco grave que cresce até o impacto (nenhum vídeo sai mudo)
+    else:  # sem som que sirva: um ronco grave que cresce até o impacto (nenhum vídeo sai mudo)
         audio = (f'anoisesrc=d={dur:.3f}:c=brown:a=0.35:r={SR},lowpass=f=300,volume=6,afade=t=in:d={dur * 0.8:.3f},'
                  f'aformat=channel_layouts=stereo[ga]')
     ff('-ss', f'{ini:.3f}', '-t', f'{dur:.3f}', '-i', fonte, '-filter_complex', f'[0:v]{vf}[gv];{audio}',
