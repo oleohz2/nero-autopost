@@ -7,7 +7,7 @@
 #   python src/gancho.py previa                 -> uma prévia por vídeo, em previa-gancho/ (não posta nada)
 #   python src/gancho.py aplicar REEL.mp4 DATA  -> se o gancho estiver ligado para o dia, cola no Reels
 #                                                  e imprime a linha de crédito (ou nada)
-import array, glob, json, math, os, random, shutil, subprocess, sys, tempfile, urllib.parse, urllib.request, wave
+import array, glob, json, math, os, random, shutil, subprocess, sys, tempfile, urllib.error, urllib.parse, urllib.request, wave
 
 W, H, FPS, SR = 1080, 1920, 30, 44100
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -33,27 +33,52 @@ def tem_audio(arq):
     return bool(r.stdout.strip())
 
 # ------------------------------------------------------------------ baixar
-def baixar(g):
-    os.makedirs(CACHE, exist_ok=True)
-    destino = os.path.join(CACHE, g['id'] + os.path.splitext(urllib.parse.urlparse(g['arquivo']).path)[1])
-    if os.path.exists(destino) and os.path.getsize(destino) > 0: return destino
-    # versão menor (transcodificada pelo próprio Commons) primeiro; se não existir, o original
-    urls = [g['arquivo']]
-    if g['arquivo'].endswith('.webm') and '/commons/' in g['arquivo']:
-        base = g['arquivo'].replace('/wikipedia/commons/', '/wikipedia/commons/transcoded/', 1)
-        nome = g['arquivo'].rsplit('/', 1)[1]
-        urls = [f'{base}/{nome}.720p.vp9.webm', f'{base}/{nome}.720p.webm'] + urls
+GUARDADOS = os.path.join(RAIZ, 'previa-gancho', 'videos')
+
+def _baixar_url(u, destino):
+    import time
+    espera = [0, 30, 75, 150]
     ultimo = None
-    for u in urls:
+    for w in espera:
+        if w: time.sleep(w)
         try:
             req = urllib.request.Request(u, headers={'User-Agent': AGENTE})
-            with urllib.request.urlopen(req, timeout=180) as r, open(destino + '.tmp', 'wb') as f:
+            with urllib.request.urlopen(req, timeout=300) as r, open(destino + '.tmp', 'wb') as f:
                 shutil.copyfileobj(r, f)
             os.replace(destino + '.tmp', destino)
-            return destino
+            return True
+        except urllib.error.HTTPError as e:
+            ultimo = e
+            if e.code == 404: return False
+            if e.code != 429 and e.code < 500: raise
         except Exception as e:
             ultimo = e
-    raise RuntimeError(f'não consegui baixar {g["id"]}: {ultimo}')
+    raise RuntimeError(f'servidor ocupado ({ultimo})')
+
+def baixar(g):
+    """Primeiro a cópia guardada no próprio repositório (previa-gancho/videos); se não tiver, baixa."""
+    guardado = os.path.join(GUARDADOS, g['id'] + '.mp4')
+    if os.path.exists(guardado) and os.path.getsize(guardado) > 0: return guardado
+    os.makedirs(CACHE, exist_ok=True)
+    destino = os.path.join(CACHE, g['id'] + os.path.splitext(urllib.parse.urlparse(g['arquivo']).path)[1])
+    if not (os.path.exists(destino) and os.path.getsize(destino) > 0):
+        urls = [g['arquivo']]
+        if g['arquivo'].endswith('.webm') and '/commons/' in g['arquivo']:
+            base = g['arquivo'].replace('/wikipedia/commons/', '/wikipedia/commons/transcoded/', 1)
+            nome = g['arquivo'].rsplit('/', 1)[1]
+            urls = [f'{base}/{nome}.720p.vp9.webm'] + urls
+        ok, erro = False, 'arquivo não encontrado'
+        for u in urls:
+            try:
+                if _baixar_url(u, destino): ok = True; break
+            except Exception as e:
+                erro = e
+        if not ok: raise RuntimeError(f'não consegui baixar {g["id"]}: {erro}')
+    # guarda uma cópia leve (720p) no repositório: os próximos dias não dependem do Wikimedia
+    os.makedirs(GUARDADOS, exist_ok=True)
+    ff('-i', destino, '-vf', "scale='min(1280,iw)':-2,fps=30", '-c:v', 'libx264', '-crf', '27', '-preset', 'veryfast',
+       '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', guardado)
+    return guardado
 
 # ------------------------------------------------------------------ achar o impacto
 def nivel_audio(arq, janela=0.05):
@@ -75,27 +100,58 @@ def movimento(arq):
     for a, b in zip(q, q[1:]): out.append(sum(abs(x - y) for x, y in zip(a, b)) / tam)
     return out, 1 / FPS
 
-def inicio_do_pico(serie, passo, de=0.0, ate=None):
-    """Instante em que o maior pico começa a subir (o momento da batida ou da explosão)."""
+def picos(serie, passo, de=0.0, ate=None, n=4, distancia=2.0):
+    """Os maiores picos (instante em que cada um começa a subir), do maior para o menor."""
     i0 = int(de / passo); i1 = len(serie) if ate is None else min(len(serie), int(ate / passo))
     trecho = serie[i0:i1]
-    if not trecho: return None
-    k = max(range(len(trecho)), key=lambda j: trecho[j]); pico = trecho[k]
-    fundo = sorted(trecho)[len(trecho) // 4]
-    limiar = fundo + (pico - fundo) * 0.35
-    while k > 0 and trecho[k - 1] > limiar: k -= 1
-    return (i0 + k) * passo
+    if not trecho: return []
+    fundo = sorted(trecho)[len(trecho) // 4]; usados = []; out = []
+    for k in sorted(range(len(trecho)), key=lambda j: -trecho[j]):
+        if any(abs(k - u) * passo < distancia for u in usados): continue
+        usados.append(k); pico = trecho[k]; limiar = fundo + (pico - fundo) * 0.35; j = k
+        while j > 0 and trecho[j - 1] > limiar: j -= 1
+        out.append((i0 + j) * passo)
+        if len(out) >= n: break
+    return out
+
+def analisar_imagem(arq):
+    """Movimento quadro a quadro, sem os cortes de cena (troca de câmera não é batida)."""
+    m, p = movimento(arq)
+    cortes = set()
+    for i in range(1, len(m) - 1):
+        viz = max(m[i - 1], m[i + 1])
+        if m[i] > 8 and viz < m[i] * 0.3: cortes.add(i)
+    limpo = [((m[i - 1] + m[i + 1]) / 2 if i in cortes else v) for i, v in enumerate(m)]
+    suave = [sum(limpo[max(0, i - 2): i + 3]) / len(limpo[max(0, i - 2): i + 3]) for i in range(len(limpo))]
+    return suave, cortes, p
+
+def trecho_bom(suave, cortes, p, ini, fim):
+    """O trecho do gancho tem que ser uma cena só, com movimento de verdade e sem imagem parada."""
+    i0, i1 = int(ini / p), int(fim / p)
+    if i1 <= i0 + 5 or i1 > len(suave): return False
+    if any(i0 < c < i1 for c in cortes): return False
+    janela = suave[i0:i1]
+    if sum(janela) / len(janela) < 0.8: return False
+    parado = 0
+    for v in janela:
+        parado = parado + 1 if v < 0.15 else 0
+        if parado > 0.6 / p: return False
+    return True
 
 def achar_corte(arq, g):
-    """Momento do corte em segundos: o do ganchos.json, se tiver; senão o som; senão o movimento."""
+    """Momento do corte em segundos e como foi achado. 'impacto' no ganchos.json manda em tudo."""
     if g.get('impacto') is not None: return float(g['impacto']), 'marcado à mão'
     de, ate = (g.get('procurar_entre') or [0, None])
+    antes = float(g.get('segundos_antes', 3.0)); depois = float(g.get('segundos_depois', 0.15))
+    suave, cortes, p = analisar_imagem(arq)
+    candidatos = []
     if tem_audio(arq):
-        s, p = nivel_audio(arq)
-        t = inicio_do_pico(s, p, de, ate)
-        if t is not None and max(s or [0]) > 800: return t, 'pelo som'
-    s, p = movimento(arq)
-    return inicio_do_pico(s, p, de, ate), 'pelo movimento'
+        s, pa = nivel_audio(arq)
+        if max(s or [0]) > 800: candidatos += [(t, 'pelo som') for t in picos(s, pa, de, ate)]
+    candidatos += [(t, 'pelo movimento') for t in picos(suave, p, de, ate, n=6)]
+    for t, como in candidatos:
+        if t - antes >= 0 and trecho_bom(suave, cortes, p, t - antes, t + depois): return t, como
+    return None, 'nenhum trecho com movimento real'
 
 # ------------------------------------------------------------------ som de reforço no corte
 def estrondo_wav(arq, dur=1.4):
@@ -159,6 +215,24 @@ def folha(arq, corte_no_final, saida):
         im.paste(Image.open(tmpj), (180 * i, 0))
     os.remove(tmpj); im.save(saida, quality=85)
 
+def filme(arq, saida):
+    """O vídeo inteiro em quadros, com o segundo de cada um: serve para marcar o 'impacto' à mão."""
+    try:
+        from PIL import Image, ImageDraw
+    except ImportError:
+        return
+    d = duracao(arq); passo = 0.5 if d <= 40 else (1.0 if d <= 100 else 2.0)
+    tmpd = tempfile.mkdtemp(prefix='filme-')
+    ff('-i', arq, '-vf', f'fps=1/{passo},scale=200:-2', os.path.join(tmpd, 'q%04d.jpg'))
+    qs = sorted(glob.glob(os.path.join(tmpd, 'q*.jpg')))
+    if not qs: return
+    w, h = Image.open(qs[0]).size; col = 10; lin = (len(qs) + col - 1) // col
+    im = Image.new('RGB', (w * col, (h + 18) * lin), (255, 255, 255)); dr = ImageDraw.Draw(im)
+    for i, q in enumerate(qs):
+        x, y = (i % col) * w, (i // col) * (h + 18)
+        im.paste(Image.open(q), (x, y + 18)); dr.text((x + 4, y + 3), f'{i * passo:.1f} s', fill=(0, 0, 0))
+    im.save(saida, quality=80); shutil.rmtree(tmpd, ignore_errors=True)
+
 def carregar():
     with open(LISTA, encoding='utf-8') as f: return json.load(f)
 
@@ -170,7 +244,9 @@ def previa():
     for i, g in enumerate(cfg['videos']):
         reel = reels[-1 - (i % min(3, len(reels)))]
         tmp = tempfile.mkdtemp(prefix='gancho-')
+        if i: __import__('time').sleep(10)  # calma com o servidor do Wikimedia
         try:
+            filme(baixar(g), os.path.join(pasta, f"{g['id']}-filme.jpg"))
             saida = os.path.join(pasta, f"{g['id']}.mp4")
             r = montar(g, reel, saida, tmp)
             folha(saida, r['gancho_seg'], os.path.join(pasta, f"{g['id']}-quadros.jpg"))

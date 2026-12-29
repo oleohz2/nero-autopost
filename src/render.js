@@ -137,18 +137,20 @@ async function salvarJpg(browser, html, w, h, arquivo) {
 }
 
 // ---------- REELS: cenas animadas, no ritmo da narração ----------
+// Áreas que o Instagram cobre no Reels ficam sem texto: topo (~240 px), rodapé (~500 px)
+// e a faixa da direita onde ficam os botões (~200 px). Texto entre x=80 e x=880, de y=470 para baixo.
 function reelHtml(cenas, duracoes) {
   // cada cena: {rotulo, titulo, destaque, texto}
   const blocos = cenas.map((c, i) => `
-    <div class="cena" id="c${i}" style="position:absolute;left:80px;right:80px;top:430px;opacity:0;transform-origin:50% 30%">
+    <div class="cena" id="c${i}" style="position:absolute;left:80px;right:200px;top:470px;opacity:0;transform-origin:50% 30%">
       <div class="rotulo el">${esc(c.rotulo || '')}</div>
       <div class="titulo el" style="font-size:${(c.titulo || '').length > 50 ? 96 : 116}px;margin:26px 0 44px">${comDestaque(c.titulo || '', c.destaque)}</div>
       ${c.texto ? `<div class="card el"><div class="corpo" style="font-size:42px">${esc(c.texto)}</div></div>` : ''}
     </div>`).join('');
   return doc(S.w, S.h, `<div id="luz" style="position:absolute;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(255,106,19,.22),rgba(255,106,19,0) 62%);left:-300px;top:-300px"></div>
-    ${logo(150)}${blocos}
+    ${logo(240)}${blocos}
     <div id="flash" style="position:absolute;inset:0;background:#ff6a13;opacity:0"></div>
-    <div class="handle" style="bottom:380px">@assessorianero</div>
+    <div class="handle" style="bottom:520px;right:120px">@assessorianero</div>
     <div id="barra" style="position:absolute;left:0;bottom:0;height:12px;background:#ff6a13;width:0"></div>
     <script>
       const D=${JSON.stringify(duracoes)}, N=D.length, INI=[];

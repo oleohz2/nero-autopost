@@ -1,4 +1,5 @@
 # Feed editorial da Nero: 3 fotos (foto real ocupando tudo + frase curta) e 3 tweets (fundo branco) por dia.
+# Carrosséis (conteudo/carrosseis.json): nos dias marcados, a foto de um horário vira um carrossel com foto real de fundo em cada slide.
 # Uso: python src/editorial.py AAAA-MM-DD   (roda depois do gerar.js; acrescenta os posts no plano.json do dia)
 # Fotos: bancos grátis Pixabay (segredo PIXABAY_API_KEY) e, se houver chave, Pexels (PEXELS_API_KEY). Sem chave ou sem foto, o post sai em versão escura só com texto.
 # Revisão automática opcional (segredo GEMINI_API_KEY): confere português e se a foto combina com o post.
@@ -189,6 +190,99 @@ def arte_tweet(tw):
         y += tam * 1.22
     return im
 
+# ---------- carrossel com foto real de fundo ----------
+def quebrar(d, txt, font, larg):
+    linhas, atual = [], ''
+    for p in txt.split():
+        t = (atual + ' ' + p).strip()
+        if d.textlength(t, font=font) > larg and atual: linhas.append(atual); atual = p
+        else: atual = t
+    linhas.append(atual); return linhas
+_VEU = None
+def escurecer(foto, escuro=.74):
+    # véu escuro, mais forte no topo e na base, para o texto claro ler bem em qualquer foto
+    global _VEU
+    if _VEU is None:
+        col = Image.new('L', (1, H))
+        for y in range(H):
+            g = y / (H - 1)
+            col.putpixel((0, y), int(255 * min(.92, escuro * .75 + escuro * .45 * abs(g - .5) * 2)))
+        _VEU = col.resize((W, H))
+    return Image.composite(Image.new('RGB', (W, H), (0, 0, 0)), foto, _VEU)
+def arte_slide(sl, foto, n, total):
+    capa = n == 1
+    im = escurecer(foto) if foto is not None else Image.new('RGB', (W, H), (12, 12, 12))
+    d = ImageDraw.Draw(im)
+    espacado(d, (56, 50), 'NERO', ImageFont.truetype(SANSB, 22), CLARO, 4)
+    fm = ImageFont.truetype(SANSM, 15)
+    espacado(d, (W - 56, 50), 'ASSESSORIA NERO', fm, CLARO, direita=True)
+    espacado(d, (W - 56, 72), 'MARKETING · CLÍNICAS · DF', fm, CLARO, direita=True)
+    espacado(d, (56, H - 66), '@ASSESSORIANERO', fm, CLARO)
+    espacado(d, (W - 56, H - 66), f'{n}/{total}' + (f" · {sl['rotulo']}" if sl.get('rotulo') else ''), fm, CLARO, direita=True)
+    tam = 104 if capa else 92
+    while True:
+        fs, fi = ImageFont.truetype(SANS, tam), ImageFont.truetype(ITAL, int(tam * 1.16))
+        lt = quebrar(d, sl['titulo'], fs, W - 130) if sl.get('titulo') else []
+        li = quebrar(d, sl['italico'], fi, W - 130) if sl.get('italico') else []
+        if len(lt) + len(li) <= 5 or tam < 56: break
+        tam -= 4
+    cb = 44; fc = ImageFont.truetype(SANSM, cb)
+    lc = quebrar(d, sl['corpo'], fc, W - 130) if sl.get('corpo') else []
+    alt = len(lt) * tam * .98 + len(li) * tam + (40 + len(lc) * cb * 1.38 if lc else 0)
+    y = H - 150 - alt if capa else (H - alt) / 2
+    for l in lt: d.text((60, y), l, font=fs, fill=CLARO); y += tam * .98
+    for l in li: d.text((60, y - tam * .06), l, font=fi, fill=LAR); y += tam
+    if lc:
+        y += 40
+        for l in lc: d.text((62, y), l, font=fc, fill=(200, 196, 188)); y += cb * 1.38
+    return im
+_BUSCAS = {}
+def buscar_cache(busca):
+    if busca not in _BUSCAS: _BUSCAS[busca] = buscar_fotos(busca)
+    return _BUSCAS[busca]
+def foto_para(busca, frase, alt, usados, reservas=()):
+    # tenta a busca do slide; se não achar nada aproveitável, as buscas de reserva (as do próprio carrossel)
+    for b in (busca, *reservas):
+        for c in buscar_cache(b):
+            if c['id'] in usados: continue
+            try: im = recortar(Image.open(io.BytesIO(baixar(c['url']))))
+            except Exception as e: print('Foto não baixou:', e); continue
+            ok, motivo = revisar_foto(im, frase, alt)
+            if ok: usados.add(c['id']); return im, c
+            print(f'Foto {c["id"]} recusada na revisão: {motivo}')
+    return None, None
+def montar_carrossel(car, pasta, prefixo, usados):
+    total = len(car['slides']); arquivos, creditos, sem_foto = [], [], 0
+    reservas = [sl['busca'] for sl in car['slides']]
+    for n, sl in enumerate(car['slides'], 1):
+        frase = f"{sl['titulo']} {sl['italico']}"
+        foto, c = foto_para(sl['busca'], frase, sl['alt'], usados, reservas)
+        if foto is None: sem_foto += 1
+        nome = f'{prefixo}-{n}.jpg'
+        arte_slide(sl, foto, n, total).save(os.path.join(pasta, nome), quality=92)
+        arquivos.append(nome); creditos.append(c['id'] if c else None)
+    if sem_foto: print(f'Carrossel {car["id"]}: {sem_foto} slide(s) sem foto, saíram no fundo escuro.')
+    return arquivos, creditos, sem_foto
+def carrossel_do_dia(dia, banco, datas):
+    # Segue o banco em ordem: conta quantos dias de carrossel já passaram desde "inicio" (datas especiais não contam).
+    if not banco.get('ativo') or not banco.get('itens'): return None
+    dias = banco.get('dias') or []
+    semana = lambda d: (d.weekday() + 1) % 7  # 0 = domingo, igual ao resto do robô
+    inicio = datetime.date.fromisoformat(banco.get('inicio', '2026-12-30'))
+    if semana(dia) not in dias or dia < inicio: return None
+    try:  # dias com carrossel agendado à parte não gastam carrossel do banco
+        agendados = {a['data'] for a in C('agendados.json') if a.get('tipo') == 'CAROUSEL'}
+    except Exception: agendados = set()
+    d = inicio; k = 0
+    while d < dia:
+        if semana(d) in dias and not data_especial(d, datas) and d.isoformat() not in agendados: k += 1
+        d += datetime.timedelta(days=1)
+    return banco['itens'][k % len(banco['itens'])]
+def legenda_carrossel(car, semente=0):
+    l = car['legenda']
+    return '\n\n'.join([l['abertura'], l['observacao'], l['fechamento'], assinatura(car['tema'], semente),
+                        'Assessoria Nero', hashtags(car['tema'])])
+
 # ---------- legendas ----------
 PALAVRAS = C('palavras-chave.json')
 def hashtags(tema):
@@ -212,7 +306,7 @@ def main():
     dia = datetime.date.fromisoformat(D)
     pasta = os.path.join(RAIZ, 'saida', D); arq = os.path.join(pasta, 'plano.json')
     plano = json.load(open(arq, encoding='utf-8'))
-    if any(it['id'].startswith(('foto-', 'tweet-')) for it in plano['itens']) and not os.environ.get('REFAZER'):
+    if any(it['id'].startswith(('foto-', 'tweet-', 'carrossel-')) for it in plano['itens']) and not os.environ.get('REFAZER'):
         print(f'O feed editorial de {D} já existe. Nada a fazer.'); return
     feed = CONFIG['feed']  # {"HH:MM": "foto" | "tweet"}
     banco_f, banco_t, datas = C('editorial.json'), C('tweets.json'), C('datas.json')
@@ -225,16 +319,25 @@ def main():
         print('Data especial:', esp['nome'])
         for k, p in enumerate(esp.get('fotos', [])[:len(fotos)]): fotos[k] = p
         for k, t in enumerate(esp.get('tweets', [])[:len(tweets)]): tweets[k] = t
+    # carrossel do dia: só em dia normal e sem carrossel agendado no mesmo dia
+    banco_c = C('carrosseis.json') if os.path.exists(os.path.join(RAIZ, 'conteudo', 'carrosseis.json')) else {}
+    agendado = any(it.get('tipo') == 'CAROUSEL' and not it['id'].startswith('carrossel-') for it in plano['itens'])
+    car = None if (esp or agendado) else carrossel_do_dia(dia, banco_c, datas)
+    hora_car = banco_c.get('hora', '13:00')
+    if car and hora_car not in vagas_f: hora_car = vagas_f[len(vagas_f) // 2] if vagas_f else hora_car
+    if car: print(f'Carrossel do dia: {car["id"]} às {hora_car}')
     # revisão de português: regras fixas + IA opcional
     textos = [' '.join(l.strip('*') for l in p['linhas']) for p in fotos] + [legenda_foto(p) for p in fotos] + \
              [f"{t['texto']} {t['destaque']}" for t in tweets]
+    if car: textos += [' '.join(x for x in (sl['titulo'], sl['italico'], sl['corpo']) if x) for sl in car['slides']] + [legenda_carrossel(car)]
     for i, t in enumerate(textos):
         if conferir_portugues(t): print(f'AVISO português no texto {i}:', conferir_portugues(t), '->', t[:80])
     problemas = revisar_textos(textos)
     for i, p in problemas.items(): print(f'AVISO revisão IA no texto {i}: {p.get("erro")} -> {p.get("correcao")}')
-    plano['itens'] = [it for it in plano['itens'] if not it['id'].startswith(('foto-', 'tweet-'))]
+    plano['itens'] = [it for it in plano['itens'] if not it['id'].startswith(('foto-', 'tweet-', 'carrossel-'))]
     usados = set()
     for k, (hora, p) in enumerate(zip(vagas_f, fotos)):
+        if car and hora == hora_car: continue  # este horário vira o carrossel do dia
         frase = ' '.join(l.strip('*') for l in p['linhas']); foto = None; credito = None
         for c in buscar_fotos(p['busca']):
             if c['id'] in usados: continue
@@ -248,6 +351,10 @@ def main():
         arte_editorial(p, foto, n_dia % 100).save(os.path.join(pasta, nome), quality=92)
         plano['itens'].append({'id': f'foto-{k + 1}', 'tipo': 'IMAGE', 'hora': hora, 'arquivos': [nome], 'legenda': legenda_foto(p, n_dia + k),
                                'status': 'pendente', 'foto_id': credito['id'] if credito else None, 'fotografo': credito['autor'] if credito else None})
+    if car:
+        arquivos, creditos, sem_foto = montar_carrossel(car, pasta, 'carrossel', usados)
+        plano['itens'].append({'id': f"carrossel-{car['id']}", 'tipo': 'CAROUSEL', 'hora': hora_car, 'arquivos': arquivos,
+                               'legenda': legenda_carrossel(car, n_dia), 'status': 'pendente', 'fotos_ids': creditos, 'slides_sem_foto': sem_foto})
     for k, (hora, t) in enumerate(zip(vagas_t, tweets)):
         nome = f'tweet-{k + 1}.jpg'
         arte_tweet(t).save(os.path.join(pasta, nome), quality=92)
@@ -255,6 +362,7 @@ def main():
     plano['itens'].sort(key=lambda it: it['hora'])
     plano['data_especial'] = esp['nome'] if esp else None
     json.dump(plano, open(arq, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
-    print(f'Feed editorial de {D}: {len(vagas_f)} fotos e {len(vagas_t)} tweets no plano.')
+    n_fotos = len(vagas_f) - (1 if car else 0)
+    print(f'Feed editorial de {D}: {n_fotos} fotos, {len(vagas_t)} tweets' + (f' e o carrossel {car["id"]}' if car else '') + ' no plano.')
 
 if __name__ == '__main__': main()
