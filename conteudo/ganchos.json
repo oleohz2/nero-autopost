@@ -1,9 +1,8 @@
 {
   "LEIA": "Vídeos reais para abrir os Reels. Só domínio público ou CC BY (com crédito na legenda). 'ativo' liga o gancho nos Reels do dia; 'dias' usa 0 = domingo. Só entram os vídeos com 'aprovado': true. 'impacto' (segundos) fixa o corte à mão; vazio = o robô acha sozinho. 'som_proprio': false troca o som do vídeo (narração por cima) por um ronco. 'x' (0 a 1) escolhe a parte da imagem que fica na tela em pé. 'descartados' fica só de registro: o robô não usa.",
-  "ativo": true,
+  "ativo": false,
   "dias": [
     1,
-    2,
     3,
     5
   ],
