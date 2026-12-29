@@ -16,15 +16,7 @@
     "foto-19:00": "19:00",
     "tweet-21:00": "21:00"
   },
-  "dias_reels": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-  ],
+  "dias_reels": [],
   "hashtags": "#marketingparaclinicas #brasilia",
   "graph_version": "v26.0",
   "janela_atraso_min": 180,
