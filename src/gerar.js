@@ -2,6 +2,7 @@
 // Uso: node src/gerar.js [AAAA-MM-DD]   (sem data = hoje no fuso de Brasília)
 const fs = require('fs');
 const path = require('path');
+const { execFileSync } = require('child_process');
 const config = require('../config.json');
 const temas = require('../conteudo/temas.json');
 const { stories, feed, S, F, abrir, salvarJpg, renderReel } = require('./render');
@@ -69,12 +70,25 @@ async function main() {
     // REELS: todo dia no horário do config — o tema do dia animado, com narração e música
     if (config.dias_reels.includes(semana)) {
       const r = await fazerReel(browser, f, pasta, Math.floor(dia.getTime() / 864e5));
-      const legReel = `${f.gancho}\n\n${f.subtitulo}\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n${config.hashtags}`;
-      itens.push({ id: 'reel', tipo: 'REEL', hora: H.reel, arquivos: ['reel.mp4'], legenda: legReel, status: 'pendente', narracao: r.narracao, voz: r.voz, musica: r.musica });
+      // GANCHO: nos dias marcados em conteudo/ganchos.json, abre o Reels com um vídeo real (batida ou queda).
+      // Se der qualquer erro, o Reels sai como sempre, sem gancho.
+      let gancho = { gancho: false };
+      try {
+        const out = execFileSync('python', [path.join(__dirname, 'gancho.py'), 'aplicar', path.join(pasta, 'reel.mp4'), D], { encoding: 'utf8', timeout: 10 * 60 * 1000 });
+        gancho = JSON.parse(out.trim().split('\n').pop());
+      } catch (e) {
+        console.warn('Gancho não entrou hoje, Reels segue sem ele:', e.message);
+      }
+      const credito = gancho.credito ? `\n\n${gancho.credito}` : '';
+      const legReel = `${f.gancho}\n\n${f.subtitulo}\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n${config.hashtags}${credito}`;
+      itens.push({ id: 'reel', tipo: 'REEL', hora: H.reel, arquivos: ['reel.mp4'], legenda: legReel, status: 'pendente', narracao: r.narracao, voz: r.voz, musica: r.musica, gancho: gancho.gancho ? gancho.video : null });
     }
   } finally {
     await browser.close();
   }
+
+  // POSTS AGENDADOS: conteúdos aprovados à parte (conteudo/agendados.json) entram no dia marcado
+  itens.push(...require('./agendados')(D, pasta));
 
   itens.sort((a, b) => a.hora.localeCompare(b.hora));
   const plano = { data: D, tema: t.tema, textos_manha: bd.origem, itens };

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "agendado-reels-carla",
+  "data": "2026-12-30",
+  "hora": "18:00",
+  "tipo": "REEL",
+  "arquivos": [
+   "reels-carla.mp4"
+  ],
+  "legenda": "A Carla tinha um relatório cheio de curtidas e uma cadeira vazia. O que mudou foi a conta que ela passou a fazer: quem respondeu, quem confirmou, quem voltou.\n\n#marketingparaclinicas #dentista"
+ },
+ {
+  "id": "agendado-carrossel-anuncios",
+  "data": "2027-01-02",
+  "hora": "10:00",
+  "tipo": "CAROUSEL",
+  "arquivos": [
+   "carrossel-anuncios-1.jpg",
+   "carrossel-anuncios-2.jpg",
+   "carrossel-anuncios-3.jpg",
+   "carrossel-anuncios-4.jpg",
+   "carrossel-anuncios-5.jpg",
+   "carrossel-anuncios-6.jpg",
+   "carrossel-anuncios-7.jpg"
+  ],
+  "legenda": "Olhamos centenas de anúncios de clínicas e de agências que atendem clínicas. Os que continuam no ar há meses seguem o mesmo caminho: prometem o resultado, falam de uma dor real, pedem pouco no primeiro passo, testam ganchos e mostram uma prova que o paciente confere.\n\nAntes do próximo anúncio da sua clínica, vale passar por esses cinco pontos.\n\n#marketingparaclinicas #trafegopago"
+ },
+ {
+  "id": "agendado-carrossel-google",
+  "data": "2027-01-05",
+  "hora": "10:00",
+  "tipo": "CAROUSEL",
+  "arquivos": [
+   "carrossel-google-1.jpg",
+   "carrossel-google-2.jpg",
+   "carrossel-google-3.jpg",
+   "carrossel-google-4.jpg",
+   "carrossel-google-5.jpg",
+   "carrossel-google-6.jpg",
+   "carrossel-google-7.jpg"
+  ],
+  "legenda": "Antes de mandar a primeira mensagem, o paciente compara. A nota e a quantidade de avaliações no Google aparecem antes do nome da clínica, e pesam na escolha.\n\nPerfil completo, avaliações respondidas e horário atualizado são o começo de uma agenda mais cheia.\n\n#marketingparaclinicas #googlemeunegocio"
+ },
+ {
+  "id": "agendado-marco-1",
+  "data": "2027-01-07",
+  "hora": "17:30",
+  "tipo": "IMAGE",
+  "arquivos": [
+   "agenda-marco-1.jpg"
+  ],
+  "legenda": "Quem decide fazer um procedimento depois do Carnaval começa a procurar clínica bem antes. Janeiro é a hora de estar pronto para ser encontrado.\n\n#marketingparaclinicas #brasilia"
+ },
+ {
+  "id": "agendado-marco-2",
+  "data": "2027-01-08",
+  "hora": "17:30",
+  "tipo": "IMAGE",
+  "arquivos": [
+   "agenda-marco-2.jpg"
+  ],
+  "legenda": "Resultado leva tempo, e o paciente sabe disso. Quem planeja chegar ao Carnaval bem cuidado marca o procedimento em janeiro.\n\n#marketingparaclinicas #esteticaavancada"
+ },
+ {
+  "id": "agendado-marco-3",
+  "data": "2027-01-09",
+  "hora": "17:30",
+  "tipo": "IMAGE",
+  "arquivos": [
+   "agenda-marco-3.jpg"
+  ],
+  "legenda": "Google com horário certo, Instagram atualizado e WhatsApp respondendo rápido. Três ajustes simples que fazem diferença no começo do ano.\n\n#marketingparaclinicas #brasilia"
+ }
+]
