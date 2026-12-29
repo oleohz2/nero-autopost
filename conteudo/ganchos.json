@@ -1,8 +1,9 @@
 {
   "LEIA": "Vídeos reais para abrir os Reels. Só domínio público ou CC BY (com crédito na legenda). 'ativo' liga o gancho nos Reels do dia; 'dias' usa 0 = domingo. Só entram os vídeos com 'aprovado': true. 'impacto' (segundos) fixa o corte à mão; vazio = o robô acha sozinho. 'som_proprio': false troca o som do vídeo (narração por cima) por um ronco. 'x' (0 a 1) escolhe a parte da imagem que fica na tela em pé. 'descartados' fica só de registro: o robô não usa.",
-  "ativo": false,
+  "ativo": true,
   "dias": [
     1,
+    2,
     3,
     5
   ],
@@ -18,14 +19,14 @@
       "impacto": 64.1,
       "segundos_antes": 2.5,
       "segundos_depois": 0.2,
-      "aprovado": false
+      "aprovado": true
     },
     {
       "credito_obrigatorio": true,
       "impacto": 3.6,
       "segundos_antes": 1.4,
       "segundos_depois": 0.15,
-      "aprovado": false,
+      "aprovado": true,
       "id": "melancia-carro",
       "descricao": "carro passa por cima de uma melancia (satisfatório)",
       "arquivo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/EXPERIMENT-_WATERMELON_VS_CAR_Crushing_Crunchy_%26_Soft_Things_by_Car%21.webm",
@@ -44,7 +45,7 @@
       "impacto": 92.85,
       "segundos_antes": 1.2,
       "segundos_depois": 0.15,
-      "aprovado": false,
+      "aprovado": true,
       "x": 0.95
     },
     {
@@ -52,7 +53,7 @@
       "impacto": 267.7,
       "segundos_antes": 1.7,
       "segundos_depois": 0.15,
-      "aprovado": false,
+      "aprovado": true,
       "id": "batida-ambulancia",
       "descricao": "teste de colisão de uma ambulância (governo dos EUA)",
       "arquivo": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Crash_Testing_an_Ambulance.webm",
