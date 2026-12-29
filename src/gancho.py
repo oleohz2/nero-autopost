@@ -246,6 +246,13 @@ def carregar():
 
 def previa():
     cfg = carregar(); pasta = os.path.join(RAIZ, 'previa-gancho'); os.makedirs(pasta, exist_ok=True)
+    # tira da pasta as prévias e cópias de vídeos que saíram da lista (para não confundir)
+    ids = {g['id'] for g in cfg['videos']}
+    for arq in glob.glob(os.path.join(pasta, '*.mp4')) + glob.glob(os.path.join(pasta, '*.jpg')) + glob.glob(os.path.join(pasta, 'videos', '*.mp4')):
+        nome = os.path.basename(arq).rsplit('.', 1)[0]
+        for fim in ('-quadros', '-filme'):
+            if nome.endswith(fim): nome = nome[:-len(fim)]
+        if nome not in ids: os.remove(arq)
     reels = sorted(glob.glob(os.path.join(RAIZ, 'saida', '*', 'reel.mp4')))
     if not reels: raise SystemExit('Nenhum Reels em saida/ para usar na prévia.')
     linhas = ['# Prévia dos ganchos (vídeos reais)', '', 'Nenhum destes vídeos foi postado.', '']
