@@ -1,5 +1,5 @@
 {
-  "LEIA": "Vídeos reais para abrir os Reels. Só domínio público ou CC BY (com crédito na legenda). 'ativo' liga o gancho nos Reels do dia; 'dias' usa 0 = domingo. Só entram os vídeos com 'aprovado': true. 'impacto' (segundos) fixa o corte à mão; vazio = o robô acha sozinho.",
+  "LEIA": "Vídeos reais para abrir os Reels. Só domínio público ou CC BY (com crédito na legenda). 'ativo' liga o gancho nos Reels do dia; 'dias' usa 0 = domingo. Só entram os vídeos com 'aprovado': true. 'impacto' (segundos) fixa o corte à mão; vazio = o robô acha sozinho. 'som_proprio': false troca o som do vídeo (narração por cima) por um ronco. 'x' (0 a 1) escolhe a parte da imagem que fica na tela em pé. 'descartados' fica só de registro: o robô não usa.",
   "ativo": false,
   "dias": [
     1,
@@ -8,48 +8,22 @@
   ],
   "videos": [
     {
-      "credito_obrigatorio": false,
-      "impacto": null,
-      "segundos_antes": 2.2,
-      "segundos_depois": 0.15,
-      "aprovado": false,
-      "id": "batida-ambulancia",
-      "descricao": "teste de colisão de uma ambulância (governo dos EUA)",
-      "arquivo": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Crash_Testing_an_Ambulance.webm",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Crash_Testing_an_Ambulance.webm",
+      "id": "implosao-nasa",
+      "descricao": "a NASA implode duas torres de teste de foguete",
+      "arquivo": "https://upload.wikimedia.org/wikipedia/commons/6/67/NASA_Marshall_Implodes_Historic_Test_Stands_%28MSFC_Demolition_T_Stand_Dynamic_Test_Stand_Broll_wsound%29.webm",
+      "pagina": "https://commons.wikimedia.org/wiki/File:NASA_Marshall_Implodes_Historic_Test_Stands_(MSFC_Demolition_T_Stand_Dynamic_Test_Stand_Broll_wsound).webm",
       "licenca": "Domínio público",
-      "autor": "NIOSH, CDC (governo dos EUA)"
-    },
-    {
+      "autor": "NASA Marshall Space Flight Center",
       "credito_obrigatorio": false,
-      "impacto": null,
-      "segundos_antes": 2.2,
-      "segundos_depois": 0.15,
-      "aprovado": false,
-      "id": "batida-ems",
-      "descricao": "testes de colisão com ambulância e equipamentos (governo dos EUA)",
-      "arquivo": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Improving_EMS_Worker_and_Patient_Safety_Through_Crash_Testing.webm",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Improving_EMS_Worker_and_Patient_Safety_Through_Crash_Testing.webm",
-      "licenca": "Domínio público",
-      "autor": "NIOSH, CDC (governo dos EUA)"
-    },
-    {
-      "credito_obrigatorio": false,
-      "impacto": null,
-      "segundos_antes": 2.2,
-      "segundos_depois": 0.15,
-      "aprovado": false,
-      "id": "batida-aviao-antigo",
-      "descricao": "teste de colisão antigo de transporte aéreo (filme de arquivo)",
-      "arquivo": "https://upload.wikimedia.org/wikipedia/commons/6/6d/F-453_Clip_of_Crash_Transport_Safety_Test_Part_2_%287009324553%29.webm",
-      "pagina": "https://commons.wikimedia.org/wiki/File:F-453_Clip_of_Crash_Transport_Safety_Test_Part_2_(7009324553).webm",
-      "licenca": "Domínio público",
-      "autor": "San Diego Air & Space Museum Archives"
+      "impacto": 64.1,
+      "segundos_antes": 2.5,
+      "segundos_depois": 0.2,
+      "aprovado": false
     },
     {
       "credito_obrigatorio": true,
-      "impacto": null,
-      "segundos_antes": 2.2,
+      "impacto": 3.6,
+      "segundos_antes": 1.4,
       "segundos_depois": 0.15,
       "aprovado": false,
       "id": "melancia-carro",
@@ -67,23 +41,56 @@
       "licenca": "Domínio público",
       "autor": "NASA Langley Research Center",
       "credito_obrigatorio": false,
+      "impacto": 92.85,
+      "segundos_antes": 1.2,
+      "segundos_depois": 0.15,
+      "aprovado": false,
+      "x": 0.95
+    },
+    {
+      "credito_obrigatorio": false,
+      "impacto": 267.7,
+      "segundos_antes": 1.7,
+      "segundos_depois": 0.15,
+      "aprovado": false,
+      "id": "batida-ambulancia",
+      "descricao": "teste de colisão de uma ambulância (governo dos EUA)",
+      "arquivo": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Crash_Testing_an_Ambulance.webm",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Crash_Testing_an_Ambulance.webm",
+      "licenca": "Domínio público",
+      "autor": "NIOSH, CDC (governo dos EUA)",
+      "x": 0.95,
+      "som_proprio": false
+    }
+  ],
+  "descartados": [
+    {
+      "credito_obrigatorio": false,
       "impacto": null,
       "segundos_antes": 2.2,
       "segundos_depois": 0.15,
-      "aprovado": false
+      "aprovado": false,
+      "id": "batida-ems",
+      "descricao": "testes de colisão com ambulância e equipamentos (governo dos EUA)",
+      "arquivo": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Improving_EMS_Worker_and_Patient_Safety_Through_Crash_Testing.webm",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Improving_EMS_Worker_and_Patient_Safety_Through_Crash_Testing.webm",
+      "licenca": "Domínio público",
+      "autor": "NIOSH, CDC (governo dos EUA)",
+      "motivo": "mesma batida da ambulância, com narração e tela menor"
     },
     {
-      "id": "implosao-nasa",
-      "descricao": "a NASA implode duas torres de teste de foguete",
-      "arquivo": "https://upload.wikimedia.org/wikipedia/commons/6/67/NASA_Marshall_Implodes_Historic_Test_Stands_%28MSFC_Demolition_T_Stand_Dynamic_Test_Stand_Broll_wsound%29.webm",
-      "pagina": "https://commons.wikimedia.org/wiki/File:NASA_Marshall_Implodes_Historic_Test_Stands_(MSFC_Demolition_T_Stand_Dynamic_Test_Stand_Broll_wsound).webm",
-      "licenca": "Domínio público",
-      "autor": "NASA Marshall Space Flight Center",
       "credito_obrigatorio": false,
       "impacto": null,
-      "segundos_antes": 1.2,
-      "segundos_depois": 3.0,
-      "aprovado": false
+      "segundos_antes": 2.2,
+      "segundos_depois": 0.15,
+      "aprovado": false,
+      "id": "batida-aviao-antigo",
+      "descricao": "teste de colisão antigo de transporte aéreo (filme de arquivo)",
+      "arquivo": "https://upload.wikimedia.org/wikipedia/commons/6/6d/F-453_Clip_of_Crash_Transport_Safety_Test_Part_2_%287009324553%29.webm",
+      "pagina": "https://commons.wikimedia.org/wiki/File:F-453_Clip_of_Crash_Transport_Safety_Test_Part_2_(7009324553).webm",
+      "licenca": "Domínio público",
+      "autor": "San Diego Air & Space Museum Archives",
+      "motivo": "imagem antiga e rosada, e o avião só encosta a asa no chão"
     },
     {
       "id": "torres-caindo",
@@ -96,7 +103,8 @@
       "impacto": null,
       "segundos_antes": 1.2,
       "segundos_depois": 3.0,
-      "aprovado": false
+      "aprovado": false,
+      "motivo": "as torres ficam pequenas e longe, e descem devagar sem uma batida"
     }
   ]
 }
