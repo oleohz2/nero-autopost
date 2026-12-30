@@ -1,5 +1,15 @@
 [
  {
+  "id": "agendado-reels-30-12-melancia",
+  "data": "2026-12-30",
+  "hora": "12:00",
+  "tipo": "REEL",
+  "arquivos": [
+   "reels-30-12-melancia.mp4"
+  ],
+  "legenda": "Antes de mandar a primeira mensagem, o paciente olha o seu perfil no Google. Foto real, horário atualizado e avaliações respondidas fazem a diferença na escolha.\n\nAssessoria Nero\n\n#marketingparaclinicas #googlemeunegocio\n\nVídeo de abertura: Destroyer Experiment, CC BY 3.0, via Wikimedia Commons."
+ },
+ {
   "id": "agendado-reels-carla",
   "data": "2026-12-30",
   "hora": "18:00",
