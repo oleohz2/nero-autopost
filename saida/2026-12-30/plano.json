@@ -1,0 +1,169 @@
+{
+  "data": "2026-12-30",
+  "tema": "Atendimento por telefone",
+  "textos_manha": "reserva",
+  "itens": [
+    {
+      "id": "manha-1",
+      "tipo": "STORY",
+      "hora": "06:30",
+      "arquivos": [
+        "manha-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-2",
+      "tipo": "STORY",
+      "hora": "07:00",
+      "arquivos": [
+        "manha-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-3",
+      "tipo": "STORY",
+      "hora": "07:20",
+      "arquivos": [
+        "manha-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "foto-1",
+      "tipo": "IMAGE",
+      "hora": "09:00",
+      "arquivos": [
+        "foto-1.jpg"
+      ],
+      "legenda": "A semana da clínica se decide antes de segunda.\n\nQuem revisa a agenda na sexta e confirma os primeiros horários começa a semana sem buracos logo cedo.\n\nOrganização também é atendimento.\n\nMenos falta de paciente, mais horários ocupados na agenda da clínica.\n\nAssessoria Nero\n\n#marketingparaclinicas #gestaodeclinicas",
+      "status": "pendente",
+      "foto_id": "pixabay-4222025",
+      "fotografo": "monicore"
+    },
+    {
+      "id": "tweet-1",
+      "tipo": "IMAGE",
+      "hora": "11:00",
+      "arquivos": [
+        "tweet-1.jpg"
+      ],
+      "legenda": "Agenda vazia na segunda raramente é azar. Quase sempre é falta de confirmação na sexta.\n\nMenos falta de paciente, mais horários ocupados na agenda da clínica.\n\nAssessoria Nero\n\n#marketingparaclinicas #gestaodeclinicas",
+      "status": "pendente"
+    },
+    {
+      "id": "agendado-reels-30-12-melancia",
+      "tipo": "REEL",
+      "hora": "12:00",
+      "arquivos": [
+        "reels-30-12-melancia.mp4"
+      ],
+      "legenda": "Antes de mandar a primeira mensagem, o paciente olha o seu perfil no Google. Foto real, horário atualizado e avaliações respondidas fazem a diferença na escolha.\n\nAssessoria Nero\n\n#marketingparaclinicas #googlemeunegocio\n\nVídeo de abertura: Destroyer Experiment, CC BY 3.0, via Wikimedia Commons.",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-faltas",
+      "tipo": "CAROUSEL",
+      "hora": "13:00",
+      "arquivos": [
+        "carrossel-1.jpg",
+        "carrossel-2.jpg",
+        "carrossel-3.jpg",
+        "carrossel-4.jpg",
+        "carrossel-5.jpg",
+        "carrossel-6.jpg"
+      ],
+      "legenda": "Falta de paciente quase nunca é descaso. Na maior parte das vezes, é esquecimento, dúvida ou falta de contato.\n\nLembrete na véspera, remarcação fácil pelo WhatsApp e valor conversado antes da consulta resolvem boa parte das faltas.\n\nVale contar quantos horários ficaram vazios neste mês.\n\nMenos falta de paciente, mais horários ocupados na agenda da clínica.\n\nAssessoria Nero\n\n#marketingparaclinicas #gestaodeclinicas",
+      "status": "pendente",
+      "fotos_ids": [
+        "pixabay-10084511",
+        "pixabay-8544672",
+        "pixabay-19148",
+        "pixabay-3950334",
+        "pixabay-5772029",
+        "pixabay-83837"
+      ],
+      "slides_sem_foto": 0
+    },
+    {
+      "id": "tarde-1",
+      "tipo": "STORY",
+      "hora": "13:30",
+      "arquivos": [
+        "tarde-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-2",
+      "tipo": "STORY",
+      "hora": "14:30",
+      "arquivos": [
+        "tarde-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-3",
+      "tipo": "STORY",
+      "hora": "15:15",
+      "arquivos": [
+        "tarde-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-2",
+      "tipo": "IMAGE",
+      "hora": "16:00",
+      "arquivos": [
+        "tweet-2.jpg"
+      ],
+      "legenda": "O paciente não compara só preço. Compara quem respondeu com mais atenção.\n\nAtendimento no WhatsApp da clínica, do primeiro contato à consulta marcada.\n\nAssessoria Nero\n\n#marketingparaclinicas #atendimentoaopaciente",
+      "status": "pendente"
+    },
+    {
+      "id": "agendado-reels-carla",
+      "tipo": "REEL",
+      "hora": "18:00",
+      "arquivos": [
+        "reels-carla.mp4"
+      ],
+      "legenda": "A Carla tinha um relatório cheio de curtidas e uma cadeira vazia. O que mudou foi a conta que ela passou a fazer: quem respondeu, quem confirmou, quem voltou.\n\n#marketingparaclinicas #dentista",
+      "status": "pendente"
+    },
+    {
+      "id": "foto-3",
+      "tipo": "IMAGE",
+      "hora": "19:00",
+      "arquivos": [
+        "foto-3.jpg"
+      ],
+      "legenda": "No WhatsApp, a espera parece maior do que é.\n\nUma resposta curta avisando que a mensagem foi vista acalma quem está do outro lado enquanto a recepção prepara a informação completa.\n\nQuem se sente visto espera com paciência.\n\nAtendimento ao paciente rápido e educado também é marketing para clínicas.\n\nAssessoria Nero\n\n#marketingparaclinicas #atendimentoaopaciente",
+      "status": "pendente",
+      "foto_id": "pixabay-7276658",
+      "fotografo": "sharkolot"
+    },
+    {
+      "id": "noite-2",
+      "tipo": "STORY",
+      "hora": "20:00",
+      "arquivos": [
+        "noite-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-3",
+      "tipo": "IMAGE",
+      "hora": "21:00",
+      "arquivos": [
+        "tweet-3.jpg"
+      ],
+      "legenda": "Clínica sem fotos no Google parece clínica que ainda não abriu.\n\nGoogle Meu Negócio bem cuidado é o caminho de quem procura clínica perto de casa.\n\nAssessoria Nero\n\n#marketingparaclinicas #googlemeunegocio",
+      "status": "pendente"
+    }
+  ],
+  "data_especial": null
+}
