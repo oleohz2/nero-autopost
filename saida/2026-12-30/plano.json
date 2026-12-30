@@ -87,7 +87,7 @@
         "carrossel-6.jpg"
       ],
       "legenda": "Falta de paciente quase nunca é descaso. Na maior parte das vezes, é esquecimento, dúvida ou falta de contato.\n\nLembrete na véspera, remarcação fácil pelo WhatsApp e valor conversado antes da consulta resolvem boa parte das faltas.\n\nVale contar quantos horários ficaram vazios neste mês.\n\nMenos falta de paciente, mais horários ocupados na agenda da clínica.\n\nAssessoria Nero\n\n#marketingparaclinicas #gestaodeclinicas",
-      "status": "pendente",
+      "status": "publicado",
       "fotos_ids": [
         "pixabay-10084511",
         "pixabay-8544672",
@@ -96,7 +96,9 @@
         "pixabay-5772029",
         "pixabay-83837"
       ],
-      "slides_sem_foto": 0
+      "slides_sem_foto": 0,
+      "ig_media_id": "18038252579854068",
+      "publicado_em": "2026-12-30T16:01:22.782Z"
     },
     {
       "id": "tarde-1",
