@@ -1,0 +1,137 @@
+{
+  "data": "2026-12-31",
+  "tema": "Site da clínica",
+  "textos_manha": "reserva",
+  "itens": [
+    {
+      "id": "manha-1",
+      "tipo": "STORY",
+      "hora": "06:30",
+      "arquivos": [
+        "manha-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-2",
+      "tipo": "STORY",
+      "hora": "07:00",
+      "arquivos": [
+        "manha-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-3",
+      "tipo": "STORY",
+      "hora": "07:20",
+      "arquivos": [
+        "manha-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "foto-1",
+      "tipo": "IMAGE",
+      "hora": "09:00",
+      "arquivos": [
+        "foto-1.jpg"
+      ],
+      "legenda": "Último dia de 2026.\n\nObrigado a quem acompanhou, comentou, indicou e confiou na Nero este ano.\n\nBoas festas e um 2027 próspero para você e para a sua clínica.\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente",
+      "foto_id": "pixabay-7957849",
+      "fotografo": "VietFotos"
+    },
+    {
+      "id": "tweet-1",
+      "tipo": "IMAGE",
+      "hora": "11:00",
+      "arquivos": [
+        "tweet-1.jpg"
+      ],
+      "legenda": "Obrigado por estar aqui em 2026. Que 2027 seja próspero para você.\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente"
+    },
+    {
+      "id": "foto-2",
+      "tipo": "IMAGE",
+      "hora": "13:00",
+      "arquivos": [
+        "foto-2.jpg"
+      ],
+      "legenda": "Agenda nova, página em branco.\n\nQue 2027 traga pacientes, saúde e boas decisões para quem cuida de gente.\n\nBoas festas, da equipe da Nero.\n\nAssessoria de marketing médico e odontológico em Brasília, do Plano Piloto a Águas Claras.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente",
+      "foto_id": "pixabay-3485548",
+      "fotografo": "JessBaileyDesign"
+    },
+    {
+      "id": "tarde-1",
+      "tipo": "STORY",
+      "hora": "13:30",
+      "arquivos": [
+        "tarde-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-2",
+      "tipo": "STORY",
+      "hora": "14:30",
+      "arquivos": [
+        "tarde-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-3",
+      "tipo": "STORY",
+      "hora": "15:15",
+      "arquivos": [
+        "tarde-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-2",
+      "tipo": "IMAGE",
+      "hora": "16:00",
+      "arquivos": [
+        "tweet-2.jpg"
+      ],
+      "legenda": "Que o próximo ano traga agenda cheia e tempo para descansar também.\n\nAssessoria de marketing médico e odontológico em Brasília, do Plano Piloto a Águas Claras.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente"
+    },
+    {
+      "id": "foto-3",
+      "tipo": "IMAGE",
+      "hora": "19:00",
+      "arquivos": [
+        "foto-3.jpg"
+      ],
+      "legenda": "Post salvo é paciente pensando no assunto.\n\nConteúdo que responde a uma dúvida real, como os cuidados depois de um procedimento, costuma ser guardado e reaberto na hora de decidir.\n\nSer útil hoje é ser lembrado amanhã.\n\nInstagram para clínicas e dentistas, com conteúdo real e constância.\n\nAssessoria Nero\n\n#marketingparaclinicas #instagramparaclinicas",
+      "status": "pendente",
+      "foto_id": "pixabay-593134",
+      "fotografo": "JillWellington"
+    },
+    {
+      "id": "noite-2",
+      "tipo": "STORY",
+      "hora": "20:00",
+      "arquivos": [
+        "noite-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-3",
+      "tipo": "IMAGE",
+      "hora": "21:00",
+      "arquivos": [
+        "tweet-3.jpg"
+      ],
+      "legenda": "Perfil parado há um mês passa a impressão de clínica que parou também.\n\nInstagram para clínicas e dentistas, com conteúdo real e constância.\n\nAssessoria Nero\n\n#marketingparaclinicas #instagramparaclinicas",
+      "status": "pendente"
+    }
+  ],
+  "data_especial": "Véspera de Ano Novo"
+}
