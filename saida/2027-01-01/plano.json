@@ -105,7 +105,9 @@
       "arquivos": [
         "tarde-3.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "ig_media_id": "18114801179525808",
+      "publicado_em": "2027-01-01T18:20:47.990Z"
     },
     {
       "id": "tweet-2",
