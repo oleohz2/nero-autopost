@@ -1,0 +1,137 @@
+{
+  "data": "2027-01-01",
+  "tema": "Planejar datas sazonais",
+  "textos_manha": "reserva",
+  "itens": [
+    {
+      "id": "manha-1",
+      "tipo": "STORY",
+      "hora": "06:30",
+      "arquivos": [
+        "manha-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-2",
+      "tipo": "STORY",
+      "hora": "07:00",
+      "arquivos": [
+        "manha-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-3",
+      "tipo": "STORY",
+      "hora": "07:20",
+      "arquivos": [
+        "manha-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "foto-1",
+      "tipo": "IMAGE",
+      "hora": "09:00",
+      "arquivos": [
+        "foto-1.jpg"
+      ],
+      "legenda": "Primeiro dia de 2027.\n\nQue o ano seja de crescimento com calma, saúde e boas parcerias.\n\nFeliz Ano Novo, de toda a equipe da Nero.\n\nAssessoria de marketing médico e odontológico em Brasília, do Plano Piloto a Águas Claras.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente",
+      "foto_id": "pixabay-10500437",
+      "fotografo": "StudioFriluma"
+    },
+    {
+      "id": "tweet-1",
+      "tipo": "IMAGE",
+      "hora": "11:00",
+      "arquivos": [
+        "tweet-1.jpg"
+      ],
+      "legenda": "Ano novo, mesma vontade: ajudar clínicas a cuidar de mais gente.\n\nAssessoria de marketing médico e odontológico em Brasília, do Plano Piloto a Águas Claras.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente"
+    },
+    {
+      "id": "foto-2",
+      "tipo": "IMAGE",
+      "hora": "13:00",
+      "arquivos": [
+        "foto-2.jpg"
+      ],
+      "legenda": "Hoje não é dia de meta. É dia de respirar.\n\nA gente volta amanhã com conteúdo para a sua clínica começar bem o ano.\n\nFeliz 2027.\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente",
+      "foto_id": "pixabay-10283354",
+      "fotografo": "ahuanzuishuai111"
+    },
+    {
+      "id": "tarde-1",
+      "tipo": "STORY",
+      "hora": "13:30",
+      "arquivos": [
+        "tarde-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-2",
+      "tipo": "STORY",
+      "hora": "14:30",
+      "arquivos": [
+        "tarde-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-3",
+      "tipo": "STORY",
+      "hora": "15:15",
+      "arquivos": [
+        "tarde-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-2",
+      "tipo": "IMAGE",
+      "hora": "16:00",
+      "arquivos": [
+        "tweet-2.jpg"
+      ],
+      "legenda": "Que 2027 seja próspero para quem segue a Nero.\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente"
+    },
+    {
+      "id": "foto-3",
+      "tipo": "IMAGE",
+      "hora": "19:00",
+      "arquivos": [
+        "foto-3.jpg"
+      ],
+      "legenda": "Na estética, a decisão começa em frente ao espelho.\n\nQuem chega com dúvida precisa de uma conversa honesta sobre o que o procedimento faz e o que ele não faz.\n\nClareza é o melhor convite.\n\nComunicação para procedimentos estéticos que respeita o paciente.\n\nAssessoria Nero\n\n#marketingparaclinicas #clinicadeestetica",
+      "status": "pendente",
+      "foto_id": "pixabay-2359121",
+      "fotografo": "JerzyGórecki"
+    },
+    {
+      "id": "noite-2",
+      "tipo": "STORY",
+      "hora": "20:00",
+      "arquivos": [
+        "noite-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-3",
+      "tipo": "IMAGE",
+      "hora": "21:00",
+      "arquivos": [
+        "tweet-3.jpg"
+      ],
+      "legenda": "Anúncio bom com atendimento lento é dinheiro pago para o concorrente.\n\nAnúncios para clínicas pensados para trazer pacientes novos, não só cliques.\n\nAssessoria Nero\n\n#marketingparaclinicas #trafegopago",
+      "status": "pendente"
+    }
+  ],
+  "data_especial": "Ano Novo"
+}
