@@ -1,0 +1,153 @@
+{
+  "data": "2027-01-02",
+  "tema": "Confirmação de consultas",
+  "textos_manha": "reserva",
+  "itens": [
+    {
+      "id": "manha-1",
+      "tipo": "STORY",
+      "hora": "06:30",
+      "arquivos": [
+        "manha-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-2",
+      "tipo": "STORY",
+      "hora": "07:00",
+      "arquivos": [
+        "manha-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "manha-3",
+      "tipo": "STORY",
+      "hora": "07:20",
+      "arquivos": [
+        "manha-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "foto-1",
+      "tipo": "IMAGE",
+      "hora": "09:00",
+      "arquivos": [
+        "foto-1.jpg"
+      ],
+      "legenda": "Uma clínica comunica muito antes de alguém dizer bom dia.\n\nA recepção arrumada, o cheiro do ambiente e o tom de voz ao telefone formam a primeira impressão do paciente.\n\nO marketing começa dentro da clínica.\n\nMarketing para clínicas em Brasília: Instagram, Google e anúncios para atrair pacientes novos.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente",
+      "foto_id": "pixabay-9529139",
+      "fotografo": "Mollyroselee"
+    },
+    {
+      "id": "agendado-carrossel-anuncios",
+      "tipo": "CAROUSEL",
+      "hora": "10:00",
+      "arquivos": [
+        "carrossel-anuncios-1.jpg",
+        "carrossel-anuncios-2.jpg",
+        "carrossel-anuncios-3.jpg",
+        "carrossel-anuncios-4.jpg",
+        "carrossel-anuncios-5.jpg",
+        "carrossel-anuncios-6.jpg",
+        "carrossel-anuncios-7.jpg"
+      ],
+      "legenda": "Olhamos centenas de anúncios de clínicas e de agências que atendem clínicas. Os que continuam no ar há meses seguem o mesmo caminho: prometem o resultado, falam de uma dor real, pedem pouco no primeiro passo, testam ganchos e mostram uma prova que o paciente confere.\n\nAntes do próximo anúncio da sua clínica, vale passar por esses cinco pontos.\n\n#marketingparaclinicas #trafegopago",
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-1",
+      "tipo": "IMAGE",
+      "hora": "11:00",
+      "arquivos": [
+        "tweet-1.jpg"
+      ],
+      "legenda": "Prometer demais atrai o paciente uma vez. Explicar bem faz ele voltar.\n\nMarketing para clínica de estética em Brasília, com segurança e informação clara.\n\nAssessoria Nero\n\n#marketingparaclinicas #clinicadeestetica",
+      "status": "pendente"
+    },
+    {
+      "id": "foto-2",
+      "tipo": "IMAGE",
+      "hora": "13:00",
+      "arquivos": [
+        "foto-2.jpg"
+      ],
+      "legenda": "Captação de pacientes começa longe da recepção.\n\nAntes de pensar em reforma, vale saber onde o paciente procura a sua clínica: no Google, no Instagram ou na indicação de alguém.\n\nÉ por aí que a sala enche.\n\nAnúncios para clínicas pensados para trazer pacientes novos, não só cliques.\n\nAssessoria Nero\n\n#marketingparaclinicas #trafegopago",
+      "status": "pendente",
+      "foto_id": "pixabay-9578657",
+      "fotografo": "Mollyroselee"
+    },
+    {
+      "id": "tarde-1",
+      "tipo": "STORY",
+      "hora": "13:30",
+      "arquivos": [
+        "tarde-1.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-2",
+      "tipo": "STORY",
+      "hora": "14:30",
+      "arquivos": [
+        "tarde-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tarde-3",
+      "tipo": "STORY",
+      "hora": "15:15",
+      "arquivos": [
+        "tarde-3.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-2",
+      "tipo": "IMAGE",
+      "hora": "16:00",
+      "arquivos": [
+        "tweet-2.jpg"
+      ],
+      "legenda": "Marketing não conserta atendimento ruim. Só faz mais gente conhecer o problema.\n\nAssessoria de marketing médico e odontológico em Brasília, do Plano Piloto a Águas Claras.\n\nAssessoria Nero\n\n#marketingparaclinicas #marketingmedico",
+      "status": "pendente"
+    },
+    {
+      "id": "foto-3",
+      "tipo": "IMAGE",
+      "hora": "19:00",
+      "arquivos": [
+        "foto-3.jpg"
+      ],
+      "legenda": "Cancelamento em cima da hora sempre vai acontecer.\n\nO que muda o resultado é ter uma lista de espera pronta para oferecer o horário em poucos minutos.\n\nVaga aberta pode virar consulta.\n\nConfirmação de consulta, lista de espera e agenda da clínica cheia: é disso que cuidamos.\n\nAssessoria Nero\n\n#marketingparaclinicas #gestaodeclinicas",
+      "status": "pendente",
+      "foto_id": "pixabay-7262198",
+      "fotografo": "PeterpenPhoto"
+    },
+    {
+      "id": "noite-2",
+      "tipo": "STORY",
+      "hora": "20:00",
+      "arquivos": [
+        "noite-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "tweet-3",
+      "tipo": "IMAGE",
+      "hora": "21:00",
+      "arquivos": [
+        "tweet-3.jpg"
+      ],
+      "legenda": "Cada falta sem aviso é um horário que outro paciente poderia ter usado.\n\nConfirmação de consulta, lista de espera e agenda da clínica cheia: é disso que cuidamos.\n\nAssessoria Nero\n\n#marketingparaclinicas #gestaodeclinicas",
+      "status": "pendente"
+    }
+  ],
+  "data_especial": null
+}
